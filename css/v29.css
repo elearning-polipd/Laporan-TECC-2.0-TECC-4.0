@@ -26,3 +26,7 @@ small[data-i18n="x122"],small[data-i18n="x184"]{color:#26262f!important;opacity:
 .gk-ladder li.now{background:#fff!important;border:2px dashed #116b5b!important;box-shadow:none!important}
 .gk-ladder li.now:after{content:'Jangkaan umur'!important;background:#fff!important;color:#116b5b!important;border:1px solid #116b5b}
 html[lang=en] .gk-ladder li.now:after{content:'Age window'!important}
+
+/* v29.1: bahagian Platform digital di laman utama selaras dengan lebar halaman (.v23 #pf22 .pf membuang jidar) */
+#bukti + #pf22{width:calc(100% - 36px);max-width:1220px;margin-inline:auto}
+@media(max-width:640px){#bukti + #pf22{width:calc(100% - 32px)}}
