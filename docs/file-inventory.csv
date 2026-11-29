@@ -1,290 +1,290 @@
-﻿Original path,New path,File type,Bytes,Status
-README.md,docs/README.md,.md,13485,Active package
-REVIEW-v24.md,docs/REVIEW-v24.md,.md,2041,Active package
-activity-v24.js,js/activity-v24.js,.js,3417,Active package
-app.js,js/app.js,.js,18194,Active package
-arkib2025.html,arkib2025.html,.html,12218,Active package
-assets/activity/c12-raya-jpa.webp,assets/images/activity/c12-raya-jpa.webp,.webp,74328,Active package
-assets/activity/c17-cetakan-foto.webp,assets/images/activity/c17-cetakan-foto.webp,.webp,133698,Active package
-assets/activity/c17-jubah-vvip.webp,assets/images/activity/c17-jubah-vvip.webp,.webp,68296,Active package
-assets/activity/c17-konvo.webp,assets/images/activity/c17-konvo.webp,.webp,64694,Active package
-assets/activity/c21-kick-off.webp,assets/images/activity/c21-kick-off.webp,.webp,69668,Active package
-assets/activity/c22-bilik-sebelum.webp,assets/images/activity/c22-bilik-sebelum.webp,.webp,133396,Active package
-assets/activity/c22-pasukan-pemasang.webp,assets/images/activity/c22-pasukan-pemasang.webp,.webp,31236,Active package
-assets/activity/c22-pemasang-rak.webp,assets/images/activity/c22-pemasang-rak.webp,.webp,57328,Active package
-assets/activity/c22-pemasangan-led.webp,assets/images/activity/c22-pemasangan-led.webp,.webp,57656,Active package
-assets/activity/c22-peralatan-dipasang.webp,assets/images/activity/c22-peralatan-dipasang.webp,.webp,73980,Active package
-assets/activity/c22-rangka-led.webp,assets/images/activity/c22-rangka-led.webp,.webp,82478,Active package
-assets/activity/c24-grup-ceria.webp,assets/images/activity/c24-grup-ceria.webp,.webp,162590,Active package
-assets/activity/c24-grup-tecc40-banner.webp,assets/images/activity/c24-grup-tecc40-banner.webp,.webp,146118,Active package
-assets/activity/c24-ketibaan-kumpulan.webp,assets/images/activity/c24-ketibaan-kumpulan.webp,.webp,236856,Active package
-assets/activity/c24-pelajar-skrin-xr.webp,assets/images/activity/c24-pelajar-skrin-xr.webp,.webp,100306,Active package
-assets/activity/c24-pelajar-vr-pensyarah.webp,assets/images/activity/c24-pelajar-vr-pensyarah.webp,.webp,148958,Active package
-assets/activity/c3-bipd-kamera-360.webp,assets/images/activity/c3-bipd-kamera-360.webp,.webp,86404,Active package
-assets/activity/c3-bipd-lawatan-makmal-2.webp,assets/images/activity/c3-bipd-lawatan-makmal-2.webp,.webp,138204,Active package
-assets/activity/c3-bipd-makmal.webp,assets/images/activity/c3-bipd-makmal.webp,.webp,115870,Active package
-assets/activity/c3-bipd-pemerhatian-kelas.webp,assets/images/activity/c3-bipd-pemerhatian-kelas.webp,.webp,100938,Active package
-assets/activity/c3-bipd-skrin-dewan.webp,assets/images/activity/c3-bipd-skrin-dewan.webp,.webp,111190,Active package
-assets/activity/c3-bipd-skrin-elearning.webp,assets/images/activity/c3-bipd-skrin-elearning.webp,.webp,102326,Active package
-assets/activity/c3-bipd-taklimat-dewan.webp,assets/images/activity/c3-bipd-taklimat-dewan.webp,.webp,112658,Active package
-assets/activity/c6-arif-hotel-kl.webp,assets/images/activity/c6-arif-hotel-kl.webp,.webp,77366,Active package
-assets/activity/c6-bengkel-prep-akri.webp,assets/images/activity/c6-bengkel-prep-akri.webp,.webp,122132,Active package
-assets/activity/c6-pasukan-sudut-kawalan.webp,assets/images/activity/c6-pasukan-sudut-kawalan.webp,.webp,219934,Active package
-assets/activity/c6-sesi-meja-1.webp,assets/images/activity/c6-sesi-meja-1.webp,.webp,60944,Active package
-assets/activity/c6-sesi-meja-2.webp,assets/images/activity/c6-sesi-meja-2.webp,.webp,62716,Active package
-assets/activity/c9-simlab-kumpulan-19ogos.webp,assets/images/activity/c9-simlab-kumpulan-19ogos.webp,.webp,208760,Active package
-assets/activity/c9-simlab-kumpulan-akhir.webp,assets/images/activity/c9-simlab-kumpulan-akhir.webp,.webp,171022,Active package
-assets/activity/c9-simlab-persediaan-vr.webp,assets/images/activity/c9-simlab-persediaan-vr.webp,.webp,220478,Active package
-assets/activity/e70-akri-persediaan-kumpulan-1.webp,assets/images/activity/e70-akri-persediaan-kumpulan-1.webp,.webp,56792,Active package
-assets/activity/e70-akri-persediaan-kumpulan-2.webp,assets/images/activity/e70-akri-persediaan-kumpulan-2.webp,.webp,75504,Active package
-assets/activity/e70-akri-persediaan-kumpulan-3.webp,assets/images/activity/e70-akri-persediaan-kumpulan-3.webp,.webp,68674,Active package
-assets/activity/e70-akri-persediaan-kumpulan-4.webp,assets/images/activity/e70-akri-persediaan-kumpulan-4.webp,.webp,56644,Active package
-assets/activity/e73-akri-pitching-skrin-led-2.webp,assets/images/activity/e73-akri-pitching-skrin-led-2.webp,.webp,83378,Active package
-assets/activity/e73-akri-pitching-skrin-led.webp,assets/images/activity/e73-akri-pitching-skrin-led.webp,.webp,101188,Active package
-assets/activity/e74-akri-perbincangan-1.webp,assets/images/activity/e74-akri-perbincangan-1.webp,.webp,204250,Active package
-assets/activity/e74-akri-perbincangan-2.webp,assets/images/activity/e74-akri-perbincangan-2.webp,.webp,182726,Active package
-assets/activity/org/che.webp,assets/images/activity/org/che.webp,.webp,2616,Active package
-assets/activity/org/faizal.webp,assets/images/activity/org/faizal.webp,.webp,2540,Active package
-assets/activity/org/firdaus.webp,assets/images/activity/org/firdaus.webp,.webp,1832,Active package
-assets/activity/org/hafezah.webp,assets/images/activity/org/hafezah.webp,.webp,2064,Active package
-assets/activity/org/haizal.webp,assets/images/activity/org/haizal.webp,.webp,2498,Active package
-assets/activity/org/ili.webp,assets/images/activity/org/ili.webp,.webp,1916,Active package
-assets/activity/org/julie1.webp,assets/images/activity/org/julie1.webp,.webp,1716,Active package
-assets/activity/org/julie2.webp,assets/images/activity/org/julie2.webp,.webp,1848,Active package
-assets/activity/org/noorain.webp,assets/images/activity/org/noorain.webp,.webp,1784,Active package
-assets/activity/org/qusyairi.webp,assets/images/activity/org/qusyairi.webp,.webp,1778,Active package
-assets/activity/org/yussof.webp,assets/images/activity/org/yussof.webp,.webp,1956,Active package
-assets/activity/org/zuliana.webp,assets/images/activity/org/zuliana.webp,.webp,1930,Active package
-assets/activity/p1-pemasangan-pelekat-1.webp,assets/images/activity/p1-pemasangan-pelekat-1.webp,.webp,42410,Active package
-assets/activity/p1-pemasangan-pelekat-2.webp,assets/images/activity/p1-pemasangan-pelekat-2.webp,.webp,82638,Active package
-assets/activity/p1-pemasangan-pelekat-3.webp,assets/images/activity/p1-pemasangan-pelekat-3.webp,.webp,60988,Active package
-assets/activity/p1-pemasangan-pelekat-4.webp,assets/images/activity/p1-pemasangan-pelekat-4.webp,.webp,90748,Active package
-assets/activity/p1-pintu-digital-eyez.webp,assets/images/activity/p1-pintu-digital-eyez.webp,.webp,93314,Active package
-assets/activity/p1-pintu-kaca-berfros.webp,assets/images/activity/p1-pintu-kaca-berfros.webp,.webp,142288,Active package
-assets/activity/p2-ulpl-1.webp,assets/images/activity/p2-ulpl-1.webp,.webp,77286,Active package
-assets/activity/p2-ulpl-2.webp,assets/images/activity/p2-ulpl-2.webp,.webp,43442,Active package
-assets/activity/p2-ulpl-3.webp,assets/images/activity/p2-ulpl-3.webp,.webp,38340,Active package
-assets/activity/p2-ulpl-4.webp,assets/images/activity/p2-ulpl-4.webp,.webp,39614,Active package
-assets/activity/p2-ulpl-5.webp,assets/images/activity/p2-ulpl-5.webp,.webp,56304,Active package
-assets/activity/p4-pandu-vr-1.webp,assets/images/activity/p4-pandu-vr-1.webp,.webp,76872,Active package
-assets/activity/p4-pandu-vr-2.webp,assets/images/activity/p4-pandu-vr-2.webp,.webp,89444,Active package
-assets/activity/p4-pengarah-cuba-vr-1.webp,assets/images/activity/p4-pengarah-cuba-vr-1.webp,.webp,87786,Active package
-assets/activity/p4-pengarah-demonstrasi-vr.webp,assets/images/activity/p4-pengarah-demonstrasi-vr.webp,.webp,86508,Active package
-assets/activity/p4-pengarah-vr-senyum.webp,assets/images/activity/p4-pengarah-vr-senyum.webp,.webp,105584,Active package
-assets/activity/p4-pengarah-vr-simulasi.webp,assets/images/activity/p4-pengarah-vr-simulasi.webp,.webp,92776,Active package
-assets/activity/p4-podcast-skrin-hijau.webp,assets/images/activity/p4-podcast-skrin-hijau.webp,.webp,49996,Active package
-assets/archi/archi-infografik-cdio360-v2.webp,assets/images/archi/archi-infografik-cdio360-v2.webp,.webp,197460,Active package
-assets/archi/archi-infografik-cdio360.webp,assets/images/archi/archi-infografik-cdio360.webp,.webp,189606,Active package
-assets/archi/archi-infografik-connecting-dots.webp,assets/images/archi/archi-infografik-connecting-dots.webp,.webp,164296,Active package
-assets/archi/archi-space-lab-overview.webp,assets/images/archi/archi-space-lab-overview.webp,.webp,97060,Active package
-assets/archi/archi-space-lab-stations.webp,assets/images/archi/archi-space-lab-stations.webp,.webp,75222,Active package
-assets/archi/archi-vr-demonstrasi-terbuka.webp,assets/images/archi/archi-vr-demonstrasi-terbuka.webp,.webp,160080,Active package
-assets/archi/archi-vr-orientasi-stesen.webp,assets/images/archi/archi-vr-orientasi-stesen.webp,.webp,78756,Active package
-assets/archi/vr-session-lecturer-guidance.webp,assets/images/archi/vr-session-lecturer-guidance.webp,.webp,55604,Active package
-assets/archi/vr-session-multi-station.webp,assets/images/archi/vr-session-multi-station.webp,.webp,67786,Active package
-assets/arkib/arkib2024-canva-web.webp,assets/images/arkib/arkib2024-canva-web.webp,.webp,38230,Active package
-assets/arkib/arkib2025-google-sites.webp,assets/images/arkib/arkib2025-google-sites.webp,.webp,115970,Active package
-assets/gallery/cidos-polycc.webp,assets/images/gallery/cidos-polycc.webp,.webp,32462,Active package
-assets/gallery/idx-cenderamata-1.webp,assets/images/gallery/idx-cenderamata-1.webp,.webp,51264,Active package
-assets/gallery/idx-cenderamata-2.webp,assets/images/gallery/idx-cenderamata-2.webp,.webp,52698,Active package
-assets/gallery/idx-lawatan-studio.webp,assets/images/gallery/idx-lawatan-studio.webp,.webp,62520,Active package
-assets/gallery/idx-penonton-skrin.webp,assets/images/gallery/idx-penonton-skrin.webp,.webp,104852,Active package
-assets/gallery/idx-pensyarah-sesi.webp,assets/images/gallery/idx-pensyarah-sesi.webp,.webp,72802,Active package
-assets/gallery/idx-sesi-bersama.webp,assets/images/gallery/idx-sesi-bersama.webp,.webp,64206,Active package
-assets/gallery/idx-sesi-ramah.webp,assets/images/gallery/idx-sesi-ramah.webp,.webp,90260,Active package
-assets/gallery/idx-sesi-skrin-led.webp,assets/images/gallery/idx-sesi-skrin-led.webp,.webp,104852,Active package
-assets/gallery/idx-stesen-vr-lebar.webp,assets/images/gallery/idx-stesen-vr-lebar.webp,.webp,129656,Active package
-assets/gallery/idx-studio-lebar.webp,assets/images/gallery/idx-studio-lebar.webp,.webp,93102,Active package
-assets/gallery/idx-tiga-stesen.webp,assets/images/gallery/idx-tiga-stesen.webp,.webp,85376,Active package
-assets/gallery/idx-vr-pensyarah.webp,assets/images/gallery/idx-vr-pensyarah.webp,.webp,95552,Active package
-assets/gallery/idx-vr-studio.webp,assets/images/gallery/idx-vr-studio.webp,.webp,82334,Active package
-assets/gallery/micro-credential-polycc.webp,assets/images/gallery/micro-credential-polycc.webp,.webp,40030,Active package
-assets/gallery/tecc2-bilik-kolaboratif.webp,assets/images/gallery/tecc2-bilik-kolaboratif.webp,.webp,96460,Active package
-assets/gallery/tecc2-kelas-kumpulan.webp,assets/images/gallery/tecc2-kelas-kumpulan.webp,.webp,107610,Active package
-assets/gallery/tecc2-mesyuarat-jpa-jun2026.webp,assets/images/gallery/tecc2-mesyuarat-jpa-jun2026.webp,.webp,113582,Active package
-assets/gallery/tecc2-perjumpaan-staf-jun2026.webp,assets/images/gallery/tecc2-perjumpaan-staf-jun2026.webp,.webp,247452,Active package
-assets/gallery/tecc2-ruang.webp,assets/images/gallery/tecc2-ruang.webp,.webp,104496,Active package
-assets/gallery/tecc2-sesi-1.webp,assets/images/gallery/tecc2-sesi-1.webp,.webp,87480,Active package
-assets/gallery/tecc2-sesi-2.webp,assets/images/gallery/tecc2-sesi-2.webp,.webp,75852,Active package
-assets/gallery/tecc2-sudut-pintu.webp,assets/images/gallery/tecc2-sudut-pintu.webp,.webp,44354,Active package
-assets/gallery/tecc2-think-digital.webp,assets/images/gallery/tecc2-think-digital.webp,.webp,53804,Active package
-assets/gallery/tecc2-zon-heksagon.webp,assets/images/gallery/tecc2-zon-heksagon.webp,.webp,51528,Active package
-assets/gallery/tecc2-zon-komputer.webp,assets/images/gallery/tecc2-zon-komputer.webp,.webp,50718,Active package
-assets/gallery/tecc4-bengkel-green-screen-rakaman.webp,assets/images/gallery/tecc4-bengkel-green-screen-rakaman.webp,.webp,161958,Active package
-assets/gallery/tecc4-bengkel-rmi-future-penyampaian.webp,assets/images/gallery/tecc4-bengkel-rmi-future-penyampaian.webp,.webp,121598,Active package
-assets/gallery/tecc4-bengkel-rmi-future-sijil.webp,assets/images/gallery/tecc4-bengkel-rmi-future-sijil.webp,.webp,111060,Active package
-assets/gallery/tecc4-jan2026-demo-vr.webp,assets/images/gallery/tecc4-jan2026-demo-vr.webp,.webp,145504,Active package
-assets/gallery/tecc4-jan2026-paparan-obs.webp,assets/images/gallery/tecc4-jan2026-paparan-obs.webp,.webp,128272,Active package
-assets/gallery/tecc4-jan2026-skrin-hijau.webp,assets/images/gallery/tecc4-jan2026-skrin-hijau.webp,.webp,77822,Active package
-assets/gallery/tecc4-kemudahan-kamera-mikrofon.webp,assets/images/gallery/tecc4-kemudahan-kamera-mikrofon.webp,.webp,48584,Active package
-assets/gallery/tecc4-kemudahan-pandangan-bilik.webp,assets/images/gallery/tecc4-kemudahan-pandangan-bilik.webp,.webp,81316,Active package
-assets/gallery/tecc4-kemudahan-stesen-vr.webp,assets/images/gallery/tecc4-kemudahan-stesen-vr.webp,.webp,182774,Active package
-assets/gallery/tecc4-kemudahan-studio-skrin-hijau.webp,assets/images/gallery/tecc4-kemudahan-studio-skrin-hijau.webp,.webp,159056,Active package
-assets/gallery/tecc4-raya-jpa-hasil-ai.webp,assets/images/gallery/tecc4-raya-jpa-hasil-ai.webp,.webp,249202,Active package
-assets/gallery/tecc4-raya-jpa-kumpulan-skrin-hijau.webp,assets/images/gallery/tecc4-raya-jpa-kumpulan-skrin-hijau.webp,.webp,62556,Active package
-assets/gallery/tecc4-raya-jpa-obs-16mac2026.webp,assets/images/gallery/tecc4-raya-jpa-obs-16mac2026.webp,.webp,95504,Active package
-assets/gallery/tecc4-raya-jpa-sudut-lampu.webp,assets/images/gallery/tecc4-raya-jpa-sudut-lampu.webp,.webp,31484,Active package
-assets/gallery/tecc4-studio-lampu.webp,assets/images/gallery/tecc4-studio-lampu.webp,.webp,91472,Active package
-assets/hero/tecc2.webp,assets/images/hero/tecc2.webp,.webp,105906,Active package
-assets/hero/tecc4.webp,assets/images/hero/tecc4.webp,.webp,160568,Active package
-assets/icons/analisis.webp,assets/images/icons/analisis.webp,.webp,2326,Active package
-assets/icons/archi-space.webp,assets/images/icons/archi-space.webp,.webp,3410,Active package
-assets/icons/arkib.webp,assets/images/icons/arkib.webp,.webp,2250,Active package
-assets/icons/dashboard.webp,assets/images/icons/dashboard.webp,.webp,3460,Active package
-assets/icons/dokumen.webp,assets/images/icons/dokumen.webp,.webp,2348,Active package
-assets/icons/green-screen.webp,assets/images/icons/green-screen.webp,.webp,2236,Active package
-assets/icons/inovasi.webp,assets/images/icons/inovasi.webp,.webp,3686,Active package
-assets/icons/jabatan.webp,assets/images/icons/jabatan.webp,.webp,2730,Active package
-assets/icons/jam.webp,assets/images/icons/jam.webp,.webp,3672,Active package
-assets/icons/kelas.webp,assets/images/icons/kelas.webp,.webp,3072,Active package
-assets/icons/lampiran.webp,assets/images/icons/lampiran.webp,.webp,4060,Active package
-assets/icons/menunggu.webp,assets/images/icons/menunggu.webp,.webp,3556,Active package
-assets/icons/pautan.webp,assets/images/icons/pautan.webp,.webp,3294,Active package
-assets/icons/penambahbaikan.webp,assets/images/icons/penambahbaikan.webp,.webp,2352,Active package
-assets/icons/pengenalan.webp,assets/images/icons/pengenalan.webp,.webp,3560,Active package
-assets/icons/penggunaan.webp,assets/images/icons/penggunaan.webp,.webp,2756,Active package
-assets/icons/pentadbiran.webp,assets/images/icons/pentadbiran.webp,.webp,2700,Active package
-assets/icons/podcast.webp,assets/images/icons/podcast.webp,.webp,3848,Active package
-assets/icons/semak.webp,assets/images/icons/semak.webp,.webp,3842,Active package
-assets/icons/sorotan.webp,assets/images/icons/sorotan.webp,.webp,4006,Active package
-assets/icons/tecc2-kolaboratif.webp,assets/images/icons/tecc2-kolaboratif.webp,.webp,3780,Active package
-assets/icons/tecc4-imersif.webp,assets/images/icons/tecc4-imersif.webp,.webp,3032,Active package
-assets/icons/tempahan.webp,assets/images/icons/tempahan.webp,.webp,3162,Active package
-assets/icons/vr-set.webp,assets/images/icons/vr-set.webp,.webp,2320,Active package
-assets/jadual-tecc-aug-2025.webp,assets/images/jadual-tecc-aug-2025.webp,.webp,51774,Active package
-assets/jadual-tecc-jan-2026.webp,assets/images/jadual-tecc-jan-2026.webp,.webp,58178,Active package
-assets/lampiran/akri2026-archi-space-slaid.pdf,assets/documents/lampiran/akri2026-archi-space-slaid.pdf,.pdf,5265892,Active package
-assets/lampiran/kursus-tecc-smart-teaching-21jan2026-video.webp,assets/images/lampiran/kursus-tecc-smart-teaching-21jan2026-video.webp,.webp,124846,Active package
-assets/lampiran/susun-atur-ujian-muet-apr2026.webp,assets/images/lampiran/susun-atur-ujian-muet-apr2026.webp,.webp,124048,Active package
-assets/lampiran/taklimat-tecc20-21jan2026-a.webp,assets/images/lampiran/taklimat-tecc20-21jan2026-a.webp,.webp,50980,Active package
-assets/lampiran/taklimat-tecc20-21jan2026-b.webp,assets/images/lampiran/taklimat-tecc20-21jan2026-b.webp,.webp,58826,Active package
-assets/layout/tecc2-pelan-bilik.webp,assets/images/layout/tecc2-pelan-bilik.webp,.webp,57562,Active package
-assets/layout/tecc4-pelan-atas.webp,assets/images/layout/tecc4-pelan-atas.webp,.webp,119876,Active package
-assets/layout/tecc4-pelan-hadapan.webp,assets/images/layout/tecc4-pelan-hadapan.webp,.webp,173758,Active package
-assets/org/carta-organisasi-2026.webp,assets/images/org/carta-organisasi-2026.webp,.webp,290094,Active package
-assets/org/che.webp,assets/images/org/che.webp,.webp,2616,Active package
-assets/org/faizal.webp,assets/images/org/faizal.webp,.webp,2540,Active package
-assets/org/firdaus.webp,assets/images/org/firdaus.webp,.webp,1832,Active package
-assets/org/hafezah.webp,assets/images/org/hafezah.webp,.webp,2064,Active package
-assets/org/ili.webp,assets/images/org/ili.webp,.webp,1916,Active package
-assets/org/julie1.webp,assets/images/org/julie1.webp,.webp,1716,Active package
-assets/org/julie2.webp,assets/images/org/julie2.webp,.webp,1848,Active package
-assets/org/noorain.webp,assets/images/org/noorain.webp,.webp,1784,Active package
-assets/org/qusyairi.webp,assets/images/org/qusyairi.webp,.webp,1778,Active package
-assets/org/yussof.webp,assets/images/org/yussof.webp,.webp,1956,Active package
-assets/org/zuliana.webp,assets/images/org/zuliana.webp,.webp,1930,Active package
-assets/panduan-pelaporan-ruang.pdf,assets/documents/panduan-pelaporan-ruang.pdf,.pdf,125406,Active package
-assets/platform/archi-ebook.webp,assets/images/platform/archi-ebook.webp,.webp,128322,Active package
-assets/platform/archi-web-hero.webp,assets/images/platform/archi-web-hero.webp,.webp,91252,Active package
-assets/platform/archi-youtube.webp,assets/images/platform/archi-youtube.webp,.webp,120878,Active package
-assets/platform/canvas-magic-sesi.webp,assets/images/platform/canvas-magic-sesi.webp,.webp,131780,Active package
-assets/platform/dd-series-poster.webp,assets/images/platform/dd-series-poster.webp,.webp,76718,Active package
-assets/platform/flow-poster.webp,assets/images/platform/flow-poster.webp,.webp,130656,Active package
-assets/platform/flow-sesi-makmal.webp,assets/images/platform/flow-sesi-makmal.webp,.webp,134536,Active package
-assets/platform/smart-muet-guide-cover.webp,assets/images/platform/smart-muet-guide-cover.webp,.webp,99666,Active package
-assets/platform/te-diskusi-kumpulan.webp,assets/images/platform/te-diskusi-kumpulan.webp,.webp,87216,Active package
-assets/platform/te-enquiry-lab.webp,assets/images/platform/te-enquiry-lab.webp,.webp,63200,Active package
-assets/platform/te-safety-talk-lab.webp,assets/images/platform/te-safety-talk-lab.webp,.webp,81578,Active package
-assets/platform/te-stimulus-1.webp,assets/images/platform/te-stimulus-1.webp,.webp,81204,Active package
-assets/platform/te-stimulus-2.webp,assets/images/platform/te-stimulus-2.webp,.webp,100112,Active package
-assets/platform/te-stimulus-3.webp,assets/images/platform/te-stimulus-3.webp,.webp,104462,Active package
-assets/platform/te-stimulus-4.webp,assets/images/platform/te-stimulus-4.webp,.webp,104208,Active package
-assets/platform/te-stimulus-5.webp,assets/images/platform/te-stimulus-5.webp,.webp,69514,Active package
-assets/platform/te-stimulus-6.webp,assets/images/platform/te-stimulus-6.webp,.webp,78084,Active package
-assets/platform/te-stimulus-7.webp,assets/images/platform/te-stimulus-7.webp,.webp,81120,Active package
-assets/platform/webwizard-sesi-1.webp,assets/images/platform/webwizard-sesi-1.webp,.webp,134050,Active package
-assets/platform/webwizard-sesi-2.webp,assets/images/platform/webwizard-sesi-2.webp,.webp,142222,Active package
-collage-v11.css,css/collage-v11.css,.css,3414,Active package
-collage-v11.js,js/collage-v11.js,.js,18159,Active package
-compare-v17.css,css/compare-v17.css,.css,3148,Active package
-compare-v17.js,js/compare-v17.js,.js,3542,Active package
-d3-dashboard.css,css/d3-dashboard.css,.css,5453,Active package
-d3-dashboard.js,js/d3-dashboard.js,.js,10245,Active package
-dash-v10.css,css/dash-v10.css,.css,14541,Active package
-dash-v10.js,js/dash-v10.js,.js,22549,Active package
-dash-v18.css,css/dash-v18.css,.css,3072,Active package
-dash-v18.js,js/dash-v18.js,.js,5751,Active package
-data/site-data.js,data/site-data.js,.js,91370,Active package
-enhance.js,js/enhance.js,.js,1794,Active package
-experience-v7.css,css/experience-v7.css,.css,8859,Active package
-experience-v7.js,js/experience-v7.js,.js,1536,Active package
-guide-v10.css,css/guide-v10.css,.css,5586,Active package
-i18n-extra.js,js/i18n-extra.js,.js,22218,Active package
-icons.js,js/icons.js,.js,2682,Active package
-index.html,index.html,.html,19048,Active package
-infografik-v21.js,js/infografik-v21.js,.js,4278,Active package
-lampiran-v14.css,css/lampiran-v14.css,.css,3310,Active package
-lampiran-v14.js,js/lampiran-v14.js,.js,5356,Active package
-lampiran.html,lampiran.html,.html,6769,Active package
-landing-v13.css,css/landing-v13.css,.css,6061,Active package
-layout-v23-t2.js,js/layout-v23-t2.js,.js,3277,Active package
-layout-v23.css,css/layout-v23.css,.css,4546,Active package
-layout-v23.js,js/layout-v23.js,.js,3522,Active package
-motion-v8.css,css/motion-v8.css,.css,4744,Active package
-motion-v8.js,js/motion-v8.js,.js,4900,Active package
-panduan.html,panduan.html,.html,32603,Active package
-platform-v22.js,js/platform-v22.js,.js,18739,Active package
-premium.css,css/premium.css,.css,14986,Active package
-render.js,js/render.js,.js,12096,Active package
-styles.css,css/styles.css,.css,66837,Active package
-tecc2-extras.css,css/tecc2-extras.css,.css,5366,Active package
-tecc2-extras.js,js/tecc2-extras.js,.js,5402,Active package
-tecc2-v16.css,css/tecc2-v16.css,.css,9234,Active package
-tecc2-v16.js,js/tecc2-v16.js,.js,8196,Active package
-tecc2.html,tecc2.html,.html,25283,Active package
-tecc4-extras.js,js/tecc4-extras.js,.js,6627,Active package
-tecc4-v15.css,css/tecc4-v15.css,.css,2749,Active package
-tecc4-v15.js,js/tecc4-v15.js,.js,2875,Active package
-tecc4.html,tecc4.html,.html,42477,Active package
-unified-v24.css,css/unified-v24.css,.css,3055,Active package
-unified-v24.js,js/unified-v24.js,.js,6166,Active package
-v5.js,js/v5.js,.js,32689,Active package
-assets/activity/1,assets/activity/1,,1,Separate legacy backup
-assets/activity/README.md,assets/activity/README.md,.md,11651,Separate legacy backup
-assets/activity/app.js,assets/activity/app.js,.js,18680,Separate legacy backup
-assets/activity/arkib2025.html,assets/activity/arkib2025.html,.html,11807,Separate legacy backup
-assets/activity/d3-dashboard.css,assets/activity/d3-dashboard.css,.css,5453,Separate legacy backup
-assets/activity/d3-dashboard.js,assets/activity/d3-dashboard.js,.js,9841,Separate legacy backup
-assets/activity/enhance.js,assets/activity/enhance.js,.js,1762,Separate legacy backup
-assets/activity/experience-v7.css,assets/activity/experience-v7.css,.css,8859,Separate legacy backup
-assets/activity/experience-v7.js,assets/activity/experience-v7.js,.js,1536,Separate legacy backup
-assets/activity/i18n-extra.js,assets/activity/i18n-extra.js,.js,22439,Separate legacy backup
-assets/activity/icons.js,assets/activity/icons.js,.js,2668,Separate legacy backup
-assets/activity/index.html,assets/activity/index.html,.html,29549,Separate legacy backup
-assets/activity/lampiran.html,assets/activity/lampiran.html,.html,6173,Separate legacy backup
-assets/activity/motion-v8.css,assets/activity/motion-v8.css,.css,4744,Separate legacy backup
-assets/activity/motion-v8.js,assets/activity/motion-v8.js,.js,5173,Separate legacy backup
-assets/activity/org/1,assets/activity/org/1,,1,Separate legacy backup
-assets/activity/premium.css,assets/activity/premium.css,.css,14986,Separate legacy backup
-assets/activity/render.js,assets/activity/render.js,.js,11877,Separate legacy backup
-assets/activity/styles.css,assets/activity/styles.css,.css,64908,Separate legacy backup
-assets/activity/tecc2-extras.css,assets/activity/tecc2-extras.css,.css,5366,Separate legacy backup
-assets/activity/tecc2-extras.js,assets/activity/tecc2-extras.js,.js,7584,Separate legacy backup
-assets/activity/tecc2.html,assets/activity/tecc2.html,.html,25669,Separate legacy backup
-assets/activity/tecc4-extras.js,assets/activity/tecc4-extras.js,.js,6372,Separate legacy backup
-assets/activity/tecc4.html,assets/activity/tecc4.html,.html,41311,Separate legacy backup
-assets/activity/v5.js,assets/activity/v5.js,.js,30421,Separate legacy backup
-assets/archi/1,assets/archi/1,,1,Separate legacy backup
-assets/gallery/1,assets/gallery/1,,1,Separate legacy backup
-assets/hero/1,assets/hero/1,,1,Separate legacy backup
-assets/icons/1,assets/icons/1,,1,Separate legacy backup
-assets/lampiran/1,assets/lampiran/1,,1,Separate legacy backup
-assets/lampiran/README.md,assets/lampiran/README.md,.md,6036,Separate legacy backup
-assets/lampiran/app.js,assets/lampiran/app.js,.js,18771,Separate legacy backup
-assets/lampiran/arkib2025.html,assets/lampiran/arkib2025.html,.html,6751,Separate legacy backup
-assets/lampiran/enhance.js,assets/lampiran/enhance.js,.js,1762,Separate legacy backup
-assets/lampiran/experience-v7.css,assets/lampiran/experience-v7.css,.css,8859,Separate legacy backup
-assets/lampiran/experience-v7.js,assets/lampiran/experience-v7.js,.js,1536,Separate legacy backup
-assets/lampiran/i18n-extra.js,assets/lampiran/i18n-extra.js,.js,23288,Separate legacy backup
-assets/lampiran/icons.js,assets/lampiran/icons.js,.js,2668,Separate legacy backup
-assets/lampiran/index.html,assets/lampiran/index.html,.html,20413,Separate legacy backup
-assets/lampiran/lampiran.html,assets/lampiran/lampiran.html,.html,6135,Separate legacy backup
-assets/lampiran/premium.css,assets/lampiran/premium.css,.css,14986,Separate legacy backup
-assets/lampiran/render.js,assets/lampiran/render.js,.js,12118,Separate legacy backup
-assets/lampiran/styles.css,assets/lampiran/styles.css,.css,59291,Separate legacy backup
-assets/lampiran/tecc2-extras.css,assets/lampiran/tecc2-extras.css,.css,5080,Separate legacy backup
-assets/lampiran/tecc2-extras.js,assets/lampiran/tecc2-extras.js,.js,5943,Separate legacy backup
-assets/lampiran/tecc2.html,assets/lampiran/tecc2.html,.html,24060,Separate legacy backup
-assets/lampiran/tecc4.html,assets/lampiran/tecc4.html,.html,22601,Separate legacy backup
-assets/lampiran/v5.js,assets/lampiran/v5.js,.js,29917,Separate legacy backup
-assets/layout/1,assets/layout/1,,1,Separate legacy backup
+Path,Bytes
+arkib2025.html,12392
+assets/documents/lampiran/akri2026-archi-space-slaid.pdf,5265892
+assets/documents/panduan-pelaporan-ruang.pdf,125406
+assets/images/activity/c12-raya-jpa.webp,74328
+assets/images/activity/c17-cetakan-foto.webp,133698
+assets/images/activity/c17-jubah-vvip.webp,68296
+assets/images/activity/c17-konvo.webp,64694
+assets/images/activity/c21-kick-off.webp,69668
+assets/images/activity/c22-bilik-sebelum.webp,133396
+assets/images/activity/c22-pasukan-pemasang.webp,31236
+assets/images/activity/c22-pemasang-rak.webp,57328
+assets/images/activity/c22-pemasangan-led.webp,57656
+assets/images/activity/c22-peralatan-dipasang.webp,73980
+assets/images/activity/c22-rangka-led.webp,82478
+assets/images/activity/c24-grup-ceria.webp,162590
+assets/images/activity/c24-grup-tecc40-banner.webp,146118
+assets/images/activity/c24-ketibaan-kumpulan.webp,236856
+assets/images/activity/c24-pelajar-skrin-xr.webp,100306
+assets/images/activity/c24-pelajar-vr-pensyarah.webp,148958
+assets/images/activity/c3-bipd-kamera-360.webp,86404
+assets/images/activity/c3-bipd-lawatan-makmal-2.webp,138204
+assets/images/activity/c3-bipd-makmal.webp,115870
+assets/images/activity/c3-bipd-pemerhatian-kelas.webp,100938
+assets/images/activity/c3-bipd-skrin-dewan.webp,111190
+assets/images/activity/c3-bipd-skrin-elearning.webp,102326
+assets/images/activity/c3-bipd-taklimat-dewan.webp,112658
+assets/images/activity/c6-arif-hotel-kl.webp,77366
+assets/images/activity/c6-bengkel-prep-akri.webp,122132
+assets/images/activity/c6-pasukan-sudut-kawalan.webp,219934
+assets/images/activity/c6-sesi-meja-1.webp,60944
+assets/images/activity/c6-sesi-meja-2.webp,62716
+assets/images/activity/c9-simlab-kumpulan-19ogos.webp,208760
+assets/images/activity/c9-simlab-kumpulan-akhir.webp,171022
+assets/images/activity/c9-simlab-persediaan-vr.webp,220478
+assets/images/activity/e70-akri-persediaan-kumpulan-1.webp,56792
+assets/images/activity/e70-akri-persediaan-kumpulan-2.webp,75504
+assets/images/activity/e70-akri-persediaan-kumpulan-3.webp,68674
+assets/images/activity/e70-akri-persediaan-kumpulan-4.webp,56644
+assets/images/activity/e73-akri-pitching-skrin-led-2.webp,83378
+assets/images/activity/e73-akri-pitching-skrin-led.webp,101188
+assets/images/activity/e74-akri-perbincangan-1.webp,204250
+assets/images/activity/e74-akri-perbincangan-2.webp,182726
+assets/images/activity/p1-pemasangan-pelekat-1.webp,42410
+assets/images/activity/p1-pemasangan-pelekat-2.webp,82638
+assets/images/activity/p1-pemasangan-pelekat-3.webp,60988
+assets/images/activity/p1-pemasangan-pelekat-4.webp,90748
+assets/images/activity/p1-pintu-digital-eyez.webp,93314
+assets/images/activity/p1-pintu-kaca-berfros.webp,142288
+assets/images/activity/p2-ulpl-1.webp,77286
+assets/images/activity/p2-ulpl-2.webp,43442
+assets/images/activity/p2-ulpl-3.webp,38340
+assets/images/activity/p2-ulpl-4.webp,39614
+assets/images/activity/p2-ulpl-5.webp,56304
+assets/images/activity/p4-pandu-vr-1.webp,76872
+assets/images/activity/p4-pandu-vr-2.webp,89444
+assets/images/activity/p4-pengarah-cuba-vr-1.webp,87786
+assets/images/activity/p4-pengarah-demonstrasi-vr.webp,86508
+assets/images/activity/p4-pengarah-vr-senyum.webp,105584
+assets/images/activity/p4-pengarah-vr-simulasi.webp,92776
+assets/images/activity/p4-podcast-skrin-hijau.webp,49996
+assets/images/archi/archi-infografik-cdio360-v2.webp,197460
+assets/images/archi/archi-infografik-cdio360.webp,189606
+assets/images/archi/archi-infografik-connecting-dots.webp,164296
+assets/images/archi/archi-space-lab-overview.webp,97060
+assets/images/archi/archi-space-lab-stations.webp,75222
+assets/images/archi/archi-vr-demonstrasi-terbuka.webp,160080
+assets/images/archi/archi-vr-orientasi-stesen.webp,78756
+assets/images/archi/vr-session-lecturer-guidance.webp,55604
+assets/images/archi/vr-session-multi-station.webp,67786
+assets/images/arkib/arkib2024-canva-web.webp,38230
+assets/images/arkib/arkib2025-google-sites.webp,115970
+assets/images/gallery/cidos-polycc.webp,32462
+assets/images/gallery/idx-cenderamata-1.webp,51264
+assets/images/gallery/idx-cenderamata-2.webp,52698
+assets/images/gallery/idx-lawatan-studio.webp,62520
+assets/images/gallery/idx-penonton-skrin.webp,104852
+assets/images/gallery/idx-pensyarah-sesi.webp,72802
+assets/images/gallery/idx-sesi-bersama.webp,64206
+assets/images/gallery/idx-sesi-ramah.webp,90260
+assets/images/gallery/idx-sesi-skrin-led.webp,104852
+assets/images/gallery/idx-stesen-vr-lebar.webp,129656
+assets/images/gallery/idx-studio-lebar.webp,93102
+assets/images/gallery/idx-tiga-stesen.webp,85376
+assets/images/gallery/idx-vr-pensyarah.webp,95552
+assets/images/gallery/idx-vr-studio.webp,82334
+assets/images/gallery/micro-credential-polycc.webp,40030
+assets/images/gallery/tecc2-bilik-kolaboratif.webp,96460
+assets/images/gallery/tecc2-kelas-kumpulan.webp,107610
+assets/images/gallery/tecc2-mesyuarat-jpa-jun2026.webp,113582
+assets/images/gallery/tecc2-perjumpaan-staf-jun2026.webp,247452
+assets/images/gallery/tecc2-ruang.webp,104496
+assets/images/gallery/tecc2-sesi-1.webp,87480
+assets/images/gallery/tecc2-sesi-2.webp,75852
+assets/images/gallery/tecc2-sudut-pintu.webp,44354
+assets/images/gallery/tecc2-think-digital.webp,53804
+assets/images/gallery/tecc2-zon-heksagon.webp,51528
+assets/images/gallery/tecc2-zon-komputer.webp,50718
+assets/images/gallery/tecc4-bengkel-green-screen-rakaman.webp,161958
+assets/images/gallery/tecc4-bengkel-rmi-future-penyampaian.webp,121598
+assets/images/gallery/tecc4-bengkel-rmi-future-sijil.webp,111060
+assets/images/gallery/tecc4-jan2026-demo-vr.webp,145504
+assets/images/gallery/tecc4-jan2026-paparan-obs.webp,128272
+assets/images/gallery/tecc4-jan2026-skrin-hijau.webp,77822
+assets/images/gallery/tecc4-kemudahan-kamera-mikrofon.webp,48584
+assets/images/gallery/tecc4-kemudahan-pandangan-bilik.webp,81316
+assets/images/gallery/tecc4-kemudahan-stesen-vr.webp,182774
+assets/images/gallery/tecc4-kemudahan-studio-skrin-hijau.webp,159056
+assets/images/gallery/tecc4-raya-jpa-hasil-ai.webp,249202
+assets/images/gallery/tecc4-raya-jpa-kumpulan-skrin-hijau.webp,62556
+assets/images/gallery/tecc4-raya-jpa-obs-16mac2026.webp,95504
+assets/images/gallery/tecc4-raya-jpa-sudut-lampu.webp,31484
+assets/images/gallery/tecc4-studio-lampu.webp,91472
+assets/images/hero/tecc2.webp,105906
+assets/images/hero/tecc4.webp,160568
+assets/images/icons/analisis.webp,2326
+assets/images/icons/archi-space.webp,3410
+assets/images/icons/arkib.webp,2250
+assets/images/icons/dashboard.webp,3460
+assets/images/icons/dokumen.webp,2348
+assets/images/icons/green-screen.webp,2236
+assets/images/icons/inovasi.webp,3686
+assets/images/icons/jabatan.webp,2730
+assets/images/icons/jam.webp,3672
+assets/images/icons/kelas.webp,3072
+assets/images/icons/lampiran.webp,4060
+assets/images/icons/menunggu.webp,3556
+assets/images/icons/pautan.webp,3294
+assets/images/icons/penambahbaikan.webp,2352
+assets/images/icons/pengenalan.webp,3560
+assets/images/icons/penggunaan.webp,2756
+assets/images/icons/pentadbiran.webp,2700
+assets/images/icons/podcast.webp,3848
+assets/images/icons/semak.webp,3842
+assets/images/icons/sorotan.webp,4006
+assets/images/icons/tecc2-kolaboratif.webp,3780
+assets/images/icons/tecc4-imersif.webp,3032
+assets/images/icons/tempahan.webp,3162
+assets/images/icons/vr-set.webp,2320
+assets/images/jadual-tecc-aug-2025.webp,51774
+assets/images/jadual-tecc-jan-2026.webp,58178
+assets/images/lampiran/kursus-tecc-smart-teaching-21jan2026-video.webp,124846
+assets/images/lampiran/susun-atur-ujian-muet-apr2026.webp,124048
+assets/images/lampiran/taklimat-tecc20-21jan2026-a.webp,50980
+assets/images/lampiran/taklimat-tecc20-21jan2026-b.webp,58826
+assets/images/layout/tecc2-pelan-bilik.webp,57562
+assets/images/layout/tecc4-pelan-atas.webp,119876
+assets/images/layout/tecc4-pelan-hadapan.webp,173758
+assets/images/org/carta-organisasi-2026.webp,290094
+assets/images/org/che.webp,2616
+assets/images/org/faizal.webp,2540
+assets/images/org/firdaus.webp,1832
+assets/images/org/hafezah.webp,2064
+assets/images/org/haizal.webp,2498
+assets/images/org/ili.webp,1916
+assets/images/org/julie1.webp,1716
+assets/images/org/julie2.webp,1848
+assets/images/org/noorain.webp,1784
+assets/images/org/qusyairi.webp,1778
+assets/images/org/yussof.webp,1956
+assets/images/org/zuliana.webp,1930
+assets/images/platform/archi-ebook.webp,128322
+assets/images/platform/archi-web-hero.webp,91252
+assets/images/platform/archi-youtube.webp,120878
+assets/images/platform/canvas-magic-sesi.webp,131780
+assets/images/platform/dd-series-poster.webp,76718
+assets/images/platform/flow-poster.webp,130656
+assets/images/platform/flow-sesi-makmal.webp,134536
+assets/images/platform/smart-muet-guide-cover.webp,99666
+assets/images/platform/te-diskusi-kumpulan.webp,87216
+assets/images/platform/te-enquiry-lab.webp,63200
+assets/images/platform/te-safety-talk-lab.webp,81578
+assets/images/platform/te-stimulus-1.webp,81204
+assets/images/platform/te-stimulus-2.webp,100112
+assets/images/platform/te-stimulus-3.webp,104462
+assets/images/platform/te-stimulus-4.webp,104208
+assets/images/platform/te-stimulus-5.webp,69514
+assets/images/platform/te-stimulus-6.webp,78084
+assets/images/platform/te-stimulus-7.webp,81120
+assets/images/platform/webwizard-sesi-1.webp,134050
+assets/images/platform/webwizard-sesi-2.webp,142222
+css/collage-v11.css,3414
+css/compare-v17.css,3148
+css/d3-dashboard.css,5453
+css/dash-v10.css,14541
+css/dash-v18.css,3072
+css/experience-v7.css,8859
+css/guide-v10.css,5586
+css/lampiran-v14.css,3310
+css/landing-v13.css,6061
+css/layout-v23.css,4546
+css/motion-v8.css,4744
+css/premium.css,14986
+css/skt-kpi-v29.css,10900
+css/skt-kpi.css,1927
+css/styles.css,66837
+css/tecc2-extras.css,5366
+css/tecc2-v16.css,9234
+css/tecc4-v15.css,2749
+css/unified-v24.css,3055
+css/v29.css,2204
+css/visibility-v26.css,5749
+data/kpi-data.js,34560
+data/module-mapping.json,32455
+data/site-data.js,91639
+data/skt-kpi.json,4342
+docs/AUDIT-v29.md,5704
+docs/DATA-ACCURACY-v29.md,2105
+docs/ISSUE-REGISTER-v29.csv,6940
+docs/LINKS-EMBEDS-v29.md,3325
+docs/PRE-SUBMISSION-CHECKLIST-v29.md,2547
+docs/README.md,13485
+docs/REVIEW-v24.md,2041
+docs/START-HERE.md,1263
+docs/TESTING-v29.md,2479
+docs/UPDATE-v26.1.md,1176
+docs/UPDATE-v27.md,757
+docs/UPDATE-v28.md,379
+docs/UPDATE-v29.md,2747
+docs/activity-photo-verification-v29.csv,16908
+docs/activity-photo-verification.csv,15872
+docs/chapter-hero-mapping.csv,2789
+docs/file-inventory.csv,8223
+docs/kpi-verification.csv,2844
+docs/link-asset-check-v29.json,4204
+docs/photo-audit-v29.json,3046
+docs/skt-kpi-teras-mapping-register.csv,4799
+docs/test-screenshots/arkib2025-desktop.webp,40740
+docs/test-screenshots/arkib2025-mobile.webp,22526
+docs/test-screenshots/index-desktop.webp,56060
+docs/test-screenshots/index-mobile.webp,24204
+docs/test-screenshots/lampiran-desktop.webp,36734
+docs/test-screenshots/lampiran-mobile.webp,22428
+docs/test-screenshots/panduan-desktop.webp,49282
+docs/test-screenshots/panduan-maturity-ladder.webp,61534
+docs/test-screenshots/panduan-mobile.webp,27002
+docs/test-screenshots/skt-desktop-exp.webp,50386
+docs/test-screenshots/skt-desktop-ov.webp,43098
+docs/test-screenshots/skt-desktop-top.webp,46884
+docs/test-screenshots/skt-en.webp,50174
+docs/test-screenshots/skt-kpi-desktop.webp,52398
+docs/test-screenshots/skt-kpi-mobile.webp,29860
+docs/test-screenshots/skt-mobile-exp.webp,20666
+docs/test-screenshots/skt-mobile-ov.webp,24506
+docs/test-screenshots/skt-mobile-top.webp,30002
+docs/test-screenshots/tecc2-desktop.webp,59562
+docs/test-screenshots/tecc2-mobile.webp,24962
+docs/test-screenshots/tecc4-desktop.webp,62524
+docs/test-screenshots/tecc4-mobile.webp,23366
+docs/tools/build_kpi_v29.py,11111
+docs/tools/build_photo_register_v29.py,2433
+docs/tools/check_links_v29.py,2046
+docs/tools/kpi-data-v28-source.js,24301
+docs/tools/photo_audit_v29.py,1972
+docs/tools/verify_data_v29.js,3726
+index.html,19350
+js/activity-v24.js,3313
+js/app.js,18194
+js/collage-v11.js,18154
+js/compare-v17.js,3596
+js/d3-dashboard.js,10245
+js/dash-v10.js,22531
+js/dash-v18.js,5751
+js/enhance.js,1794
+js/experience-v7.js,1536
+js/i18n-extra.js,22218
+js/icons.js,2682
+js/infografik-v21.js,4278
+js/kpi-activity.js,846
+js/lampiran-v14.js,5356
+js/layout-v23-t2.js,3277
+js/layout-v23.js,3634
+js/motion-v8.js,4900
+js/platform-v22.js,18739
+js/render.js,12096
+js/skt-kpi-v29.js,30940
+js/skt-kpi.js,2902
+js/tecc2-extras.js,5402
+js/tecc2-v16.js,8196
+js/tecc4-extras.js,6627
+js/tecc4-v15.js,2875
+js/unified-v24.js,6189
+js/v29.js,614
+js/v5.js,32689
+js/visibility-v26.js,4530
+lampiran.html,6934
+panduan.html,33188
+skt-kpi.html,7708
+tecc2.html,28441
+tecc4.html,45654

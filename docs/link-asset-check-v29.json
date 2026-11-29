@@ -1,0 +1,83 @@
+{
+ "files_scanned": 58,
+ "local_refs_checked": 191,
+ "missing": {},
+ "anchors_not_in_static_html": [],
+ "external_hosts": {
+  "cheazlinapoli-tech.github.io": [
+   "https://cheazlinapoli-tech.github.io/canvas-magic/"
+  ],
+  "deq1a-week9-enquiry-lab.jules2511.chatgpt.site": [
+   "https://deq1a-week9-enquiry-lab.jules2511.chatgpt.site/"
+  ],
+  "docs.google.com": [
+   "https://docs.google.com/document/d/1FpfK-bMix9gidCASrzAdDpu0gRt-4Ps6Zh48EfYscS8/edit",
+   "https://docs.google.com/document/d/1W-1uXScVYC2auiR3XVyMx1xk2yLQrvSDSAuwLR_mRdc/edit",
+   "https://docs.google.com/presentation/d/1tX4sB6KkA_AaTnA82kNK0M6D67-hghL6xZKFNyp-HcM/edit",
+   "https://docs.google.com/spreadsheets/d/107QcYqVeX543ha3iEKhHmk5DRGXPKoX_vrNx7MUZVgo/edit",
+   "https://docs.google.com/spreadsheets/d/18x9WHdQOEuyiqL9_4_Fnf_Y7VJp-zUYUzbPTkqnSJx4/edit",
+   "https://docs.google.com/spreadsheets/d/1e9aOkxClZXcd8B57tCkNb_aq8L3EJjiK7d9fUYW3Wbw/edit"
+  ],
+  "drive.google.com": [
+   "https://drive.google.com/drive/folders/",
+   "https://drive.google.com/drive/folders/12vtQN7qaVXf_cqEIBoc7TImhDPQnh7au",
+   "https://drive.google.com/drive/folders/1GwKwu0BySc2_bZpAqjpEXljTYJJSqRdk",
+   "https://drive.google.com/drive/folders/1Mv4b5rCul9cL6zHARygqOpI8YwFJ1IHn",
+   "https://drive.google.com/drive/folders/1tQp_hIQHGrtAVS8JbugJZNq8xOznmrh-",
+   "https://drive.google.com/file/d/12CpH_gaNifem1ia72Zleq3JDO_Unrpv0/view",
+   "https://drive.google.com/file/d/142RCsPUmEkanB1pNPSl91nS67wHZ17fd/view",
+   "https://drive.google.com/file/d/1AW2vlGyAqkmgnSeHxnPtglEDmPKqzrPJ/view",
+   "https://drive.google.com/file/d/1DWGIbLyiwfbqyIChhZT5gr-0Ik_pm8it/view",
+   "https://drive.google.com/file/d/1ExQ8Sgsa0JvLDCwN9-AOi34Rw6yDCkw0/view",
+   "https://drive.google.com/file/d/1O3UAOXiaBX6ZSTvPO4nloBucuw6TFyIu/view",
+   "https://drive.google.com/file/d/1dISflHlXzEL4Ju0vG2iOssKPxFs7tZUw/view",
+   "https://drive.google.com/file/d/1dbxKFTazDRxfLXQbM5yDPzGQkgQX2MGF/view",
+   "https://drive.google.com/file/d/1k9qsI46tEyVI-lA4EJ-UDRuEnMU73FlY/view",
+   "https://drive.google.com/file/d/1nQfc0rFFiQfU3xd98-bpQjfDbViGihYm/view",
+   "https://drive.google.com/file/d/1otA0wmZ6qYSsj3HOPsm-CrLmA8M44Fr1/view"
+  ],
+  "elearning-polipd.github.io": [
+   "https://elearning-polipd.github.io/PoliPD-Digital-Discovery-2026/",
+   "https://elearning-polipd.github.io/WebWizard-PoliPD/?v=3"
+  ],
+  "fonts.googleapis.com": [
+   "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+  ],
+  "juliemarlina-collab.github.io": [
+   "https://juliemarlina-collab.github.io/",
+   "https://juliemarlina-collab.github.io/ARCHI-SPACE-by-PPD/",
+   "https://juliemarlina-collab.github.io/ARCHI-SPACE-by-PPD/evidence/archi-kit-myipo-crdv2025m07544.pdf",
+   "https://juliemarlina-collab.github.io/ARCHI-SPACE-by-PPD/evidence/archi-kit-study-2026.pdf",
+   "https://juliemarlina-collab.github.io/ARCHI-SPACE-by-PPD/evidence/dca40462-corr-2025-2026.pdf",
+   "https://juliemarlina-collab.github.io/DUE10062_LESSON-WEEK-11/",
+   "https://juliemarlina-collab.github.io/Gemini-Notebook-for-T-L/",
+   "https://juliemarlina-collab.github.io/camp21-digital-hub-2026-PMKL/",
+   "https://juliemarlina-collab.github.io/pilot-smart-dt-JKE/dashboard.html",
+   "https://juliemarlina-collab.github.io/video_AI_creation/"
+  ],
+  "padlet.com": [
+   "https://padlet.com/elearningpolipd/bengkel-pembangunan-video-kreatif-ai-ptd1qrtp0fqdkyqa"
+  ],
+  "polipdtecc.my.canva.site": [
+   "https://polipdtecc.my.canva.site/tecc-2-0-part-1-about-us"
+  ],
+  "powerful-flow-webinar-nhmy.afisza229801.chatgpt.site": [
+   "https://powerful-flow-webinar-nhmy.afisza229801.chatgpt.site/"
+  ],
+  "sites.google.com": [
+   "https://sites.google.com/polipd.edu.my/teccppd/tecc",
+   "https://sites.google.com/polipd.edu.my/teccppd/tecc-2-0-2025"
+  ],
+  "www.canva.com": [
+   "https://www.canva.com/design/DAGcEP6BQEs/-STfccumEB_Maplh5pp_Wg/view",
+   "https://www.canva.com/design/DAHAh5zSXZw/XOFHIbfM70dh1S7DLLZYdg/view",
+   "https://www.canva.com/design/DAHFwccbJfE/NLPmZKbTu_hYov24Kmk7Kg/view"
+  ],
+  "www.youtube-nocookie.com": [
+   "https://www.youtube-nocookie.com/embed/"
+  ],
+  "youtu.be": [
+   "https://youtu.be/S5u1iQeVmVY"
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+Activity ID,Title,Date,Room (record),Hours (record),Participants recorded,Photo,File exists,Near-duplicate group (0=none),References in site,Association status
+a1,"Kursus TECC Smart Teaching, Hari 1 (TECC 2.0)",21 Jan 2026,tecc2,6,not recorded,assets/images/lampiran/taklimat-tecc20-21jan2026-a.webp,True,5,7,"Associated by filename and record; coordinator to confirm; NEAR-DUPLICATE of another photo, review"
+a1,"Kursus TECC Smart Teaching, Hari 1 (TECC 2.0)",21 Jan 2026,tecc2,6,not recorded,assets/images/lampiran/taklimat-tecc20-21jan2026-b.webp,True,4,5,"Associated by filename and record; coordinator to confirm; NEAR-DUPLICATE of another photo, review"
+a2,Ujian Lisan MUET Sesi 1/2026 (bilik kuarantin calon),13–22 Apr 2026,tecc2,27,not recorded,assets/images/lampiran/susun-atur-ujian-muet-apr2026.webp,True,0,6,Associated by filename and record; coordinator to confirm
+c5,Bengkel RMI Future · Green Screen & VR,2 Jul 2026,tecc4,9,not recorded,assets/images/gallery/tecc4-bengkel-green-screen-rakaman.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c5,Bengkel RMI Future · Green Screen & VR,2 Jul 2026,tecc4,9,not recorded,assets/images/gallery/tecc4-bengkel-rmi-future-penyampaian.webp,True,0,4,Associated by filename and record; coordinator to confirm
+b4,Shooting Raya JPA · Green Screen,16 Mac 2026,tecc4,2,not recorded,assets/images/activity/c12-raya-jpa.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c10,PSH Digital Discovery · Web Wizard: From Idea to Live,11 Nov 2026,tecc4,3.83,not recorded,assets/images/platform/webwizard-sesi-1.webp,True,0,6,Associated by filename and record; coordinator to confirm
+c10,PSH Digital Discovery · Web Wizard: From Idea to Live,11 Nov 2026,tecc4,3.83,not recorded,assets/images/platform/webwizard-sesi-2.webp,True,0,4,Associated by filename and record; coordinator to confirm
+p0,PSH Digital Discovery · Canvas (sesi rakaman bersama Che Azlina),12 Nov 2026,tecc4,4,not recorded,assets/images/platform/canvas-magic-sesi.webp,True,0,6,Associated by filename and record; coordinator to confirm
+c11,"ARCHI-SPACE · Immersive XR (DCA40462), 7 sesi Khamis tanpa tempahan",15 Jan–16 Apr 2026,tecc4,21,not recorded,assets/images/archi/archi-vr-orientasi-stesen.webp,True,0,5,Associated by filename and record; coordinator to confirm
+c11,"ARCHI-SPACE · Immersive XR (DCA40462), 7 sesi Khamis tanpa tempahan",15 Jan–16 Apr 2026,tecc4,21,not recorded,assets/images/archi/vr-session-lecturer-guidance.webp,True,0,7,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-kamera-360.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-lawatan-makmal-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-makmal.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-pemerhatian-kelas.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-skrin-dewan.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-skrin-elearning.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c3,Lawatan BIPD ke TECC PD,29 Apr 2026,tecc4,4,not recorded,assets/images/activity/c3-bipd-taklimat-dewan.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c6,Persediaan AKRI / TECC Sharing / ARIF,19–20 Ogos 2026,tecc4,10.75,not recorded,assets/images/activity/c6-arif-hotel-kl.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c6,Persediaan AKRI / TECC Sharing / ARIF,19–20 Ogos 2026,tecc4,10.75,not recorded,assets/images/activity/c6-bengkel-prep-akri.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c6,Persediaan AKRI / TECC Sharing / ARIF,19–20 Ogos 2026,tecc4,10.75,not recorded,assets/images/activity/c6-pasukan-sudut-kawalan.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c6,Persediaan AKRI / TECC Sharing / ARIF,19–20 Ogos 2026,tecc4,10.75,not recorded,assets/images/activity/c6-sesi-meja-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c6,Persediaan AKRI / TECC Sharing / ARIF,19–20 Ogos 2026,tecc4,10.75,not recorded,assets/images/activity/c6-sesi-meja-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,4–15 Sep 2026,tecc4,96,not recorded,assets/images/activity/c17-cetakan-foto.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,4–15 Sep 2026,tecc4,96,not recorded,assets/images/activity/c17-jubah-vvip.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,4–15 Sep 2026,tecc4,96,not recorded,assets/images/activity/c17-konvo.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),15 Okt 2026,tecc4,8,not recorded,assets/images/activity/c24-grup-ceria.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),15 Okt 2026,tecc4,8,not recorded,assets/images/activity/c24-grup-tecc40-banner.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),15 Okt 2026,tecc4,8,not recorded,assets/images/activity/c24-ketibaan-kumpulan.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),15 Okt 2026,tecc4,8,not recorded,assets/images/activity/c24-pelajar-skrin-xr.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),15 Okt 2026,tecc4,8,not recorded,assets/images/activity/c24-pelajar-vr-pensyarah.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c21,Kick Off TECC 4.0,8 Jul 2025,tecc4,3,not recorded,assets/images/activity/c21-kick-off.webp,True,0,5,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-bilik-sebelum.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-pasukan-pemasang.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-pemasang-rak.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-pemasangan-led.webp,True,0,4,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-peralatan-dipasang.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,11–15 Ogos 2025,tecc4,45,not recorded,assets/images/activity/c22-rangka-led.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pemasangan-pelekat-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pemasangan-pelekat-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pemasangan-pelekat-3.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pemasangan-pelekat-4.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pintu-digital-eyez.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,1 Nov 2025 (Sabtu),tecc4,8,not recorded,assets/images/activity/p1-pintu-kaca-berfros.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pandu-vr-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pandu-vr-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pengarah-cuba-vr-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pengarah-demonstrasi-vr.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pengarah-vr-senyum.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-pengarah-vr-simulasi.webp,True,0,3,Associated by filename and record; coordinator to confirm
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,Okt 2025 (siaran 16 Okt 2025),tecc4,,not recorded,assets/images/activity/p4-podcast-skrin-hijau.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e70-akri-persediaan-kumpulan-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e70-akri-persediaan-kumpulan-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e70-akri-persediaan-kumpulan-3.webp,True,0,2,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e70-akri-persediaan-kumpulan-4.webp,True,0,2,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e73-akri-pitching-skrin-led.webp,True,1,3,"Associated by filename and record; coordinator to confirm; NEAR-DUPLICATE of another photo, review"
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e74-akri-perbincangan-1.webp,True,0,3,Associated by filename and record; coordinator to confirm
+c8,Persediaan Finalis AKRI,9–16 Nov 2026,tecc4,31.17,not recorded,assets/images/activity/e74-akri-perbincangan-2.webp,True,0,3,Associated by filename and record; coordinator to confirm
+a3,Mesyuarat Jabatan Pengajian Am Bil. 2/2026,23 Jun 2026,tecc2,5.25,not recorded,assets/images/gallery/tecc2-mesyuarat-jpa-jun2026.webp,True,0,4,Associated by filename and record; coordinator to confirm
+a1b,Lawatan delegasi Darul Quran ke TECC,27 Jan 2026,tecc2,2,not recorded,,,,,No photo matched in package
+a1c,Penggunaan ditempah (catatan log kunci),7 Mac 2026,tecc2,3,not recorded,,,,,No photo matched in package
+a3b,Mesyuarat UBI,24 Jun 2026,tecc2,4,not recorded,,,,,No photo matched in package
+a5,Tempahan terus dan penggunaan tanpa tempahan oleh pensyarah (log kunci),Jul–Okt 2026,tecc2,35.25,not recorded,,,,,No photo matched in package
+a4,Latihan debat (JPA/UBI),11–13 Sep 2026,tecc2,12,not recorded,,,,,No photo matched in package
+a6,Mesyuarat CSR Jabatan Pengajian Am,6 Nov 2026,tecc2,2,not recorded,,,,,No photo matched in package
+a7,Aktiviti Ko-Kurikulum (English Club),Sesi I 2026/2027 · setiap Rabu,tecc2,42,not recorded,,,,,No photo matched in package
+a8,Penyelenggaraan dan pengemasan bilik TECC 2.0,Sepanjang minggu kuliah · setiap Jumaat,tecc2,45,not recorded,,,,,No photo matched in package
+b1,Set VR (JKA),26 Feb 2026,tecc4,,not recorded,,,,,No photo matched in package
+b2,Skrin Hijau (JKA),4–6 Mac 2026,tecc4,,not recorded,,,,,No photo matched in package
+b3,Set VR (JKA),12 Mac 2026,tecc4,,not recorded,,,,,No photo matched in package
+b5,Set VR (JKA),9 Apr 2026,tecc4,,not recorded,,,,,No photo matched in package
+b6,Lawatan KPT dan AKEPT: persediaan delegasi ASEAN,29 Jul 2026,tecc4,,not recorded,,,,,No photo matched in package
+b7,Tempahan Class Room berulang (pelbagai jabatan),Jul–Okt 2026,tecc4,,not recorded,,,,,No photo matched in package
+a9,Bengkel Peer Checking,22 Jun 2026,tecc2,8,not recorded,,,,,No photo matched in package
+c1,Kursus TECC Smart Teaching · Hari 2,22 Jan 2026,tecc4,6,not recorded,,,,,No photo matched in package
+c2,PPD Lecturers Go Live! Green Screen & OBS · Bengkel Pengenalan TECC 4.0,28–29 Jan 2026,tecc4,18,not recorded,,,,,No photo matched in package
+c4,Bengkel TikTok Tutor,10–11 Jun 2026,tecc4,16,not recorded,,,,,No photo matched in package
+c7,Kursus EV-XPLORE · VR dalam Pendidikan Teknikal,30 Okt 2026,tecc4,9,15,,,,,No photo matched in package
+c9,Latihan perisian dan bengkel Simlab (VR TECC 4.0),18–19 Ogos 2025,tecc4,16,5,,,,,No photo matched in package
+p2a,Bengkel Video AI · Fasa 1 (penceramah dalaman),12–13 Mei 2026,tecc4,,not recorded,,,,,No photo matched in package
+p3,Pembangunan Portal Booking,26 Jan–8 Apr 2026,tecc4,,not recorded,,,,,No photo matched in package
+p5,Pemasangan TECC 4.0,2026,tecc4,,not recorded,,,,,No photo matched in package
+c12,Shooting Raya JPA · jam sebelum tempahan,16 Mac 2026 (10:00–11:00),tecc4,1,not recorded,,,,,No photo matched in package
+c13,Rakaman Perkongsian Ramadan,2 Mac 2026,tecc4,4,not recorded,,,,,No photo matched in package
+c14,Taklimat SOLS bersama Pengarah & TPA,10 Mac 2026,tecc4,2,not recorded,,,,,No photo matched in package
+c15,Lawatan Kolaborasi,9 Feb 2026,tecc4,8,not recorded,,,,,No photo matched in package
+c16,Shooting Raya AMP,11 Mac 2026,tecc4,2,not recorded,,,,,No photo matched in package
+c18,GENACITY 4.0 · persediaan pitching inovasi kepada Dr Chuah Kee Man,9–13 Feb 2026,tecc4,37,not recorded,,,,,No photo matched in package
+c19,GENACITY 4.0 · persediaan presentasi Gen AI Sharing Carnival,27 Mac–2 Apr 2026,tecc4,37,not recorded,,,,,No photo matched in package
+c20,Pengemasan dan pembersihan mingguan bilik TECC 4.0,Setiap Jumaat 2026,tecc4,94,not recorded,,,,,No photo matched in package
+c23,Latihan penggunaan peralatan TECC 4.0,20 Ogos 2025,tecc4,8,not recorded,,,,,No photo matched in package
+tk1,"OBS STUDIO STARTER: Create, Record & Share Digital Learning Content",14 Apr 2026,tecc4,,not recorded,,,,,No photo matched in package
+tk2,Bengkel Pembangunan eBook Interaktif: eBOOK CREATOR,5–6 Mei 2026,tecc4,,not recorded,,,,,No photo matched in package
+tk3,Bengkel Pembangunan Kursus Micro-Credential (Siri 1),27 Mei 2026,tecc4,,not recorded,,,,,No photo matched in package
+tk4,Lawatan Penanda Aras ke Politeknik Sultan Salahuddin Abdul Aziz Shah (PSA),10 Jun 2026,tecc4,,not recorded,,,,,No photo matched in package
+tk5,CIDOS POWER-UP: Empowering Digital Teaching & Learning,2 Jul 2026,tecc4,,not recorded,,,,,No photo matched in package
+tk6,Bengkel Pembangunan Kursus Micro-Credential (Siri 2),14 Jul 2026,tecc4,,not recorded,,,,,No photo matched in package
