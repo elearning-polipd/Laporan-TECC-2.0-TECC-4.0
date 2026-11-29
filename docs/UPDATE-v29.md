@@ -31,3 +31,4 @@ Upload the ZIP contents to the repository root (keep folders). The ZIP has no `.
 - Sasaran TECC 2.0 75–80% setiap semester disahkan daripada Garis Panduan TECC 2.0 (Dasar Pusat 2023–2027, Elemen 2 item 11).
 - Dokumen rasmi SKT/KPI sebenarnya ada dalam Drive pengguna; kenyataan lama "tidak dibekalkan" dalam dokumen v29 adalah salah. Lihat Google Sheet "TECC 2026 | SKT-KPI-Teras Register".
 - Nota: docs/AUDIT-v29.md masih memaparkan angka lama 641.82 j sebagai keadaan audit asal.
+- Laman utama, bahagian Platform digital: (1) bahagian kini sejajar dengan lebar halaman, sebelum ini melekat pada tepi skrin kerana `.v23 #pf22 .pf` membuang jidar; (2) butang "Lihat di sini" tidak lagi ditambah pada pautan dalaman; (3) pautan "Lihat foto" yang lapuk pada kad Web Wizard dan Canvas Magic dibuang.
