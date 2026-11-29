@@ -1,0 +1,1 @@
+v28: dedicated BM SKT/KPI mapping page, room and criterion filters, programme/record/evidence links and CSV verification. Criteria inherited from v27, not independently verified against original SKT/KPI PDFs. No KPI achievement totals, star ratings or hours changed. External previews and browser rendering not tested. Room assignments follow v27, unresolved programmes flagged.

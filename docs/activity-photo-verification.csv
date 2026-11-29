@@ -1,0 +1,101 @@
+Activity ID,Title,Room,Date,Photo path,Review status
+a1,"Kursus TECC Smart Teaching, Hari 1 (TECC 2.0)",tecc2,"{'bm': '21 Jan 2026', 'en': '21 Jan 2026'}",assets/images/gallery/tecc2-sesi-1.webp,Verify association
+a1,"Kursus TECC Smart Teaching, Hari 1 (TECC 2.0)",tecc2,"{'bm': '21 Jan 2026', 'en': '21 Jan 2026'}",assets/images/lampiran/taklimat-tecc20-21jan2026-a.webp,Verify association
+a1,"Kursus TECC Smart Teaching, Hari 1 (TECC 2.0)",tecc2,"{'bm': '21 Jan 2026', 'en': '21 Jan 2026'}",assets/images/lampiran/taklimat-tecc20-21jan2026-b.webp,Verify association
+a1b,Lawatan delegasi Darul Quran ke TECC,tecc2,"{'bm': '27 Jan 2026', 'en': '27 Jan 2026'}",,No mapped photo
+a1c,Penggunaan ditempah (catatan log kunci),tecc2,"{'bm': '7 Mac 2026', 'en': '7 Mar 2026'}",,No mapped photo
+a2,Ujian Lisan MUET Sesi 1/2026 (bilik kuarantin calon),tecc2,"{'bm': '13–22 Apr 2026', 'en': '13–22 Apr 2026'}",assets/images/lampiran/susun-atur-ujian-muet-apr2026.webp,Verify association
+a3,Mesyuarat Jabatan Pengajian Am Bil. 2/2026,tecc2,"{'bm': '23 Jun 2026', 'en': '23 Jun 2026'}",assets/images/gallery/tecc2-mesyuarat-jpa-jun2026.webp,Verify association
+a3b,Mesyuarat UBI,tecc2,"{'bm': '24 Jun 2026', 'en': '24 Jun 2026'}",,No mapped photo
+a5,Tempahan terus dan penggunaan tanpa tempahan oleh pensyarah (log kunci),tecc2,"{'bm': 'Jul–Okt 2026', 'en': 'Jul–Oct 2026'}",,No mapped photo
+a4,Latihan debat (JPA/UBI),tecc2,"{'bm': '11–13 Sep 2026', 'en': '11–13 Sep 2026'}",,No mapped photo
+a6,Mesyuarat CSR Jabatan Pengajian Am,tecc2,"{'bm': '6 Nov 2026', 'en': '6 Nov 2026'}",,No mapped photo
+a7,Aktiviti Ko-Kurikulum (English Club),tecc2,"{'bm': 'Sesi I 2026/2027 · setiap Rabu', 'en': 'Session I 2026/2027 · every Wednesday'}",,No mapped photo
+a8,Penyelenggaraan dan pengemasan bilik TECC 2.0,tecc2,"{'bm': 'Sepanjang minggu kuliah · setiap Jumaat', 'en': 'Teaching weeks · every Friday'}",,No mapped photo
+b1,Set VR (JKA),tecc4,"{'bm': '26 Feb 2026', 'en': '26 Feb 2026'}",,No mapped photo
+b2,Skrin Hijau (JKA),tecc4,"{'bm': '4–6 Mac 2026', 'en': '4–6 Mar 2026'}",,No mapped photo
+b3,Set VR (JKA),tecc4,"{'bm': '12 Mac 2026', 'en': '12 Mar 2026'}",,No mapped photo
+b4,Shooting Raya JPA · Green Screen,tecc4,"{'bm': '16 Mac 2026', 'en': '16 Mar 2026'}",assets/images/activity/c12-raya-jpa.webp,Verify association
+b5,Set VR (JKA),tecc4,"{'bm': '9 Apr 2026', 'en': '9 Apr 2026'}",,No mapped photo
+b6,Lawatan KPT dan AKEPT: persediaan delegasi ASEAN,tecc4,"{'bm': '29 Jul 2026', 'en': '29 Jul 2026'}",,No mapped photo
+b7,Tempahan Class Room berulang (pelbagai jabatan),tecc4,"{'bm': 'Jul–Okt 2026', 'en': 'Jul–Oct 2026'}",,No mapped photo
+a9,Bengkel Peer Checking,tecc2,"{'bm': '22 Jun 2026', 'en': '22 Jun 2026'}",,No mapped photo
+c1,Kursus TECC Smart Teaching · Hari 2,tecc4,"{'bm': '22 Jan 2026', 'en': '22 Jan 2026'}",,No mapped photo
+c2,PPD Lecturers Go Live! Green Screen & OBS · Bengkel Pengenalan TECC 4.0,tecc4,"{'bm': '28–29 Jan 2026', 'en': '28–29 Jan 2026'}",,No mapped photo
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-kamera-360.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-lawatan-makmal-2.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-makmal.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-pemerhatian-kelas.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-skrin-dewan.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-skrin-elearning.webp,Verify association
+c3,Lawatan BIPD ke TECC PD,tecc4,"{'bm': '29 Apr 2026', 'en': '29 Apr 2026'}",assets/images/activity/c3-bipd-taklimat-dewan.webp,Verify association
+c4,Bengkel TikTok Tutor,tecc4,"{'bm': '10–11 Jun 2026', 'en': '10–11 Jun 2026'}",,No mapped photo
+c5,Bengkel RMI Future · Green Screen & VR,tecc4,"{'bm': '2 Jul 2026', 'en': '2 Jul 2026'}",assets/images/gallery/tecc4-bengkel-green-screen-rakaman.webp,Verify association
+c5,Bengkel RMI Future · Green Screen & VR,tecc4,"{'bm': '2 Jul 2026', 'en': '2 Jul 2026'}",assets/images/gallery/tecc4-bengkel-rmi-future-penyampaian.webp,Verify association
+c6,Persediaan AKRI / TECC Sharing / ARIF,tecc4,"{'bm': '19–20 Ogos 2026', 'en': '19–20 Aug 2026'}",assets/images/activity/c6-arif-hotel-kl.webp,Verify association
+c6,Persediaan AKRI / TECC Sharing / ARIF,tecc4,"{'bm': '19–20 Ogos 2026', 'en': '19–20 Aug 2026'}",assets/images/activity/c6-bengkel-prep-akri.webp,Verify association
+c6,Persediaan AKRI / TECC Sharing / ARIF,tecc4,"{'bm': '19–20 Ogos 2026', 'en': '19–20 Aug 2026'}",assets/images/activity/c6-pasukan-sudut-kawalan.webp,Verify association
+c6,Persediaan AKRI / TECC Sharing / ARIF,tecc4,"{'bm': '19–20 Ogos 2026', 'en': '19–20 Aug 2026'}",assets/images/activity/c6-sesi-meja-1.webp,Verify association
+c6,Persediaan AKRI / TECC Sharing / ARIF,tecc4,"{'bm': '19–20 Ogos 2026', 'en': '19–20 Aug 2026'}",assets/images/activity/c6-sesi-meja-2.webp,Verify association
+c7,Kursus EV-XPLORE · VR dalam Pendidikan Teknikal,tecc4,"{'bm': '30 Okt 2026', 'en': '30 Oct 2026'}",,No mapped photo
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e70-akri-persediaan-kumpulan-1.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e70-akri-persediaan-kumpulan-2.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e70-akri-persediaan-kumpulan-3.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e70-akri-persediaan-kumpulan-4.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e73-akri-pitching-skrin-led-2.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e73-akri-pitching-skrin-led.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e74-akri-perbincangan-1.webp,Verify association
+c8,Persediaan Finalis AKRI,tecc4,"{'bm': '9–16 Nov 2026', 'en': '9–16 Nov 2026'}",assets/images/activity/e74-akri-perbincangan-2.webp,Verify association
+c9,Latihan perisian dan bengkel Simlab (VR TECC 4.0),tecc4,"{'bm': '18–19 Ogos 2025', 'en': '18–19 Aug 2025'}",,No mapped photo
+p0,PSH Digital Discovery · Canvas (sesi rakaman bersama Che Azlina),tecc4,"{'bm': '12 Nov 2026', 'en': '12 Nov 2026'}",assets/images/platform/canvas-magic-sesi.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pemasangan-pelekat-1.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pemasangan-pelekat-2.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pemasangan-pelekat-3.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pemasangan-pelekat-4.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pintu-digital-eyez.webp,Verify association
+p1,Pemasangan tinted dan pelekat pintu bilik TECC 4.0,tecc4,"{'bm': '1 Nov 2025 (Sabtu)', 'en': '1 Nov 2025 (Saturday)'}",assets/images/activity/p1-pintu-kaca-berfros.webp,Verify association
+p2a,Bengkel Video AI · Fasa 1 (penceramah dalaman),tecc4,"{'bm': '12–13 Mei 2026', 'en': '12–13 May 2026'}",,No mapped photo
+p2,Bengkel Video AI · Fasa 2 (penceramah industri),tecc4,"{'bm': '3–4 Ogos 2026', 'en': '3–4 Aug 2026'}",,No mapped photo
+p3,Pembangunan Portal Booking,tecc4,"{'bm': '26 Jan–8 Apr 2026', 'en': '26 Jan–8 Apr 2026'}",,No mapped photo
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pandu-vr-1.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pandu-vr-2.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pengarah-cuba-vr-1.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pengarah-demonstrasi-vr.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pengarah-vr-senyum.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-pengarah-vr-simulasi.webp,Verify association
+p4,Lawatan Pengarah ke TECC 4.0: percubaan peralatan dan podcast,tecc4,"{'bm': 'Okt 2025 (siaran 16 Okt 2025)', 'en': 'Oct 2025 (post dated 16 Oct 2025)'}",assets/images/activity/p4-podcast-skrin-hijau.webp,Verify association
+p5,Pemasangan TECC 4.0,tecc4,"{'bm': '2026', 'en': '2026'}",,No mapped photo
+c10,PSH Digital Discovery · Web Wizard: From Idea to Live,tecc4,"{'bm': '11 Nov 2026', 'en': '11 Nov 2026'}",assets/images/platform/webwizard-sesi-1.webp,Verify association
+c10,PSH Digital Discovery · Web Wizard: From Idea to Live,tecc4,"{'bm': '11 Nov 2026', 'en': '11 Nov 2026'}",assets/images/platform/webwizard-sesi-2.webp,Verify association
+c11,"ARCHI-SPACE · Immersive XR (DCA40462), 7 sesi Khamis tanpa tempahan",tecc4,"{'bm': '15 Jan–16 Apr 2026', 'en': '15 Jan–16 Apr 2026'}",assets/images/archi/archi-vr-orientasi-stesen.webp,Verify association
+c11,"ARCHI-SPACE · Immersive XR (DCA40462), 7 sesi Khamis tanpa tempahan",tecc4,"{'bm': '15 Jan–16 Apr 2026', 'en': '15 Jan–16 Apr 2026'}",assets/images/archi/vr-session-lecturer-guidance.webp,Verify association
+c12,Shooting Raya JPA · jam sebelum tempahan,tecc4,"{'bm': '16 Mac 2026 (10:00–11:00)', 'en': '16 Mar 2026 (10:00–11:00)'}",,No mapped photo
+c13,Rakaman Perkongsian Ramadan,tecc4,"{'bm': '2 Mac 2026', 'en': '2 Mar 2026'}",,No mapped photo
+c14,Taklimat SOLS bersama Pengarah & TPA,tecc4,"{'bm': '10 Mac 2026', 'en': '10 Mar 2026'}",,No mapped photo
+c15,Lawatan Kolaborasi,tecc4,"{'bm': '9 Feb 2026', 'en': '9 Feb 2026'}",,No mapped photo
+c16,Shooting Raya AMP,tecc4,"{'bm': '11 Mac 2026', 'en': '11 Mar 2026'}",,No mapped photo
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,tecc4,"{'bm': '4–15 Sep 2026', 'en': '4–15 Sep 2026'}",assets/images/activity/c17-cetakan-foto.webp,Verify association
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,tecc4,"{'bm': '4–15 Sep 2026', 'en': '4–15 Sep 2026'}",assets/images/activity/c17-jubah-vvip.webp,Verify association
+c17,JK Fotografi Konvokesyen Zon Selatan · bilik gerakan,tecc4,"{'bm': '4–15 Sep 2026', 'en': '4–15 Sep 2026'}",assets/images/activity/c17-konvo.webp,Verify association
+c18,GENACITY 4.0 · persediaan pitching inovasi kepada Dr Chuah Kee Man,tecc4,"{'bm': '9–13 Feb 2026', 'en': '9–13 Feb 2026'}",,No mapped photo
+c19,GENACITY 4.0 · persediaan presentasi Gen AI Sharing Carnival,tecc4,"{'bm': '27 Mac–2 Apr 2026', 'en': '27 Mar–2 Apr 2026'}",,No mapped photo
+c20,Pengemasan dan pembersihan mingguan bilik TECC 4.0,tecc4,"{'bm': 'Setiap Jumaat 2026', 'en': 'Every Friday 2026'}",,No mapped photo
+c21,Kick Off TECC 4.0,tecc4,"{'bm': '8 Jul 2025', 'en': '8 Jul 2025'}",assets/images/activity/c21-kick-off.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-bilik-sebelum.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-pasukan-pemasang.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-pemasang-rak.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-pemasangan-led.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-peralatan-dipasang.webp,Verify association
+c22,Pembekalan dan pemasangan peralatan TECC 4.0,tecc4,"{'bm': '11–15 Ogos 2025', 'en': '11–15 Aug 2025'}",assets/images/activity/c22-rangka-led.webp,Verify association
+c23,Latihan penggunaan peralatan TECC 4.0,tecc4,"{'bm': '20 Ogos 2025', 'en': '20 Aug 2025'}",,No mapped photo
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),tecc4,"{'bm': '15 Okt 2026', 'en': '15 Oct 2026'}",assets/images/activity/c24-grup-ceria.webp,Verify association
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),tecc4,"{'bm': '15 Okt 2026', 'en': '15 Oct 2026'}",assets/images/activity/c24-grup-tecc40-banner.webp,Verify association
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),tecc4,"{'bm': '15 Okt 2026', 'en': '15 Oct 2026'}",assets/images/activity/c24-ketibaan-kumpulan.webp,Verify association
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),tecc4,"{'bm': '15 Okt 2026', 'en': '15 Oct 2026'}",assets/images/activity/c24-pelajar-skrin-xr.webp,Verify association
+c24,Lawatan penilaian pelajar Kolej Komuniti Bukit Beruang (Kursus Penyelenggaraan Kenderaan Hybrid dan Elektrik),tecc4,"{'bm': '15 Okt 2026', 'en': '15 Oct 2026'}",assets/images/activity/c24-pelajar-vr-pensyarah.webp,Verify association
+tk1,"OBS STUDIO STARTER: Create, Record & Share Digital Learning Content",tecc4,"{'bm': '14 Apr 2026', 'en': '14 Apr 2026'}",,No mapped photo
+tk2,Bengkel Pembangunan eBook Interaktif: eBOOK CREATOR,tecc4,"{'bm': '5–6 Mei 2026', 'en': '5–6 May 2026'}",,No mapped photo
+tk3,Bengkel Pembangunan Kursus Micro-Credential (Siri 1),tecc4,"{'bm': '27 Mei 2026', 'en': '27 May 2026'}",,No mapped photo
+tk4,Lawatan Penanda Aras ke Politeknik Sultan Salahuddin Abdul Aziz Shah (PSA),tecc4,"{'bm': '10 Jun 2026', 'en': '10 Jun 2026'}",,No mapped photo
+tk5,CIDOS POWER-UP: Empowering Digital Teaching & Learning,tecc4,"{'bm': '2 Jul 2026', 'en': '2 Jul 2026'}",,No mapped photo
+tk6,Bengkel Pembangunan Kursus Micro-Credential (Siri 2),tecc4,"{'bm': '14 Jul 2026', 'en': '14 Jul 2026'}",,No mapped photo

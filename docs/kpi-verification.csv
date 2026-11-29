@@ -1,0 +1,21 @@
+ID,Program,Room,Criteria,Type,Activity IDs,Status,Note
+tecc2-report,Laporan penggunaan TECC 2.0,tecc2,skt6,Pelaporan,"a1,a1b,a1c,a2,a3,a3b,a5,a4,a6,a7,a8,a9",Semakan diperlukan,Rekod penggunaan asal; jam bukan bilangan produk KPI.
+tecc4-report,Laporan penggunaan TECC 4.0,tecc4,skt6,Pelaporan,"b1,b2,b3,b4,b5,b6,b7,c1,c2,c3,c4,c5,c6,c7,c8,c9,p0,p1,p2a,p2,p3,p4,p5,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,tk1,tk2,tk3,tk4,tk5,tk6",Semakan diperlukan,Rekod penggunaan asal; jam bukan bilangan produk KPI.
+archi,ARCHI-SPACE · Immersive XR,tecc4,"kpi14,blx",Produk / PdP,c11,Semakan diperlukan,Kelayakan produk dan BLX perlu disahkan; tangkap skrin bukan foto kehadiran.
+web,Web Wizard,tecc4,kpi14,Latihan / bahan,c10,Semakan diperlukan,"Sesi dalam talian; rekod v27 TECC 4.0, bukan bukti produk peserta."
+canvas,Canvas Magic,tecc4,kpi14,Latihan / bahan,p0,Semakan diperlukan,p0 ialah sesi rakaman; jangan samakan dengan sesi bengkel 12 Nov.
+flow,Powerful Video with Flow,external,kpi14,Latihan / bahan,,Semakan diperlukan,"Makmal komputer, bukan penggunaan bilik TECC."
+enquiry,Enquiry Logic Lab,tecc4,"kpi14,blx",Produk / PdP,,Semakan diperlukan,Tangkap skrin platform; semak rekod sesi dan kelayakan AI/BLX.
+safety,Safety Talk Lab,tecc4,"kpi14,blx",Produk / PdP,,Semakan diperlukan,Tangkap skrin platform; semak rekod sesi dan kelayakan AI/BLX.
+ev,EV-XPLORE,tecc4,kpi14,Latihan VR,c7,Semakan diperlukan,Program berasingan daripada lawatan KK Bukit Beruang; bukan bukti produk VR siap.
+kk,KK Bukit Beruang,tecc4,skt6,Kolaborasi,c24,Semakan diperlukan,
+podium,TECC Podium / GENACITY,tecc4,kpi14,Produk calon / latihan,"c18,c19",Semakan diperlukan,Rekod persediaan GENACITY; bukti produk Podium khusus belum dipadankan.
+video,Pembangunan Video AI,tecc4,kpi14,Latihan / bahan,"p2a,p2",Semakan diperlukan,
+tiktok,TikTok Tutor,tecc4,kpi14,Latihan,c4,Semakan diperlukan,
+micro,Micro-credential,tecc4,kpi19,Latihan / platform,"tk3,tk6",Semakan diperlukan,Pembangunan kursus tidak membuktikan pensijilan.
+cidos,CIDOS POWER-UP,tecc4,blx,Latihan / platform,tk5,Semakan diperlukan,BLX perlu data kursus sebenar; latihan bukan pencapaian BLX.
+sols,SOLS AI,tecc4,skt6,Taklimat,c14,Semakan diperlukan,Taklimat sahaja; bukan produk KPI.
+camp,CAMP21 PMKL,pending,"kpi14,blx",Calon pemetaan,,Semakan diperlukan,Lokasi dan pelaksanaan PdP perlu disahkan; tidak dikira sebagai penggunaan bilik.
+dt,SMART DT JKE,pending,"kpi14,blx",Calon pemetaan,,Semakan diperlukan,Lokasi dan pelaksanaan PdP perlu disahkan; tidak dikira sebagai penggunaan bilik.
+notebook,Gemini Notebook / NotebookLM,pending,"kpi14,blx",Calon pemetaan,,Semakan diperlukan,Lokasi dan pelaksanaan PdP perlu disahkan; tidak dikira sebagai penggunaan bilik.
+sendayan,SMK Sendayan,pending,skt6,Kolaborasi,,Semakan diperlukan,Rekod dan lokasi perlu dipadankan.
