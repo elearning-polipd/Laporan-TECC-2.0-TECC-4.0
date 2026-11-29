@@ -2,7 +2,7 @@
 (function(){
 const P='assets/images/icons/',$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const img=(n,c)=>{const i=document.createElement('img');i.src=P+n+'.webp';i.alt='';i.width=48;i.height=48;i.decoding='async';i.setAttribute('aria-hidden','true');i.className='ico '+(c||'');return i};
-const TAB={intro:'pengenalan',admin:'pentadbiran',dash:'dashboard',usage:'penggunaan',analysis:'analisis',highlights:'sorotan',improve:'penambahbaikan',attach:'lampiran'};
+const TAB={intro:'pengenalan',ele1:'kelas',admin:'pentadbiran',dash:'dashboard',usage:'penggunaan',analysis:'analisis',highlights:'sorotan',improve:'penambahbaikan',attach:'lampiran'};
 const LEG=['kelas','tecc2-kolaboratif','jabatan','tempahan','semak','pentadbiran'];
 const GF={room:'tecc2-kolaboratif',prog:'jabatan',plat:'pautan',all:'sorotan'};
 function run(){

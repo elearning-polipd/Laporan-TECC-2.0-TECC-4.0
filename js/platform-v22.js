@@ -74,7 +74,7 @@ function home(){
 function place(){
  var html,anchor,mode;
  if($('#innovation')){html=archi();anchor=$('#innovation');mode='after'}
- else if($('#sharing')&&$('#modules')){html=muet();anchor=$('#sharing');mode='before'}
+ else if($('#sharing')&&$('#modules')){html=muet();anchor=$('#modules');mode='after'}
  else if($('#bukti')){html=home();anchor=$('#bukti');mode='after'}
  else return;
  var old=$('#pf22');var d=document.createElement('section');d.id='pf22';d.className='pf22 report-section';d.innerHTML=html;

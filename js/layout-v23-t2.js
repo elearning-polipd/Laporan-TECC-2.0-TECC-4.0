@@ -8,7 +8,8 @@ admin:[['admin','Pengurusan ruang','Space management'],['sop','SOP','SOP']],
 dash:[['dash','Risikan penggunaan','Usage insight']],
 usage:[['utility','Ringkasan','Summary'],['timetable','Jadual','Timetable'],['roomtl','Garis masa','Timeline']],
 analysis:[['analysis','Dapatan utama','Key findings'],['rubric','Rubrik bintang','Star rubric']],
-highlights:[['modules','Modul PdP','Teaching modules'],['pf22','Platform','Platforms'],['sharing','Penyebarluasan','Dissemination'],['gal2','Galeri','Gallery']]};
+ele1:[['t2e1','Item rubrik','Rubric items'],['modules','Modul PdP','Teaching modules'],['pf22','Platform','Platforms']],
+highlights:[['sharing','Penyebarluasan','Dissemination'],['gal2','Galeri','Gallery']]};
 function fix(){
  var z=document.getElementById('zones'),p=document.getElementById('profile');
  if(z&&p&&!document.getElementById('v23vm')){var vm=z.querySelector('.vm');
