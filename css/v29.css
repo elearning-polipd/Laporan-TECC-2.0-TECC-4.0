@@ -1,0 +1,28 @@
+/* v29 shared refinements: nav wrapping, focus, contrast, overflow. Loaded last on every page. Safe to delete. */
+body{overflow-x:clip}
+.nav a{white-space:nowrap}
+@media (min-width:801px) and (max-width:1320px){.nav{gap:16px}.nav a{font-size:12.5px}.topbar .brand small{display:none}}
+:focus-visible{outline:3px solid #12302a;outline-offset:2px;box-shadow:0 0 0 2px #fff}
+.skip:focus{outline:3px solid #12302a}
+/* stray CTA at top of index / tecc / panduan: now a compact pill */
+.kpi-jump{display:inline-flex!important;align-items:center;gap:6px;background:#E6F7F0!important;color:#12302a!important;border:1px solid #7EE2BC!important;border-radius:99px!important;padding:8px 16px!important;font:700 13px/1.2 'DM Sans',Arial,sans-serif!important;text-decoration:none!important;margin:10px 0!important}
+.kpi-jump:hover{background:#B8FF3C!important}
+main>.kpi-jump{display:flex!important;width:fit-content;max-width:calc(100% - 36px);margin:12px auto 0!important}
+/* contrast: muted greys that measured below 4.5:1 */
+.muted,.small.muted,.fact small,.metric small,.doccard small,th,td:last-child,.section-num,.brand small,.lv-lab,.lv-comp,small[data-i18n],div[data-bm].section-num,.kicker.muted{color:#4f5254}
+.small.muted span{color:#4f5254}
+th,th *,.tablewrap th,.labelrow span,.labelrow span span{color:#4a4d50!important}
+.k29 th{color:inherit!important}
+.m{color:#b3321f!important}
+small[data-i18n="x122"]{color:#3d3a52!important}
+p[data-i18n="x183"]{color:#4a4a4a}
+p[data-i18n="x217"]{color:#4f4f4f}
+@media (max-width:800px){.rl .tabbar{margin-left:-16px!important;margin-right:-16px!important}}
+.tablewrap:focus-visible{outline:3px solid #12302a}
+.lv-sheet{color:#4f5254}
+small[data-i18n="x122"],small[data-i18n="x184"]{color:#26262f!important;opacity:1!important}
+
+/* v29: the maturity ladder must not look like an awarded level (project rule: never self-award AMBER..BEACON or stars) */
+.gk-ladder li.now{background:#fff!important;border:2px dashed #116b5b!important;box-shadow:none!important}
+.gk-ladder li.now:after{content:'Jangkaan umur'!important;background:#fff!important;color:#116b5b!important;border:1px solid #116b5b}
+html[lang=en] .gk-ladder li.now:after{content:'Age window'!important}
