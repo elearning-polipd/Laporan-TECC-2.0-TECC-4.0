@@ -77,7 +77,7 @@ d5:P('assets/images/activity/c3-bipd-kamera-360.webp','','29 Apr 2026','Lawatan 
 d6:P('assets/images/activity/c3-bipd-lawatan-makmal-2.webp','','29 Apr 2026','Lawatan BIPD: delegasi di makmal dan ruang pameran pencapaian','BIPD visit: the delegation in the lab and achievements display area','pend',''),
 d7:P('assets/images/activity/c3-bipd-skrin-dewan.webp','','29 Apr 2026','Lawatan BIPD: paparan eLearning POLIPD pada skrin interaktif di dewan','BIPD visit: the POLIPD eLearning platform on the interactive screen in the hall','pend','')};
 var M={t2:[A.s1,A.tk,A.kv,A.mu,A.mj,A.r1,A.r2,A.rg],
-t4:[A.b1,A.b3,A.b4,A.jg,A.b2,A.b5,A.d1,A.d2,A.d3,A.d4,A.d5,A.d6,A.d7,A.jd,A.jo,A.rl,A.ro,A.rk,A.ra,A.k5,A.k3,A.k1,A.k6,A.k4,A.k2,A.f1,A.f2,A.f4,A.f3],
+t4:[A.b1,A.b3,A.b4,A.jg,A.b2,A.b5,A.d1,A.d2,A.d3,A.d4,A.d5,A.d6,A.d7,A.jd,A.jo,A.rl,A.ro,A.rk,A.ra,A.k5,A.k3,A.k1,A.k4,A.k2,A.f1,A.f2,A.f4,A.f3],
 home:[A.s1,A.mu,A.mj,A.gs,A.rj,A.k5,A.b1],
 arc:[A.pm,A.p2,A.p3,A.t1,A.t2,A.t3,A.t4,A.v1,A.v2,A.v3,A.v4,A.v5,A.a5,A.a4],
 lamp:[]};

@@ -14,7 +14,7 @@ function run(){
  document.querySelectorAll('main .kicker').forEach(function(k){var re=/^\s*\d\d\s*[—-]\s*/;k.textContent=k.textContent.replace(re,'');['bm','en'].forEach(function(a){var v=k.dataset[a];if(v)k.dataset[a]=v.replace(re,'')})});
  var h='<div class="v23-nav-in">';
  ITEMS.forEach(function(it){if(document.getElementById(it[0]))h+='<a href="#'+it[0]+'" data-sec="'+it[0]+'" data-bm="'+it[1]+'" data-en="'+it[2]+'">'+(en()?it[2]:it[1])+'</a>'});
- h+='<a class="ext" href="tecc2.html" data-bm="TECC 2.0 ↗" data-en="TECC 2.0 ↗">TECC 2.0 ↗</a><a class="ext" href="tecc4.html">TECC 4.0 ↗</a><a class="ext" href="lampiran.html" data-bm="Lampiran ↗" data-en="Appendices ↗">'+(en()?'Appendices ↗':'Lampiran ↗')+'</a></div>';
+ h+='<a class="ext" href="tecc2.html" data-bm="TECC 2.0 ↗" data-en="TECC 2.0 ↗">TECC 2.0 ↗</a><a class="ext" href="tecc4.html">TECC 4.0 ↗</a><a class="ext" href="lampiran.html" data-bm="Lampiran ↗" data-en="Appendices ↗">'+(en()?'Appendices ↗':'Lampiran ↗')+'</a><a class="ext" href="skt-kpi.html" data-bm="SKT &amp; KPI ↗" data-en="SKT &amp; KPI ↗">SKT &amp; KPI ↗</a></div>';
  if(nav.dataset.built!==(en()?'en':'ms')){nav.innerHTML=h;nav.dataset.built=en()?'en':'ms'}
  spy()}
 function spy(){var links=[].slice.call(document.querySelectorAll('#v23nav a[data-sec]'));if(!links.length)return;
