@@ -30,3 +30,10 @@ html[lang=en] .gk-ladder li.now:after{content:'Age window'!important}
 /* v29.1: bahagian Platform digital di laman utama selaras dengan lebar halaman (.v23 #pf22 .pf membuang jidar) */
 #bukti + #pf22{width:calc(100% - 36px);max-width:1220px;margin-inline:auto}
 @media(max-width:640px){#bukti + #pf22{width:calc(100% - 32px)}}
+
+/* v29.1: menu bab TECC 2.0 (desktop): perkataan panjang seperti "Penambahbaikan" tidak dipotong di tengah */
+@media (min-width:901px){
+ .rl{grid-template-columns:252px minmax(0,1fr)!important}
+ .rl .tabbar .tabbtn{grid-template-columns:24px 22px minmax(0,1fr)!important;gap:7px!important;padding:12px 10px!important}
+ .rl .tabbar .tabbtn>span{overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;font-size:.84rem!important;line-height:1.25!important}
+}
