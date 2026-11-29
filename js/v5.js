@@ -46,18 +46,22 @@ function timeline(){const el=$('#timeline')||$('#roomtl');if(!el)return;const fi
  el.innerHTML=head('tlK','tlH','tlP')+'<div class="wrap">'+(fixed?'':'<div class="chips" role="group">'+rooms.map(r=>'<button class="chip'+(state.room===r[0]?' on':'')+'" data-room="'+r[0]+'">'+esc(r[1])+'</button>').join('')+'</div>')
  +(rm==='tecc4'?origin():'')+'<ol class="tl">'+items.map((a,i)=>{const m=+a.sort.slice(5,7);return '<li data-activity="'+esc(a.id)+'" class="tli rv '+a.room+'" style="--i:'+(i%6)+'"><span class="tlm">'+mon(m)+'</span><div class="tlc"><small>'+esc(L(a.date))+'</small><b>'+esc(L(a.title))+'</b><p>'+esc(L(a.note))+'</p></div></li>'}).join('')+'</ol></div>';
  $$('.chip[data-room]',el).forEach(b=>b.onclick=()=>{state.room=b.dataset.room;timeline();reveal()})}
+function vmBlock(C){return '<div class="vm"><div class="chips" role="group"><button class="chip'+(state.vm==='vis'?' on':'')+'" data-vm="vis">'+esc(u('vis'))+'</button><button class="chip'+(state.vm==='mis'?' on':'')+'" data-vm="mis">'+esc(u('mis'))+'</button></div><p class="vmtext">'+esc(L(state.vm==='vis'?C.vision:C.mission))+'</p></div>'
+ +'<h3 class="sub">'+esc(u('obj'))+'</h3><ol class="objs">'+C.objectives.map((o,i)=>'<li class="'+(state.obj===i?'on':'')+'"><button data-o="'+i+'" aria-expanded="'+(state.obj===i)+'"><b>'+(i+1)+'</b><span>'+esc(L(o))+'</span></button></li>').join('')+'</ol>'+'<p class="small muted">'+esc(u('srcN'))+'</p>'}
 function zones(){const el=$('#zones');if(!el)return;const C=D.concept;const z=C.zones[state.zone];
  const pos=['zx','zc','zp','zt'];
  el.innerHTML=head('zK','zH','zP')+'<div class="wrap"><div class="zonewrap"><div class="plan" role="tablist">'+C.zones.map((q,i)=>'<button role="tab" aria-selected="'+(i===state.zone)+'" class="zone '+pos[i]+' '+q.c+(i===state.zone?' on':'')+'" data-z="'+i+'"><span>'+q.icon+'</span><b>'+esc(L(q.name))+'</b></button>').join('')+'<i class="screen">Smart TV</i></div>'
  +'<div class="zdetail" aria-live="polite"><span class="zbig '+z.c+'">'+z.icon+'</span><h3>'+esc(L(z.name))+'</h3><p>'+esc(L(z.desc))+'</p></div></div>'
  +'<h3 class="sub">'+esc(u('feat'))+'</h3><div class="featgrid">'+C.features.map(f=>'<div class="feat rv"><span>'+f.icon+'</span><b>'+esc(L(f.name))+'</b><p>'+esc(L(f.desc))+'</p></div>').join('')+'</div>'
  +'<h3 class="sub">'+esc(u('dig'))+'</h3><div class="chips static">'+C.digital.map(d=>'<span class="chip tool">'+esc(L(d))+'</span>').join('')+'</div>'
- +'<div class="vm"><div class="chips" role="group"><button class="chip'+(state.vm==='vis'?' on':'')+'" data-vm="vis">'+esc(u('vis'))+'</button><button class="chip'+(state.vm==='mis'?' on':'')+'" data-vm="mis">'+esc(u('mis'))+'</button></div><p class="vmtext">'+esc(L(state.vm==='vis'?C.vision:C.mission))+'</p></div>'
- +'<h3 class="sub">'+esc(u('obj'))+'</h3><ol class="objs">'+C.objectives.map((o,i)=>'<li class="'+(state.obj===i?'on':'')+'"><button data-o="'+i+'" aria-expanded="'+(state.obj===i)+'"><b>'+(i+1)+'</b><span>'+esc(L(o))+'</span></button></li>').join('')+'</ol>'
- +'<p class="small muted">'+esc(u('srcN'))+'</p></div>';
+
+ +'</div>';
+ const vmh=vmBlock(C);let host=$('#v23vm');
+ if(!host&&document.body.classList.contains('report-2')&&$('#profile .wrap')){host=document.createElement('div');host.id='v23vm';host.className='wrap v23-vm';$('#profile .wrap').after(host)}
+ if(host)host.innerHTML=vmh;else el.querySelector('.wrap').insertAdjacentHTML('beforeend',vmh);
  $$('[data-z]',el).forEach(b=>b.onclick=()=>{state.zone=+b.dataset.z;zones();reveal()});
- $$('[data-vm]',el).forEach(b=>b.onclick=()=>{state.vm=b.dataset.vm;zones();reveal()});
- $$('[data-o]',el).forEach(b=>b.onclick=()=>{state.obj=+b.dataset.o;zones();reveal()})}
+ $$('[data-vm]',host||el).forEach(b=>b.onclick=()=>{state.vm=b.dataset.vm;zones();reveal()});
+ $$('[data-o]',host||el).forEach(b=>b.onclick=()=>{state.obj=+b.dataset.o;zones();reveal()})}
 const PROG={DKA:'#1b6b5a',DKM:'#6d3fc0',DEQ:'#b4440f',DEG:'#9a2f6b',DSB:'#1f5fae',DET:'#7a5c00',DAT:'#3a6b1f',DPR:'#a1301f',DSK:'#4b4b4b'};const progOf=c=>String(c).slice(0,3);
 function timetable(){const el=$('#timetable');if(!el)return;const T=D.timetable,S=T.sessions[state.sess];
  const blocks=S.blocks;let sel=state.ttSel;
