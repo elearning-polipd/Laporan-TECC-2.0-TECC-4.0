@@ -1,0 +1,29 @@
+{
+  "criteria": [
+    {
+      "id": "skt6",
+      "name": "SKT item 6 · Laporan Ruang Pembelajaran Termaju POLYCC",
+      "target": "Laporan ruang; sasaran rasmi perlu disemak",
+      "source": "Panduan v27"
+    },
+    {
+      "id": "kpi14",
+      "name": "KPI 14 · Bahan dan platform pembelajaran imersif dan AI",
+      "target": "Sasaran dan kaedah pengiraan rasmi belum disahkan",
+      "source": "Panduan v27"
+    },
+    {
+      "id": "kpi19",
+      "name": "KPI 19 · Kredensial Mikro",
+      "target": "Sasaran rasmi perlu disemak",
+      "source": "Panduan v27"
+    },
+    {
+      "id": "blx",
+      "name": "Indeks Pembelajaran Teradun (BLX)",
+      "target": "60% setiap semester; JPA 100% (rujukan v27, belum disahkan)",
+      "source": "Panduan v27"
+    }
+  ],
+  "official_verified": false
+}
