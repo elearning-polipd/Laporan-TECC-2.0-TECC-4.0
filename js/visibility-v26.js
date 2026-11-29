@@ -14,6 +14,4 @@ let scheduled=false;function schedule(){if(scheduled)return;scheduled=true;reque
 function init(){run();new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 if('scrollRestoration' in history)history.scrollRestoration='manual';
-// Allow original tab handler to finish before scrolling to the selected chapter heading.
-document.addEventListener('click',e=>{const b=e.target.closest('.tabbtn,.chfoot [data-go]');if(!b)return;const tab=b.matches('.tabbtn')?b:$(`.tabbtn[data-tab="${b.dataset.go}"]`);const id=tab?.dataset.first;if(!id)return;setTimeout(()=>{const h=document.getElementById(id);if(h)h.scrollIntoView({block:'start',behavior:reduced()?'instant':'smooth'});},100)},true);
 })();
