@@ -1,29 +1,169 @@
 {
-  "criteria": [
-    {
-      "id": "skt6",
-      "name": "SKT item 6 · Laporan Ruang Pembelajaran Termaju POLYCC",
-      "target": "Laporan ruang; sasaran rasmi perlu disemak",
-      "source": "Panduan v27"
-    },
-    {
-      "id": "kpi14",
-      "name": "KPI 14 · Bahan dan platform pembelajaran imersif dan AI",
-      "target": "Sasaran dan kaedah pengiraan rasmi belum disahkan",
-      "source": "Panduan v27"
-    },
-    {
-      "id": "kpi19",
-      "name": "KPI 19 · Kredensial Mikro",
-      "target": "Sasaran rasmi perlu disemak",
-      "source": "Panduan v27"
-    },
-    {
-      "id": "blx",
-      "name": "Indeks Pembelajaran Teradun (BLX)",
-      "target": "60% setiap semester; JPA 100% (rujukan v27, belum disahkan)",
-      "source": "Panduan v27"
-    }
-  ],
-  "official_verified": false
+ "version": "v29",
+ "officialVerified": false,
+ "generated_from": "data/kpi-data.js (docs/tools/build_kpi_v29.py)",
+ "criteria": [
+  {
+   "id": "skt6",
+   "type": "skt",
+   "num": "6",
+   "label": {
+    "bm": "SKT item 6 · Laporan Ruang Pembelajaran Termaju POLYCC",
+    "en": "SKT item 6 · POLYCC Advanced Learning Space Report"
+   },
+   "short": {
+    "bm": "SKT 6",
+    "en": "SKT 6"
+   },
+   "labelBasis": {
+    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
+    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
+   },
+   "official": {
+    "teras": null,
+    "objective": null,
+    "wording": null,
+    "target": null,
+    "unit": null,
+    "method": null,
+    "jpaTarget": null
+   },
+   "officialStatus": "pending_docs",
+   "carriedTarget": {
+    "bm": "Laporan ruang; sasaran rasmi perlu disemak",
+    "en": "Space report; official target to be checked"
+   }
+  },
+  {
+   "id": "kpi14",
+   "type": "kpi",
+   "num": "14",
+   "label": {
+    "bm": "KPI 14 · Bahan dan platform pembelajaran imersif dan AI",
+    "en": "KPI 14 · Immersive and AI learning materials and platforms"
+   },
+   "short": {
+    "bm": "KPI 14",
+    "en": "KPI 14"
+   },
+   "labelBasis": {
+    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
+    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
+   },
+   "official": {
+    "teras": null,
+    "objective": null,
+    "wording": null,
+    "target": null,
+    "unit": null,
+    "method": null,
+    "jpaTarget": null
+   },
+   "officialStatus": "pending_docs",
+   "carriedTarget": {
+    "bm": "Sasaran dan kaedah pengiraan rasmi belum disahkan",
+    "en": "Official target and counting method not yet verified"
+   }
+  },
+  {
+   "id": "kpi19",
+   "type": "kpi",
+   "num": "19",
+   "label": {
+    "bm": "KPI 19 · Kredensial Mikro",
+    "en": "KPI 19 · Micro-credentials"
+   },
+   "short": {
+    "bm": "KPI 19",
+    "en": "KPI 19"
+   },
+   "labelBasis": {
+    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
+    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
+   },
+   "official": {
+    "teras": null,
+    "objective": null,
+    "wording": null,
+    "target": null,
+    "unit": null,
+    "method": null,
+    "jpaTarget": null
+   },
+   "officialStatus": "pending_docs",
+   "carriedTarget": {
+    "bm": "Sasaran rasmi perlu disemak",
+    "en": "Official target to be checked"
+   }
+  },
+  {
+   "id": "blx",
+   "type": "index",
+   "num": "BLX",
+   "label": {
+    "bm": "Indeks Pembelajaran Teradun (BLX)",
+    "en": "Blended Learning Index (BLX)"
+   },
+   "short": {
+    "bm": "BLX",
+    "en": "BLX"
+   },
+   "labelBasis": {
+    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
+    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
+   },
+   "official": {
+    "teras": null,
+    "objective": null,
+    "wording": null,
+    "target": null,
+    "unit": null,
+    "method": null,
+    "jpaTarget": null
+   },
+   "officialStatus": "pending_docs",
+   "carriedTarget": {
+    "bm": "60% setiap semester; JPA 100% (rujukan v27, belum disahkan)",
+    "en": "60% per semester; JPA 100% (v27 reference, unverified)"
+   }
+  }
+ ],
+ "requiredDocs": [
+  {
+   "id": "d1",
+   "bm": "2026 JK ePembelajaran SKT & KPI (rujukan SKT dan KPI institusi)",
+   "en": "2026 JK ePembelajaran SKT & KPI (institutional SKT and KPI reference)",
+   "gives": "teras, objective, wording, target, unit, method"
+  },
+  {
+   "id": "d2",
+   "bm": "SKT & KPI eLearning JPA (sasaran jabatan)",
+   "en": "SKT & KPI eLearning JPA (departmental targets)",
+   "gives": "jpaTarget"
+  },
+  {
+   "id": "d3",
+   "bm": "Garis Panduan TECC 2.0",
+   "en": "TECC 2.0 guideline",
+   "gives": "reporting requirements, 50/30/20 rubric"
+  },
+  {
+   "id": "d4",
+   "bm": "Garis Panduan TECC 4.0 / DigitalEyez",
+   "en": "TECC 4.0 / DigitalEyez guideline",
+   "gives": "50/20/20/10 rubric, maturity framework"
+  },
+  {
+   "id": "d5",
+   "bm": "Dokumen Teras Unit e-Pembelajaran",
+   "en": "e-Learning Unit Teras document",
+   "gives": "teras, strategic objectives"
+  },
+  {
+   "id": "d6",
+   "bm": "Rekod tempahan dan penggunaan terkini",
+   "en": "Latest booking and usage records",
+   "gives": "hours verification"
+  }
+ ]
 }
