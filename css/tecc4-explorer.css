@@ -34,15 +34,3 @@
 .t4x-thumb:hover{opacity:1;transform:translateY(-2px)}
 .t4x-thumb[aria-pressed=true]{opacity:1;border-color:#B8FF3C}
 @media(max-width:550px){.t4x-zone figure img.t4x-main{height:auto;aspect-ratio:4/3;object-fit:cover}.t4x-thumb{width:64px;height:48px}}
-
-/* v30.6 — ringkaskan kad status & grid I2 pada TECC 4.0 */
-.status-strip[data-status-strip="tecc4"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
-.status-strip[data-status-strip="tecc4"] .spill{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:10px 14px}
-.status-strip[data-status-strip="tecc4"] .spill small{display:none}
-@media(max-width:700px){.status-strip[data-status-strip="tecc4"]{grid-template-columns:1fr 1fr}}
-#i2 .featgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media(max-width:600px){#i2 .featgrid{grid-template-columns:1fr}}
-@media print{.t4x-zone[hidden]{display:none!important}.t4x-plan{break-inside:avoid}}
-.status-strip[data-status-strip="tecc4"]{align-items:start}
-#equip .docgrid>button,#equip .docgrid>.pvbtn,#equip .docgrid>[data-u-preview]{display:none}
-#equip .docgrid .u-preview{display:none!important}
