@@ -50,8 +50,8 @@
     blx_data: { bm: 'Sahkan data kursus blended (CIDOS) bagi BLX', en: 'Confirm blended-course data (CIDOS) for BLX' }
   };
   function ov(x) { return x && typeof x === 'object' ? L(x) : x; }
-  var REQ_FIELDS = ['teras', 'objective', 'wording', 'target', 'unit', 'method', 'jpaTarget'];
-  var FLD = { teras: { bm: 'Teras', en: 'Teras' }, objective: { bm: 'Objektif strategik', en: 'Strategic objective' }, wording: { bm: 'Takrif rasmi', en: 'Official definition' }, target: { bm: 'Sasaran', en: 'Target' }, unit: { bm: 'Unit ukuran', en: 'Unit' }, method: { bm: 'Kaedah kira', en: 'Counting method' }, jpaTarget: { bm: 'Sasaran JPA', en: 'JPA target' } };
+  var REQ_FIELDS = ['teras', 'objective', 'wording', 'target', 'unit', 'method'];
+  var FLD = { teras: { bm: 'Teras', en: 'Teras' }, objective: { bm: 'Objektif strategik', en: 'Strategic objective' }, wording: { bm: 'Takrif rasmi', en: 'Official definition' }, target: { bm: 'Sasaran', en: 'Target' }, unit: { bm: 'Unit ukuran', en: 'Unit' }, method: { bm: 'Kaedah kira', en: 'Counting method' } };
   var FORMAT = [
     { n: '1', bm: 'Maklumat asas', en: 'Basic information', where: 'tecc2.html#intro', whereTxt: { bm: 'Pengenalan dan Maklumat asas (kedua-dua bilik)', en: 'Introduction and Basic information (both rooms)' }, st: 'check', stTxt: { bm: 'Semak: kapasiti pelajar dan tahun mula beroperasi mesti jelas setiap bilik.', en: 'Check: student capacity and start year must be explicit for each room.' } },
     { n: '2', bm: 'Kaedah penggunaan dan rekod aktiviti', en: 'Usage method and activity record', where: 'tecc2.html#usage', whereTxt: { bm: 'Penggunaan dan rekod aktiviti (jadual waktu dan log aktiviti)', en: 'Usage and activity records (timetable and activity log)' }, st: 'gap', stTxt: { bm: 'Jurang: format rasmi meminta lajur "Bil peserta". Hanya 2 daripada 56 rekod mempunyainya.', en: 'Gap: the official format asks for a "number of participants" column. Only 2 of 56 records have it.' } },
