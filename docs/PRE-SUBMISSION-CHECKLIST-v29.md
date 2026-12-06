@@ -4,7 +4,7 @@ Tick only what you have seen yourself. "Auto" = already checked by script in thi
 
 ## A. Source documents (blocks the SKT/KPI/Teras page)
 - [ ] Supply: 2026 JK ePembelajaran SKT & KPI; SKT & KPI eLearning JPA; Garis Panduan TECC 2.0; Garis Panduan TECC 4.0 / DigitalEyez; Dokumen Teras Unit e-Pembelajaran; latest booking/usage exports.
-- [ ] Enter official Teras, wording, target, unit, counting method; confirm the 4 working labels (SKT 6, KPI 14, KPI 19, BLX) match.
+- [ ] Enter official Teras, wording, target, unit, counting method; confirm the 4 working labels (SKT 6, KPI 14, BLX) match.
 - [ ] Decide for each candidate product whether it counts, using the official rule. Do not calculate % until target and verified numerator exist.
 - [ ] Confirm JPA-specific targets are kept separate from unit targets.
 

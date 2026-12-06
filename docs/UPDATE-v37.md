@@ -9,3 +9,4 @@
 - Files kept from v36 unchanged: css/tecc-v34/35/36.css, js/tecc-v34/35/36.js.
 - Data: data/kpi-data.js v33 (no KPI 19, no JPA target). Version strings bumped to ?v=34/37 to bust cache.
 - Untested: live YouTube thumbnails and Padlet embeds, Safari/Firefox, real devices.
+- v37b: hero photos replaced with curated real TECC photos via js/tecc-v37.js (edit SETS to change).
