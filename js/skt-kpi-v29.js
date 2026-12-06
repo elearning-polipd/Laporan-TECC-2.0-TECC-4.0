@@ -18,7 +18,7 @@
     supporting: { bm: 'Sumbangan sokongan', en: 'Supporting contribution', d: { bm: 'Menyokong pelaksanaan tetapi bukan unit yang dikira.', en: 'Supports delivery but is not the counted unit.' } },
     capacity: { bm: 'Pembangunan kapasiti', en: 'Capacity-building', d: { bm: 'Latihan, bengkel atau taklimat. Kehadiran bukan produk KPI yang siap.', en: 'Training, workshop or briefing. Attendance is not a completed KPI product.' } },
     candidate_product: { bm: 'Produk digital calon', en: 'Candidate digital product', d: { bm: 'Produk yang mungkin layak; belum disahkan dengan takrif rasmi.', en: 'A product that may qualify; not yet checked against the official definition.' } },
-    verified_product: { bm: 'Produk digital disahkan', en: 'Verified digital product', d: { bm: 'Disahkan oleh penyelaras dan takrif rasmi. Belum ada.', en: 'Confirmed by the coordinator and the official definition. None yet.' } },
+    verified_product: { bm: 'Produk digital disahkan', en: 'Verified digital product', d: { bm: 'Disahkan oleh penyelaras unit. Pengesahan bukan kiraan pencapaian KPI.', en: 'Confirmed by the unit coordinator. Verification is not a KPI achievement count.' } },
     implementation: { bm: 'Pelaksanaan PdP sebenar', en: 'Actual teaching implementation', d: { bm: 'Digunakan dalam kelas sebenar; perlu rekod sesi.', en: 'Used in a real class; a session record is needed.' } },
     evidence: { bm: 'Bukti sokongan', en: 'Supporting evidence', d: { bm: 'Dokumen, foto atau rekod yang menyokong dakwaan.', en: 'Document, photo or record that supports a claim.' } },
     pending: { bm: 'Menunggu pengesahan', en: 'Pending verification', d: { bm: 'Lokasi, pelaksanaan atau kelayakan belum disahkan.', en: 'Location, implementation or eligibility not yet confirmed.' } },
@@ -26,7 +26,7 @@
   };
   var ROOMS = { tecc2: { bm: 'TECC 2.0', en: 'TECC 2.0' }, tecc4: { bm: 'TECC 4.0', en: 'TECC 4.0' }, external: { bm: 'Luar TECC', en: 'Outside TECC' }, pending: { bm: 'Lokasi belum disahkan', en: 'Location unconfirmed' } };
   var EVT = { photo: { bm: 'Foto', en: 'Photo' }, video: { bm: 'Video', en: 'Video' }, document: { bm: 'Dokumen', en: 'Document' }, platform: { bm: 'Platform web', en: 'Web platform' }, record: { bm: 'Rekod aktiviti', en: 'Activity record' } };
-  var STATUS = { pending_official: { bm: 'Menunggu dokumen rasmi', en: 'Awaiting official documents' }, verified: { bm: 'Disahkan', en: 'Verified' } };
+  var STATUS = { pending_official: { bm: 'Menunggu pengesahan koordinator', en: 'Awaiting coordinator confirmation' }, verified: { bm: 'Disahkan', en: 'Verified' } };
   var OUT = {
     official_indicator: { bm: 'Sahkan teks indikator rasmi', en: 'Confirm official indicator wording' },
     official_target: { bm: 'Sahkan sasaran, unit dan kaedah kira rasmi', en: 'Confirm official target, unit and counting method' },
@@ -36,8 +36,20 @@
     session_record: { bm: 'Lengkapkan rekod sesi PdP (tarikh, kursus, bilangan pelajar)', en: 'Complete the teaching session record (date, course, student count)' },
     photo_evidence: { bm: 'Tiada foto dipadankan', en: 'No photo matched' },
     platform_test: { bm: 'Pautan platform belum diuji secara langsung', en: 'Platform link not yet tested live' },
-    not_tecc_room: { bm: 'Bukan penggunaan bilik TECC', en: 'Not TECC room usage' }
+    not_tecc_room: { bm: 'Bukan penggunaan bilik TECC', en: 'Not TECC room usage' },
+    bipd_format: { bm: 'Sediakan laporan ruang mengikut format standard BIPD (1 laporan semua ruang)', en: 'Prepare the space report in the standard BIPD format (1 report for all spaces)' },
+    shoutstore: { bm: 'Daftar dan muat naik ke OER SHOUT!STORE; nyatakan pautan dalam laporan bukti', en: 'Register and upload to OER SHOUT!STORE; state the link in the evidence report' },
+    item_confirm: { bm: 'Sahkan padanan Item dengan BIPD dan ciri bahan (cth. elemen AR, durasi)', en: 'Confirm the Item match with BIPD and the material features (e.g. AR element, duration)' },
+    item_match: { bm: 'Tiada padanan jelas dengan Item 1–4; BIPD perlu sahkan sama ada dikira', en: 'No clear match to Items 1–4; BIPD to confirm whether it counts' },
+    duration: { bm: 'Sahkan durasi minimum 2 minit dan kandungan mengikut LO kursus', en: 'Confirm the 2-minute minimum duration and alignment with the course LO' },
+    shoutstore_check: { bm: 'Sahkan status pendaftaran di SHOUT!STORE (halaman tidak dapat dibuka semasa semakan)', en: 'Confirm the SHOUT!STORE registration status (page could not be opened during the check)' },
+    links_missing: { bm: 'Pautan YouTube dan SHOUT!STORE belum ada', en: 'YouTube and SHOUT!STORE links are not yet available' },
+    title_missing: { bm: 'Lengkapkan tajuk rasmi dalam daftar MC', en: 'Enter the official title in the MC register' },
+    ebook_progress: { bm: 'e-Book masih dalam proses (eISBN, flipbook, SHOUT!STORE belum ada)', en: 'e-Book still in progress (eISBN, flipbook, SHOUT!STORE not yet available)' },
+    shout_dup: { bm: 'Pautan SHOUT!STORE (ID 5596) dikongsi dengan e-Book lain; betulkan dalam daftar asal', en: 'SHOUT!STORE link (ID 5596) is shared with another e-Book; correct it in the source register' },
+    blx_data: { bm: 'Sahkan data kursus blended (CIDOS) bagi BLX', en: 'Confirm blended-course data (CIDOS) for BLX' }
   };
+  function ov(x) { return x && typeof x === 'object' ? L(x) : x; }
   var REQ_FIELDS = ['teras', 'objective', 'wording', 'target', 'unit', 'method', 'jpaTarget'];
   var FLD = { teras: { bm: 'Teras', en: 'Teras' }, objective: { bm: 'Objektif strategik', en: 'Strategic objective' }, wording: { bm: 'Takrif rasmi', en: 'Official definition' }, target: { bm: 'Sasaran', en: 'Target' }, unit: { bm: 'Unit ukuran', en: 'Unit' }, method: { bm: 'Kaedah kira', en: 'Counting method' }, jpaTarget: { bm: 'Sasaran JPA', en: 'JPA target' } };
   var FORMAT = [
@@ -88,7 +100,7 @@
       [verified, t('Produk digital disahkan', 'Verified digital products'), 'warn'],
       [cand, t('Produk calon (belum disahkan)', 'Candidate products (unverified)'), ''],
       [Object.keys(photos).length, t('Foto eviden unik dipautkan', 'Unique evidence photos linked'), ''],
-      ['0', t('Pencapaian KPI dikira', 'KPI achievements calculated'), 'warn']
+      [rows.filter(function (r) { return r.items && r.items.length && r.contribution.indexOf('verified_product') >= 0; }).length + ' / ' + D.institution.itemsTarget, t('Bahan KPI 14 direkod (bukan status penghantaran rasmi)', 'KPI 14 materials recorded (not official submission status)'), 'warn']
     ];
     var h = '<div class="k-tiles">' + tiles.map(function (x) { return '<div class="k-tile ' + x[2] + '"><strong>' + esc(x[0]) + '</strong><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div>';
     var keys = ['direct', 'supporting', 'capacity', 'candidate_product', 'implementation', 'pending'];
@@ -112,10 +124,12 @@
     $('#k-criteria-body').innerHTML = D.criteria.map(function (c) {
       var n = D.rows.filter(function (r) { return r.criteria.indexOf(c.id) >= 0; }).length;
       var flds = REQ_FIELDS.map(function (f) {
-        return '<div><dt>' + esc(L(FLD[f])) + '</dt><dd>' + (c.official[f] ? esc(c.official[f]) : '<em class="k-pend">' + esc(t('Menunggu dokumen rasmi', 'Awaiting official document')) + '</em>') + '</dd></div>';
+        return '<div><dt>' + esc(L(FLD[f])) + '</dt><dd>' + (c.official[f] ? esc(ov(c.official[f])) : '<em class="k-pend">' + esc(t('Menunggu dokumen rasmi', 'Awaiting official document')) + '</em>') + '</dd></div>';
       }).join('');
       return '<article class="k-crit" id="crit-' + c.id + '"><header><span class="k-kind">' + esc(c.type === 'skt' ? 'SKT' : c.type === 'kpi' ? 'KPI' : t('Indeks', 'Index')) + '</span><h3>' + esc(L(c.label)) + '</h3></header>' +
-        '<p class="k-carried"><b>' + esc(t('Teks bawaan v28 (belum disahkan): ', 'Carried from v28 (unverified): ')) + '</b>' + esc(L(c.carriedTarget)) + '</p>' +
+        '<p class="k-carried"><b>' + esc(c.officialStatus === 'from_official' ? t('Sumber rasmi: ', 'Official source: ') : t('Teks bawaan v28 (belum disahkan): ', 'Carried from v28 (unverified): ')) + '</b>' + esc(c.officialStatus === 'from_official' ? L(c.source) : L(c.carriedTarget)) + '</p>' +
+        (c.items ? '<ol class="k-items">' + c.items.map(function (it) { return '<li>' + esc(L(it.label)) + (it.shout ? ' <small>· SHOUT!STORE</small>' : '') + '</li>'; }).join('') + '</ol>' : '') +
+        (c.officialStatus === 'from_official' && c.carriedTarget ? '<p class="k-basis">' + esc(L(c.carriedTarget)) + '</p>' : '') +
         '<details><summary>' + esc(t('Medan rasmi', 'Official fields')) + '</summary><dl class="k-dl">' + flds + '</dl><p class="k-basis">' + esc(L(c.labelBasis)) + '</p></details>' +
         '<button type="button" class="k-btn" data-crit="' + c.id + '">' + esc(t('Lihat ' + n + ' program', 'View ' + n + ' programmes')) + '</button></article>';
     }).join('');
@@ -152,19 +166,20 @@
       return '<p class="k-link"><a href="' + esc(l.url) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + esc(l.label || l.title || l.url) + (ext ? ' ↗' : '') + '</a>' + (EMBED.test(l.url) ? ' <button type="button" class="k-mini" data-embed="' + esc(l.url) + '">' + esc(t('Lihat di sini', 'Preview here')) + '</button>' : '') + '</p>';
     }).join('');
   }
+  function uniq(a) { return a.filter(Boolean).join('<br>'); }
   function fieldsDl(r) {
     var cs = r.criteria.map(function (c) { return critById[c]; });
     var dash = '<em class="k-pend">' + esc(t('Menunggu dokumen rasmi', 'Awaiting official document')) + '</em>';
     var rows = [
-      [t('1 · Teras rasmi', '1 · Official Teras'), dash],
-      [t('2 · Objektif / inisiatif strategik', '2 · Strategic objective / initiative'), dash],
-      [t('3 · SKT dan huraian', '3 · SKT and description'), cs.filter(function (c) { return c.type === 'skt'; }).map(function (c) { return esc(L(c.label)); }).join('<br>') || '—'],
-      [t('4 · KPI dan takrif rasmi', '4 · KPI and official definition'), cs.filter(function (c) { return c.type !== 'skt'; }).map(function (c) { return esc(L(c.label)) + ' <small>(' + esc(t('takrif rasmi belum disahkan', 'official definition unverified')) + ')</small>'; }).join('<br>') || '—'],
-      [t('5 · Sasaran dan unit', '5 · Target and unit'), dash],
+      [t('1 · Teras rasmi', '1 · Official Teras'), uniq(cs.map(function (c) { return c.official.teras ? esc(ov(c.official.teras)) : ''; })) || dash],
+      [t('2 · Objektif / inisiatif strategik', '2 · Strategic objective / initiative'), uniq(cs.map(function (c) { return c.official.objective ? esc(ov(c.official.objective)) : ''; })) || dash],
+      [t('3 · SKT dan huraian', '3 · SKT and description'), cs.filter(function (c) { return c.type === 'skt'; }).map(function (c) { return esc(L(c.label)); }).concat(r.items && r.items.length ? critById.kpi14.items.filter(function (it) { return r.items.indexOf(it.n) >= 0; }).map(function (it) { return esc(L(it.label)) + ' <small>(' + esc(t('calon', 'candidate')) + ')</small>'; }) : []).join('<br>') || '—'],
+      [t('4 · KPI dan takrif rasmi', '4 · KPI and official definition'), cs.filter(function (c) { return c.type !== 'skt'; }).map(function (c) { return esc(L(c.label)) + (r.items && r.items.length && c.id === 'kpi14' ? ' <small>(' + esc(t('calon Item ', 'candidate Item ') + r.items.join(', ')) + ')</small>' : ''); }).join('<br>') || '—'],
+      [t('5 · Sasaran dan unit', '5 · Target and unit'), uniq(cs.map(function (c) { return c.official.target ? esc(ov(c.official.target)) + (c.official.unit ? ' <small>(' + esc(ov(c.official.unit)) + ')</small>' : '') : ''; })) || dash],
       [t('6 · Program / modul', '6 · Programme / module'), esc(nameOf(r)) + ' · ' + esc(isEn() ? r.kindEn : r.kind)],
       [t('7 · Lokasi pelaksanaan sebenar', '7 · Actual implementation location'), esc(L(ROOMS[r.room])) + (r.room !== 'pending' ? ' <small>(' + esc(t('mengikut v27', 'per v27')) + ')</small>' : '')],
       [t('8 · Sumbangan dimaksudkan', '8 · Intended contribution'), r.contribution.map(function (k) { return esc(L(CONTRIB[k])); }).join(', ') + ' <small>(' + esc(t('cadangan dalaman', 'internal proposal')) + ')</small>'],
-      [t('9 · Pencapaian direkod', '9 · Recorded achievement'), esc(t('Tiada angka dikira. Sasaran rasmi dan pembilang disahkan belum ada.', 'No figure calculated. No official target and verified numerator yet.'))],
+      [t('9 · Pencapaian direkod', '9 · Recorded achievement'), esc(t('Tiada angka dikira. Pembilang disahkan belum ada; sasaran rasmi dalam medan 5.', 'No figure calculated. No verified numerator yet; the official target is in field 5.'))],
       [t('10 · Eviden sokongan', '10 · Supporting evidence'), esc(r.evidenceCount.photos + ' ' + t('foto', 'photos') + ' · ' + r.evidenceCount.activities + ' ' + t('rekod aktiviti', 'activity records') + ' · ' + r.evidenceCount.links + ' ' + t('pautan', 'links'))],
       [t('11 · Status pengesahan', '11 · Verification status'), esc(L(STATUS[r.status]))],
       [t('12 · Keperluan tertunggak', '12 · Outstanding requirements'), '<ul>' + r.outstanding.map(function (o) { return '<li>' + esc(L(OUT[o])) + '</li>'; }).join('') + '</ul>']
@@ -185,17 +200,19 @@
     return '<article class="k-card" id="' + esc(r.id) + '" data-room="' + r.room + '">' +
       '<header><div class="k-top">' + chip('room-' + r.room, L(ROOMS[r.room])) + chip('kind', isEn() ? r.kindEn : r.kind) + chip('st', L(STATUS[r.status])) + '</div>' +
       '<h3>' + esc(nameOf(r)) + '</h3>' +
-      '<div class="k-chips">' + r.criteria.map(function (c) { return '<button type="button" class="k-chip crit" data-crit="' + c + '">' + esc(critShort(c)) + '</button>'; }).join('') + r.contribution.map(function (k) { return '<button type="button" class="k-chip contrib c-' + k + '" data-contrib="' + k + '">' + esc(L(CONTRIB[k])) + '</button>'; }).join('') + '</div>' +
+      '<div class="k-chips">' + r.criteria.map(function (c) { return '<button type="button" class="k-chip crit" data-crit="' + c + '">' + esc(critShort(c)) + '</button>'; }).join('') + (r.items && r.items.length ? '<span class="k-chip item">' + esc(t('Item ', 'Item ') + r.items.join(', ')) + '</span>' : '') + r.contribution.map(function (k) { return '<button type="button" class="k-chip contrib c-' + k + '" data-contrib="' + k + '">' + esc(L(CONTRIB[k])) + '</button>'; }).join('') + '</div>' +
       (noteOf(r) ? '<p class="k-note">' + esc(noteOf(r)) + '</p>' : '') +
       '<p class="k-evs">' + r.evidenceTypes.map(function (e) { return '<span>' + esc(L(EVT[e])) + '</span>'; }).join('') + '</p></header>' +
       '<details' + open + '><summary>' + esc(t('Padanan 12 medan', '12-field mapping')) + '</summary>' + fieldsDl(r) + '</details>' +
       '<details' + open + '><summary>' + esc(t('Eviden dan rekod', 'Evidence and records')) + ' (' + (r.evidenceCount.photos + r.evidenceCount.activities + r.evidenceCount.links) + ')</summary>' + photosHtml(r.photos, nameOf(r)) + linksHtml(r.links) + actsHtml(r) + '</details></article>';
   }
+  function matrixTeras(r) { var c = r.criteria.map(function (x) { return critById[x]; }).filter(function (x) { return x.id === 'kpi14'; })[0]; return c ? 'Teras 4 · OS 4.1' : t('Tiada (SKT BIPD)', 'None (BIPD SKT)'); }
+  function matrixTarget(r) { var ids = r.criteria; if (ids.indexOf('kpi14') >= 0) return t('12 bahan (Kat. 2)', '12 materials (Cat. 2)'); if (ids.indexOf('blx') >= 0) return 'BLX 60%'; return t('1 laporan ruang', '1 space report'); }
   function matrix(rows) {
-    return '<div class="k-tablewrap" role="region" tabindex="0" aria-label="' + esc(t('Matriks pematuhan, boleh digulung', 'Compliance matrix, scrollable')) + '"><table class="k-matrix"><caption>' + esc(t('Matriks pematuhan SKT, KPI dan Teras (kerja). Medan rasmi belum diisi.', 'SKT, KPI and Teras compliance matrix (working). Official fields not yet filled.')) + '</caption><thead><tr>' +
+    return '<div class="k-tablewrap" role="region" tabindex="0" aria-label="' + esc(t('Matriks pematuhan, boleh digulung', 'Compliance matrix, scrollable')) + '"><table class="k-matrix"><caption>' + esc(t('Matriks pematuhan SKT, KPI dan Teras. Medan rasmi daripada SKT dan Kamus KPI 2026; padanan program ialah cadangan dalaman.', 'SKT, KPI and Teras compliance matrix. Official fields from the SKT and KPI Dictionary 2026; programme mapping is an internal proposal.')) + '</caption><thead><tr>' +
       [t('Program', 'Programme'), t('Ruang', 'Room'), t('SKT / KPI', 'SKT / KPI'), t('Sumbangan', 'Contribution'), t('Teras', 'Teras'), t('Sasaran rasmi', 'Official target'), t('Eviden', 'Evidence'), t('Status', 'Status'), t('Tertunggak', 'Outstanding')].map(function (h) { return '<th scope="col">' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>' +
       rows.map(function (r) {
-        return '<tr><th scope="row"><button type="button" class="k-linkbtn" data-open="' + esc(r.id) + '">' + esc(nameOf(r)) + '</button></th><td>' + esc(L(ROOMS[r.room])) + '</td><td>' + esc(r.criteria.map(critShort).join(', ')) + '</td><td>' + esc(r.contribution.map(function (k) { return L(CONTRIB[k]); }).join(', ')) + '</td><td>' + esc(t('Menunggu', 'Pending')) + '</td><td>' + esc(t('Menunggu', 'Pending')) + '</td><td>' + esc(r.evidenceCount.photos + ' / ' + r.evidenceCount.activities + ' / ' + r.evidenceCount.links) + '</td><td>' + esc(L(STATUS[r.status])) + '</td><td>' + r.outstanding.length + '</td></tr>';
+        return '<tr><th scope="row"><button type="button" class="k-linkbtn" data-open="' + esc(r.id) + '">' + esc(nameOf(r)) + '</button></th><td>' + esc(L(ROOMS[r.room])) + '</td><td>' + esc(r.criteria.map(critShort).join(', ')) + '</td><td>' + esc(r.contribution.map(function (k) { return L(CONTRIB[k]); }).join(', ')) + '</td><td>' + esc(matrixTeras(r)) + '</td><td>' + esc(matrixTarget(r)) + '</td><td>' + esc(r.evidenceCount.photos + ' / ' + r.evidenceCount.activities + ' / ' + r.evidenceCount.links) + '</td><td>' + esc(L(STATUS[r.status])) + '</td><td>' + r.outstanding.length + '</td></tr>';
       }).join('') + '</tbody></table><p class="k-foot">' + esc(t('Eviden = foto / rekod aktiviti / pautan.', 'Evidence = photos / activity records / links.')) + '</p></div>';
   }
   function list() {
@@ -209,12 +226,68 @@
   /* ---------- docs + format ---------- */
   function docs() {
     $('#k-docs-body').innerHTML = '<div class="k-docgrid"><div><h3>' + esc(t('Dokumen rasmi diperlukan untuk melengkapkan medan', 'Official documents needed to complete the fields')) + '</h3><ul class="k-check">' +
-      D.requiredDocs.map(function (d) { return '<li><span class="k-box" aria-hidden="true"></span><span><b>' + esc(L(d)) + '</b><small>' + esc(t('Menyediakan: ', 'Provides: ') + d.gives) + '</small></span></li>'; }).join('') + '</ul></div>' +
+      D.requiredDocs.map(function (d) { return '<li><span class="k-box' + (d.received ? ' is-done' : '') + '" aria-hidden="true">' + (d.received ? '✓' : '') + '</span><span><b>' + esc(L(d)) + '</b><small>' + esc(t('Menyediakan: ', 'Provides: ') + d.gives) + (d.received ? ' · ' + esc(t('Diterima: ', 'Received: ') + (d.file || '')) : ' · ' + esc(t('Belum diterima', 'Not yet received'))) + '</small></span></li>'; }).join('') + '</ul></div>' +
       '<div><h3>' + esc(t('Format Laporan Ruang POLYCC (1 halaman) dan laman ini', 'POLYCC Space Report Format (1 page) vs this site')) + '</h3><ol class="k-fmt">' +
       FORMAT.map(function (f) { return '<li class="' + f.st + '"><b>' + esc(f.n + '. ' + L(f)) + '</b><span>' + esc(L(f.whereTxt)) + ' · <a href="' + f.where.split('#')[0] + '?lang=' + (isEn() ? 'en' : 'ms') + '#' + f.where.split('#')[1] + '">' + esc(t('Buka', 'Open')) + '</a></span><em>' + esc(L(f.stTxt)) + '</em></li>'; }).join('') +
       '</ol><p><a href="assets/documents/panduan-pelaporan-ruang.pdf" target="_blank" rel="noopener">' + esc(t('Buka format rasmi (PDF) ↗', 'Open the official format (PDF) ↗')) + '</a> · <a href="docs/skt-kpi-teras-mapping-register.csv" download>' + esc(t('Muat turun daftar pemetaan (CSV)', 'Download mapping register (CSV)')) + '</a></p></div></div>';
   }
 
+  function timeline() {
+    var el = $('#k-timeline'); if (!el || !D.timeline) return;
+    el.innerHTML = '<h3>' + esc(t('Garis masa pengisian KPI POLYCC 2026 (PERSYST 2.0)', 'POLYCC KPI 2026 reporting timeline (PERSYST 2.0)')) + '</h3><div class="k-qgrid">' + D.timeline.quarters.map(function (q) {
+      return '<div class="k-q' + (q.q === 4 ? ' is-now' : '') + '"><b>' + esc(t('Suku ', 'Quarter ') + q.q) + '</b><span>' + esc(t('Pengisian: ', 'Entry: ') + L(q.fill)) + '</span><span>' + esc(t('Validasi: ', 'Validation: ') + L(q.validate)) + '</span><span>' + esc(t('Pelaporan: ', 'Reporting: ') + L(q.report)) + '</span></div>';
+    }).join('') + '</div><p class="k-basis">' + esc(L(D.timeline.sktCutoff)) + ' · ' + esc(L(D.timeline.source)) + '</p>';
+  }
+  function videos() {
+    var el = $('#k-videos'); if (!el) return;
+    var vs = D.rows.filter(function (r) { return r.video; });
+    if (!vs.length) { el.innerHTML = ''; return; }
+    var grp = function (item, title) {
+      var list = vs.filter(function (r) { return r.items.indexOf(item) >= 0; });
+      return '<h4>' + esc(title) + ' <small>(' + list.length + ' ' + esc(t('video', 'videos')) + ')</small></h4><div class="k-vgrid">' + list.map(function (r) {
+        var v = r.video, h = '<article class="k-vid"><div class="k-vthumb">';
+        h += v.youtube ? '<button type="button" class="k-vplay" data-yt="' + esc(v.youtube) + '" aria-label="' + esc(t('Main video ', 'Play video ') + r.name) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(v.youtube) + '/hqdefault.jpg)"><span>▶</span></button>' : '<div class="k-vnone">' + esc(t('Belum ada pautan', 'No link yet')) + '</div>';
+        h += '</div><b>' + esc(r.name) + '</b><span>' + esc(t('Jabatan ', 'Department ') + v.dept) + '</span><em>' + esc(L(v.validation)) + '</em><p>';
+        h += v.youtube ? '<a href="https://youtu.be/' + esc(v.youtube) + '" target="_blank" rel="noopener">YouTube ↗</a> ' : '';
+        h += v.shoutstore ? '<a href="' + esc(v.shoutstore) + '" target="_blank" rel="noopener">SHOUT!STORE ↗</a>' : '';
+        return h + '</p></article>';
+      }).join('') + '</div>';
+    };
+    el.innerHTML = '<h3>' + esc(t('Video pembangun 2026 (SKT item 2 dan 4)', '2026 video developers (SKT items 2 and 4)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Daftar Nama Pembangun Video 2026 (dibaca 6 Dis 2026). Enam video berpautan disahkan oleh penyelaras unit (eDOLA 2026); satu belum ada pautan. Tiada kiraan pencapaian. Nama pembangun, no. IC dan telefon tidak dipaparkan.', 'Source: 2026 Video Developer Register (read 6 Dec 2026). Six linked videos are verified by the unit coordinator (eDOLA 2026); one has no links yet. No achievement is counted. Developer names, IC and phone numbers are not shown.')) + '</p>' +
+      grp('2', t('Item 2 · Video PdP', 'Item 2 · Teaching video')) + grp('4', t('Item 4 · Video AI', 'Item 4 · AI video'));
+    if (!el.dataset.bound) { el.dataset.bound = '1'; el.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-yt]'); if (!b) return;
+      var f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1'; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.loading = 'lazy';
+      b.parentNode.replaceChild(f, b);
+    }); }
+  }
+  function progress() {
+    var el = $('#k-progress'); if (!el || !D.progress) return;
+    var cnt = function (n) { return D.rows.filter(function (r) { return r.items && r.items.indexOf(n) >= 0 && r.contribution.indexOf('verified_product') >= 0; }).length; };
+    var tgt = D.institution.itemsTarget, c1 = cnt('1'), c2 = cnt('2'), c3 = cnt('3'), c4 = cnt('4'), tot = c1 + c2 + c3 + c4;
+    var cell = function (lab, n, note) { return '<div class="k-pi"><span>' + esc(lab) + '</span><b>' + (n === null ? '—' : n) + '</b><small>' + esc(note) + '</small></div>'; };
+    var wait = L(D.progress.itemNote['1']);
+    el.innerHTML = '<h3>' + esc(t('Rekod pembangunan bahan digital 2026 (KPI 14)', '2026 digital material development record (KPI 14)')) + '</h3><div class="k-ptot"><b>' + tot + ' / ' + tgt + '</b><span>' + esc(t('bahan dibangunkan dan disahkan penyelaras; sasaran Kategori 2 ialah 12', 'materials developed and verified by the coordinator; Category 2 target is 12')) + '</span></div><div class="k-pgrid">' +
+      cell(t('Item 1 · e-Book / AR', 'Item 1 · e-Book / AR'), c1 || null, c1 ? '' : wait) + cell(t('Item 2 · Video PdP', 'Item 2 · Teaching video'), c2, '') + cell(t('Item 3 · Micro-credential', 'Item 3 · Micro-credential'), c3, '') + cell(t('Item 4 · Video AI', 'Item 4 · AI video'), c4, '') +
+      cell(t('Item 5 · BLX 60%', 'Item 5 · BLX 60%'), null, L(D.progress.itemNote['5'])) + cell(t('Item 6 · Laporan ruang', 'Item 6 · Space report'), null, L(D.progress.itemNote['6'])) + '</div>' +
+      '<p class="k-basis">' + esc(t('Ini rekod pembangunan, bukan status penghantaran rasmi dalam PERSYST. Kamus KPI 14 memerlukan sekurang-kurangnya 1 bahan bagi setiap item (' + (c1 && c2 && c3 && c4 ? 'dipenuhi dalam rekod' : 'belum lengkap') + '). Item 1, 2 dan 4 dikira rasmi selepas didaftar di SHOUT!STORE. ', 'This is a development record, not the official submission status in PERSYST. The KPI 14 dictionary requires at least 1 material per item (' + (c1 && c2 && c3 && c4 ? 'met in the record' : 'incomplete') + '). Items 1, 2 and 4 count officially after SHOUT!STORE registration. ') + L(D.progress.source)) + '</p>';
+  }
+  function mcs() {
+    var el = $('#k-mcs'); if (!el) return;
+    var list = D.rows.filter(function (r) { return r.mc; }); if (!list.length) { el.innerHTML = ''; return; }
+    el.innerHTML = '<h3>' + esc(t('Micro-credential 2026 (SKT item 3)', '2026 Micro-credentials (SKT item 3)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Daftar Pembangunan MC 2026 dan platform MC@PolyCC. No. telefon dan nama pembangun tidak dipaparkan.', 'Source: 2026 MC Development Register and the MC@PolyCC platform. Phone numbers and developer names are not shown.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
+      return '<article class="k-vid"><b>' + esc(r.name) + '</b><span>' + esc(t('Jabatan ', 'Department ') + r.mc.dept + (r.mc.program ? ' · ' + r.mc.program : '')) + '</span><em>' + esc(L(r.mc.validation)) + (r.mc.titlePending ? ' ' + esc(t('Tajuk rasmi belum diisi.', 'Official title not yet entered.')) : '') + '</em><p>' + r.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join(' ') + '</p></article>';
+    }).join('') + '</div>';
+  }
+  function ebooks() {
+    var el = $('#k-ebooks'); if (!el) return;
+    var list = D.rows.filter(function (r) { return r.ebook; }); if (!list.length) { el.innerHTML = ''; return; }
+    var bd = function (on, lab) { return '<span class="k-bd' + (on ? ' on' : '') + '">' + esc(lab) + '</span>'; };
+    el.innerHTML = '<h3>' + esc(t('Perpustakaan e-Book digital 2026 (SKT item 1)', '2026 digital e-Book library (SKT item 1)')) + '</h3><p class="k-basis">' + esc(t('Sumber: daftar eBOOK 2026 seperti dikemukakan penyelaras. Nama dan telefon pembangun tidak dipaparkan.', 'Source: the 2026 eBOOK register as provided by the coordinator. Developer names and phone numbers are not shown.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
+      var e = r.ebook;
+      return '<article class="k-vid"><b>' + esc(r.name.replace(/ \([A-Z]+\)$/, '')) + '</b><span>' + esc(t('Jabatan ', 'Department ') + e.dept + ' · ' + e.code) + '</span><p>' + bd(e.eisbn, 'eISBN') + bd(e.flipbook, 'Flipbook') + bd(e.shoutstore, 'SHOUT!STORE') + '</p><em>' + esc(L(e.validation)) + '</em></article>';
+    }).join('') + '</div>';
+  }
   function static_() {
     $('#k-note').innerHTML = '<b>' + esc(t('Status: ', 'Status: ')) + '</b>' + esc(L(D.note));
   }
@@ -274,7 +347,7 @@
       links.forEach(function (a) { var s = document.getElementById(a.dataset.k); if (s) io.observe(s); });
     }
   }
-  function renderAll() { static_(); overview(); criteria(); filters(); list(); docs(); $$('#k-pills [data-bm]').forEach(function (a) { a.textContent = isEn() ? a.dataset.en : a.dataset.bm; }); }
+  function renderAll() { static_(); overview(); criteria(); progress(); timeline(); videos(); mcs(); ebooks(); filters(); list(); docs(); $$('#k-pills [data-bm]').forEach(function (a) { a.textContent = isEn() ? a.dataset.en : a.dataset.bm; }); }
   function init() {
     renderAll(); bind();
     new MutationObserver(function () { renderAll(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
