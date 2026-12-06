@@ -1,169 +1,245 @@
 {
- "version": "v29",
- "officialVerified": false,
- "generated_from": "data/kpi-data.js (docs/tools/build_kpi_v29.py)",
- "criteria": [
-  {
-   "id": "skt6",
-   "type": "skt",
-   "num": "6",
-   "label": {
-    "bm": "SKT item 6 · Laporan Ruang Pembelajaran Termaju POLYCC",
-    "en": "SKT item 6 · POLYCC Advanced Learning Space Report"
-   },
-   "short": {
-    "bm": "SKT 6",
-    "en": "SKT 6"
-   },
-   "labelBasis": {
-    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
-    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
-   },
-   "official": {
-    "teras": null,
-    "objective": null,
-    "wording": null,
-    "target": null,
-    "unit": null,
-    "method": null,
-    "jpaTarget": null
-   },
-   "officialStatus": "pending_docs",
-   "carriedTarget": {
-    "bm": "Laporan ruang; sasaran rasmi perlu disemak",
-    "en": "Space report; official target to be checked"
-   }
+  "version": "v33",
+  "officialVerified": true,
+  "generated_from": "data/kpi-data.js (docs/tolls/migrate_kpi_v32.py)",
+  "institution": {
+    "name": "Politeknik Port Dickson",
+    "category": 2,
+    "categorySource": {
+      "bm": "Kamus KPI 2026 ms. 7 dan SKT Lampiran 4",
+      "en": "KPI Dictionary 2026 p. 7 and SKT Annex 4"
+    },
+    "itemsTarget": 12,
+    "itemsTargetByCategory": {
+      "1": 14,
+      "2": 12,
+      "3": 9,
+      "4": 8
+    }
   },
-  {
-   "id": "kpi14",
-   "type": "kpi",
-   "num": "14",
-   "label": {
-    "bm": "KPI 14 · Bahan dan platform pembelajaran imersif dan AI",
-    "en": "KPI 14 · Immersive and AI learning materials and platforms"
-   },
-   "short": {
-    "bm": "KPI 14",
-    "en": "KPI 14"
-   },
-   "labelBasis": {
-    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
-    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
-   },
-   "official": {
-    "teras": null,
-    "objective": null,
-    "wording": null,
-    "target": null,
-    "unit": null,
-    "method": null,
-    "jpaTarget": null
-   },
-   "officialStatus": "pending_docs",
-   "carriedTarget": {
-    "bm": "Sasaran dan kaedah pengiraan rasmi belum disahkan",
-    "en": "Official target and counting method not yet verified"
-   }
-  },
-  {
-   "id": "kpi19",
-   "type": "kpi",
-   "num": "19",
-   "label": {
-    "bm": "KPI 19 · Kredensial Mikro",
-    "en": "KPI 19 · Micro-credentials"
-   },
-   "short": {
-    "bm": "KPI 19",
-    "en": "KPI 19"
-   },
-   "labelBasis": {
-    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
-    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
-   },
-   "official": {
-    "teras": null,
-    "objective": null,
-    "wording": null,
-    "target": null,
-    "unit": null,
-    "method": null,
-    "jpaTarget": null
-   },
-   "officialStatus": "pending_docs",
-   "carriedTarget": {
-    "bm": "Sasaran rasmi perlu disemak",
-    "en": "Official target to be checked"
-   }
-  },
-  {
-   "id": "blx",
-   "type": "index",
-   "num": "BLX",
-   "label": {
-    "bm": "Indeks Pembelajaran Teradun (BLX)",
-    "en": "Blended Learning Index (BLX)"
-   },
-   "short": {
-    "bm": "BLX",
-    "en": "BLX"
-   },
-   "labelBasis": {
-    "bm": "Label daripada Panduan v27/v28; belum disemak dengan dokumen rasmi",
-    "en": "Label taken from Guide v27/v28; not yet checked against the official document"
-   },
-   "official": {
-    "teras": null,
-    "objective": null,
-    "wording": null,
-    "target": null,
-    "unit": null,
-    "method": null,
-    "jpaTarget": null
-   },
-   "officialStatus": "pending_docs",
-   "carriedTarget": {
-    "bm": "60% setiap semester; JPA 100% (rujukan v27, belum disahkan)",
-    "en": "60% per semester; JPA 100% (v27 reference, unverified)"
-   }
-  }
- ],
- "requiredDocs": [
-  {
-   "id": "d1",
-   "bm": "2026 JK ePembelajaran SKT & KPI (rujukan SKT dan KPI institusi)",
-   "en": "2026 JK ePembelajaran SKT & KPI (institutional SKT and KPI reference)",
-   "gives": "teras, objective, wording, target, unit, method"
-  },
-  {
-   "id": "d2",
-   "bm": "SKT & KPI eLearning JPA (sasaran jabatan)",
-   "en": "SKT & KPI eLearning JPA (departmental targets)",
-   "gives": "jpaTarget"
-  },
-  {
-   "id": "d3",
-   "bm": "Garis Panduan TECC 2.0",
-   "en": "TECC 2.0 guideline",
-   "gives": "reporting requirements, 50/30/20 rubric"
-  },
-  {
-   "id": "d4",
-   "bm": "Garis Panduan TECC 4.0 / DigitalEyez",
-   "en": "TECC 4.0 / DigitalEyez guideline",
-   "gives": "50/20/20/10 rubric, maturity framework"
-  },
-  {
-   "id": "d5",
-   "bm": "Dokumen Teras Unit e-Pembelajaran",
-   "en": "e-Learning Unit Teras document",
-   "gives": "teras, strategic objectives"
-  },
-  {
-   "id": "d6",
-   "bm": "Rekod tempahan dan penggunaan terkini",
-   "en": "Latest booking and usage records",
-   "gives": "hours verification"
-  }
- ]
+  "criteria": [
+    {
+      "id": "kpi14",
+      "type": "kpi",
+      "num": "14",
+      "label": {
+        "bm": "KPI 14 · Bahan dan platform pembelajaran digital berteraskan imersif dan AI (SKT item 1–4)",
+        "en": "KPI 14 · Immersive and AI digital learning materials and platforms (SKT items 1–4)"
+      },
+      "short": {
+        "bm": "KPI 14 (SKT 1–4)",
+        "en": "KPI 14 (SKT 1–4)"
+      },
+      "labelBasis": {
+        "bm": "Kamus KPI POLYCC 2026 (JPPKK, disahkan 8 Dis 2025), KPI 14 · SKT 2026 item 1–4",
+        "en": "POLYCC KPI Dictionary 2026 (JPPKK, endorsed 8 Dec 2025), KPI 14 · SKT 2026 items 1–4"
+      },
+      "official": {
+        "teras": {
+          "bm": "Teras 4 · Pemantapan Program Pengajian",
+          "en": "Teras 4 · Strengthening Programme Delivery"
+        },
+        "objective": {
+          "bm": "OS 4.1 · Meningkatkan keberkesanan mekanisme penyampaian",
+          "en": "SO 4.1 · Increase the effectiveness of delivery mechanisms"
+        },
+        "wording": {
+          "bm": "Bilangan bahan dan platform pembelajaran digital berteraskan imersif dan AI yang dihasilkan oleh POLYCC. Pemilik proses: BIPD. Pelaporan sukuan.",
+          "en": "Number of immersive and AI digital learning materials and platforms produced by POLYCC. Process owner: BIPD. Reported quarterly."
+        },
+        "target": {
+          "bm": "Kategori 2 (Politeknik Port Dickson): 12 bahan = Item 1 + 2 + 3 + 4; minimum 1 bahan bagi setiap item. (Kategori 1/2/3/4 = 14/12/9/8)",
+          "en": "Category 2 (Politeknik Port Dickson): 12 materials = Item 1 + 2 + 3 + 4; at least 1 material per item. (Categories 1/2/3/4 = 14/12/9/8)"
+        },
+        "unit": {
+          "bm": "Bilangan bahan digital",
+          "en": "Number of digital materials"
+        },
+        "method": {
+          "bm": "Jumlah = Bil. Item 1 + Item 2 + Item 3 + Item 4. Item 1, 2 dan 4 dikira selepas didaftar dan dimuat naik ke OER SHOUT!STORE POLYCC dengan pautan dinyatakan dalam laporan bukti.",
+          "en": "Total = Item 1 + Item 2 + Item 3 + Item 4 counts. Items 1, 2 and 4 count only after registration and upload to OER SHOUT!STORE POLYCC, with the link stated in the evidence report."
+        }
+      },
+      "officialStatus": "from_official",
+      "carriedTarget": {
+        "bm": "Sasaran rasmi Kategori 2 dimasukkan.",
+        "en": "Official Category 2 target entered."
+      },
+      "items": [
+        {
+          "n": "1",
+          "label": {
+            "bm": "Item 1 · Interaktif e-Book / Interaktif e-Book dengan elemen Augmented Reality (AR)",
+            "en": "Item 1 · Interactive e-Book / Interactive e-Book with Augmented Reality (AR)"
+          },
+          "shout": true
+        },
+        {
+          "n": "2",
+          "label": {
+            "bm": "Item 2 · Video PdP / Video Dokumentari / Virtual Reality / Video 360",
+            "en": "Item 2 · Teaching video / Documentary video / Virtual Reality / 360 video"
+          },
+          "shout": true
+        },
+        {
+          "n": "3",
+          "label": {
+            "bm": "Item 3 · Micro-credential (MC) Mandiri (politeknik)",
+            "en": "Item 3 · Stand-alone Micro-credential (MC) (polytechnic)"
+          },
+          "shout": false
+        },
+        {
+          "n": "4",
+          "label": {
+            "bm": "Item 4 · Video PdP menggunakan kecerdasan buatan (AI)",
+            "en": "Item 4 · Teaching video made with artificial intelligence (AI)"
+          },
+          "shout": true
+        }
+      ],
+      "source": {
+        "bm": "Kamus KPI POLYCC 2026 (JPPKK, disahkan 8 Dis 2025), KPI 14 · SKT 2026 item 1–4",
+        "en": "POLYCC KPI Dictionary 2026 (JPPKK, endorsed 8 Dec 2025), KPI 14 · SKT 2026 items 1–4"
+      }
+    },
+    {
+      "id": "blx",
+      "type": "index",
+      "num": "BLX",
+      "label": {
+        "bm": "SKT item 5 · Blended Learning Index (BLX)",
+        "en": "SKT item 5 · Blended Learning Index (BLX)"
+      },
+      "short": {
+        "bm": "SKT 5 · BLX",
+        "en": "SKT 5 · BLX"
+      },
+      "labelBasis": {
+        "bm": "SKT e-Pembelajaran 2026 (surat BIPD JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)",
+        "en": "e-Learning SKT 2026 (BIPD letter JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)"
+      },
+      "official": {
+        "teras": {
+          "bm": "Tidak dinyatakan (SKT BIPD, bukan KPI PERSYST)",
+          "en": "Not stated (BIPD SKT, not a PERSYST KPI)"
+        },
+        "objective": null,
+        "wording": {
+          "bm": "Laporan peratusan kursus yang dilaksanakan secara dalam talian (blended learning) menggunakan CIDOS. Khusus politeknik. Pegawai: Pegawai ePembelajaran dan Pentadbir CIDOS.",
+          "en": "Report of the percentage of courses delivered in blended mode on CIDOS. Polytechnic only. Officers: e-Learning Officer and CIDOS Administrator."
+        },
+        "target": {
+          "bm": "BLX = 60% (setiap semester)",
+          "en": "BLX = 60% (every semester)"
+        },
+        "unit": {
+          "bm": "Peratus kursus",
+          "en": "Percentage of courses"
+        },
+        "method": {
+          "bm": "(Bilangan kursus dalam mod blended learning ÷ jumlah kursus yang ditetapkan) × 100%",
+          "en": "(Number of courses in blended-learning mode ÷ number of courses designated) × 100%"
+        }
+      },
+      "officialStatus": "from_official",
+      "carriedTarget": {
+        "bm": "Sasaran rasmi 60% setiap semester.",
+        "en": "Official target is 60% per semester."
+      },
+      "source": {
+        "bm": "SKT e-Pembelajaran 2026 (surat BIPD JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)",
+        "en": "e-Learning SKT 2026 (BIPD letter JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)"
+      }
+    },
+    {
+      "id": "skt6",
+      "type": "skt",
+      "num": "6",
+      "label": {
+        "bm": "SKT item 6 · Laporan Ruang Pembelajaran Termaju POLYCC 2026",
+        "en": "SKT item 6 · POLYCC Advanced Learning Space Report 2026"
+      },
+      "short": {
+        "bm": "SKT 6",
+        "en": "SKT 6"
+      },
+      "labelBasis": {
+        "bm": "SKT e-Pembelajaran 2026 (surat BIPD JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)",
+        "en": "e-Learning SKT 2026 (BIPD letter JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)"
+      },
+      "official": {
+        "teras": {
+          "bm": "Tidak dinyatakan (SKT BIPD, bukan KPI PERSYST)",
+          "en": "Not stated (BIPD SKT, not a PERSYST KPI)"
+        },
+        "objective": null,
+        "wording": {
+          "bm": "Laporan tahunan institusi mengenai status penggunaan ruang termaju (TeCC 2.0, 3.0, 4.0, Hybrid Classroom, Collaborative Classroom, Immersive Centre, VR Centre, Maker Market), termasuk jadual penggunaan. Wajib bagi institusi yang mempunyai ruang termaju.",
+          "en": "Annual institutional report on the use of advanced learning spaces (TeCC 2.0, 3.0, 4.0, Hybrid Classroom, Collaborative Classroom, Immersive Centre, VR Centre, Maker Market), including the usage schedule. Compulsory for institutions with such spaces."
+        },
+        "target": {
+          "bm": "1 laporan merangkumi semua ruang pembelajaran termaju di institusi",
+          "en": "1 report covering all advanced learning spaces in the institution"
+        },
+        "unit": {
+          "bm": "Bilangan laporan",
+          "en": "Number of reports"
+        },
+        "method": {
+          "bm": "Format standard yang dikeluarkan BIPD. Pegawai: Pegawai ePembelajaran bersama Pentadbir Ruang/Makmal.",
+          "en": "Standard format issued by BIPD. Officers: e-Learning Officer with the Space/Laboratory Administrator."
+        }
+      },
+      "officialStatus": "from_official",
+      "carriedTarget": {
+        "bm": "Sasaran rasmi: 1 laporan merangkumi semua ruang.",
+        "en": "Official target: 1 report covering all spaces."
+      },
+      "source": {
+        "bm": "SKT e-Pembelajaran 2026 (surat BIPD JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)",
+        "en": "e-Learning SKT 2026 (BIPD letter JPPKK.BIPD.600-1/1/2 Jld.61, 28 Nov 2025)"
+      }
+    }
+  ],
+  "requiredDocs": [
+    {
+      "id": "d1",
+      "bm": "2026 JK ePembelajaran SKT & KPI (rujukan SKT dan KPI institusi)",
+      "en": "2026 JK ePembelajaran SKT & KPI (institutional SKT and KPI reference)",
+      "gives": "teras, objective, wording, target, unit, method",
+      "received": true,
+      "file": "SKT_E-LEARNING_2026.pdf; Kamus_KPI_2026.pdf"
+    },
+    {
+      "id": "d3",
+      "bm": "Garis Panduan TECC 2.0",
+      "en": "TECC 2.0 guideline",
+      "gives": "reporting requirements, 50/30/20 rubric",
+      "received": false
+    },
+    {
+      "id": "d4",
+      "bm": "Garis Panduan TECC 4.0 / DigitalEyez",
+      "en": "TECC 4.0 / DigitalEyez guideline",
+      "gives": "50/20/20/10 rubric, maturity framework",
+      "received": false
+    },
+    {
+      "id": "d5",
+      "bm": "Dokumen Teras Unit e-Pembelajaran",
+      "en": "e-Learning Unit Teras document",
+      "gives": "teras, strategic objectives",
+      "received": true,
+      "file": "Kamus_KPI_2026.pdf (Teras 4, OS 4.1)"
+    },
+    {
+      "id": "d6",
+      "bm": "Rekod tempahan dan penggunaan terkini",
+      "en": "Latest booking and usage records",
+      "gives": "hours verification",
+      "received": false
+    }
+  ]
 }
