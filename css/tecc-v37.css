@@ -1,0 +1,15 @@
+/* v37: SKT & KPI and Bukti & Lampiran use the same hero card, palette and card language as pages 1-3.
+   Palette: ivory #f5f3ea, ink #12302a, mint #7EE2BC, lime #B8FF3C, lavender #C9B6F7, coral #FF7F6B, peach #fad2bd. */
+.v35-editorial.v34-hero{background:#f5f3ea;border-radius:28px;padding:clamp(20px,3.4vw,46px);margin-top:18px;border:0;overflow:hidden}
+.v35-editorial.v34-hero .v34-kicker{display:flex;align-items:center;gap:9px;color:#12302a;letter-spacing:.12em}
+.v35-editorial.v34-hero .v34-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF7F6B;flex:none}
+.v35-editorial.v34-hero h1{letter-spacing:-.06em;line-height:.98;color:#18342c}
+.v35-editorial.v34-hero h1 span:last-child{background:linear-gradient(100deg,#FF7F6B,#7a5af5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#FF7F6B}
+.v35-editorial.v34-hero img{border-radius:20px}
+#k-note{background:#E6F7F0;border:0;border-left:0;border-radius:18px;color:#12302a;padding:16px 20px;font-size:14px;line-height:1.55;margin-top:14px}
+#k-note b{color:#116b5b}
+.s33 .s-sec{padding-top:34px}
+.s33 .s-sh h2{letter-spacing:-.05em}
+.s33 .s-kick{color:#116b5b}
+.s33 .s-bdetail,.s33 .s-padlet,.s33 .s-card,.s33 .s-bars{border-radius:22px}
+@media(max-width:640px){.v35-editorial.v34-hero{padding:18px 16px;border-radius:22px}}
