@@ -16,17 +16,17 @@ function count(items){var c={ready:0,partial:0,pending:0};items.forEach(function
 function bar(c,n){return '<span class="t2b-bar" role="img" aria-label="'+esc(c.ready+' '+stText('ready')+', '+c.partial+' '+stText('partial')+', '+c.pending+' '+stText('pending'))+'"><i class="ready" style="flex:'+c.ready+'"></i><i class="partial" style="flex:'+c.partial+'"></i><i class="pending" style="flex:'+c.pending+'"></i></span>'}
 function item(i){var k=link(i),nm=esc(L(i.n));
  var name=k?'<a href="'+esc(k.h)+'"'+(k.ext?' target="_blank" rel="noopener"':'')+'>'+nm+(k.ext?' ↗':'')+'</a>':'<span>'+nm+'</span>';
- return '<li class="'+i.st+'"><b class="dot" aria-hidden="true"></b>'+name+'<em>'+esc(stText(i.st))+'</em><small>'+i.mk+'</small></li>'}
+ return '<li class="'+i.st+'"><b class="dot" aria-hidden="true"></b><span class="t2b-itemcopy">'+name+(i.evidence?'<span class="t2b-evidence">'+esc(L(i.evidence))+'</span>':'')+'</span><em>'+esc(stText(i.st))+'</em><small>'+i.mk+'</small></li>'}
 function board(){
  var all=[];ELS.forEach(function(e){all=all.concat(e.items)});var c=count(all);
  var h='<div class="t2b-head"><span class="kicker">'+T('PAPAN SEMAK RUBRIK · GARIS PANDUAN TECC 2.0, BAB 7.3','RUBRIC CHECKLIST · TECC 2.0 GUIDELINE, CHAPTER 7.3')+'</span>'
  +'<h2 id="t2b-h">'+T('17 item penilaian, satu pandangan','17 assessment items at a glance')+'</h2>'
- +'<p class="lead">'+esc(L(D.rubric.note))+'</p></div>'
+ +'<p class="lead">'+esc(L(R.note||D.rubric.note))+'</p></div>'
  +'<div class="t2b-sum" aria-label="'+T('Ringkasan status','Status summary')+'"><span class="ready"><b>'+c.ready+'</b> '+esc(stText('ready'))+'</span><span class="partial"><b>'+c.partial+'</b> '+esc(stText('partial'))+'</span><span class="pending"><b>'+c.pending+'</b> '+esc(stText('pending'))+'</span><span class="tot">'+T('daripada','of')+' '+all.length+' '+T('item','items')+'</span></div>'
  +'<div class="t2b-grid">'+ELS.map(function(e,x){var ec=count(e.items);
   return '<details class="t2b-el e'+x+'"'+(window.innerWidth>=900?' open':'')+'><summary><header><b class="w">'+e.w+'%</b><span class="nm">'+T('Elemen','Element')+' '+(x+1)+' · '+esc(L(e.n))+'</span>'+bar(ec)+'</header></summary><ul>'+e.items.map(item).join('')+'</ul>'
    +'<button type="button" class="t2b-go" data-go="'+PANEL[x]+'">'+T('Buka bab elemen ini','Open this element')+' →</button></details>'}).join('')+'</div>'
- +'<p class="t2b-note">'+T('Nombor kecil di hujung baris ialah markah item dalam elemen. Bintang: 71–100% = 5, 61–70% = 4, 41–60% = 3, 21–40% = 2, 0–20% = 1. Penilaian dibuat pada hujung tahun selepas Sesi II; laporan lengkap disahkan Pengarah atau Timbalan Pengarah (Akademik).','The small number at the end of each row is the item mark within its element. Stars: 71–100% = 5, 61–70% = 4, 41–60% = 3, 21–40% = 2, 0–20% = 1. Evaluation is held at year end after Session II; the full report is verified by the Director or Deputy Director (Academic).')+'</p>';
+ +'<p class="t2b-note">'+T('Nombor di hujung baris: markah maksimum item dalam rubrik BIPD 2024, Bab 7.3.','Number at the end of each row: maximum item marks in BIPD 2024 rubric, Chapter 7.3.')+'</p>';
  return h}
 function strip(x){var e=ELS[x];return '<div class="wrap t2b-strip-in"><b>'+T('Item rubrik','Rubric items')+' · '+T('Elemen','Element')+' '+(x+1)+' ('+e.w+'%)</b><ul>'+e.items.map(item).join('')+'</ul></div>'}
 function sem(){var S=(D.tecc2&&D.tecc2.semesters)||[];if(!S.length)return '';
@@ -55,3 +55,4 @@ document.addEventListener('click',function(e){if(e.target.closest&&e.target.clos
 function boot(){run();[500,1500,3000].forEach(function(ms){setTimeout(run,ms)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
+

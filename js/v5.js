@@ -94,10 +94,10 @@ function rubric(){const el=$('#rubric');if(!el)return;const room=el.dataset.room
  const rd=share('ready'),pt=share('partial');
  el.innerHTML='<div class="wrap"><span class="kicker">'+esc(u('rbK'))+'</span><h2>'+esc(u(room==='tecc4'?'rbH4':'rbH2'))+'</h2><p class="lead">'+esc(L(R.src))+'</p>'
  +'<div class="elbar" role="tablist">'+R.els.map((e,i)=>'<button role="tab" aria-selected="'+(i===ei)+'" class="elseg c'+i+(i===ei?' on':'')+'" style="flex:'+e.w+'" data-el="'+i+'"><b>'+e.w+'%</b><span>'+esc(L(e.n))+'</span></button>').join('')+'</div>'
- +'<div class="rbitems">'+E.items.map(i=>'<div class="rbi"><div><b>'+esc(L(i.n))+'</b>'+(i.link?'<a href="'+esc(room==='tecc4'&&location.pathname.endsWith('panduan.html')&&i.link.startsWith('#')?'tecc4.html'+i.link:i.link)+'">'+esc(u('see'))+' ↗</a>':'')+(room==='tecc4'&&i.evidence?'<small class="rubric-evidence">'+esc(L(i.evidence))+'</small>':'')+'</div><span class="mk">'+i.mk+'</span><span class="badge '+i.st+'">'+esc(L(D.ui[i.st]))+'</span></div>').join('')+'</div>'
+ +'<div class="rbitems">'+E.items.map(i=>'<div class="rbi"><div><b>'+esc(L(i.n))+'</b>'+(i.link?'<a href="'+esc(room==='tecc4'&&location.pathname.endsWith('panduan.html')&&i.link.startsWith('#')?'tecc4.html'+i.link:i.link)+'">'+esc(u('see'))+' ↗</a>':'')+(i.evidence?'<small class="rubric-evidence">'+esc(L(i.evidence))+'</small>':'')+'</div><span class="mk">'+i.mk+'</span><span class="badge '+i.st+'">'+esc(L(D.ui[i.st]))+'</span></div>').join('')+'</div>'
  +'<div class="ready"><div class="rbar"><i class="r" style="--w:'+rd+'%"></i><i class="p" style="--w:'+pt+'%"></i></div><p>'+esc(u('rbR'))+': <b>'+rd+'%</b> '+esc(L(D.ui.ready))+' · <b>'+pt+'%</b> '+esc(L(D.ui.partial))+'</p></div>'
  +(room==='tecc2'?'<h3 class="sub">'+esc(u('pol'))+'</h3><ul class="pol">'+D.rubric.policy2.map(p=>'<li>'+esc(L(p))+'</li>').join('')+'</ul>':'')
- +'<p class="small muted">'+esc(room==='tecc4'? (LG==='en'?'Evidence availability; not an official star-rating result.':'Kesediaan dokumen bukti, bukan keputusan penarafan bintang rasmi.') : L(D.rubric.note))+'</p></div>';
+ +'<p class="small muted">'+esc(room==='tecc4'? (LG==='en'?'Evidence availability; not an official star-rating result.':'Kesediaan dokumen bukti, bukan keputusan penarafan bintang rasmi.') : L(R.note||D.rubric.note))+'</p></div>';
  $$('[data-el]',el).forEach(b=>b.onclick=()=>{state.el=+b.dataset.el;rubric()})}
 function i2(){const el=$('#i2');if(!el)return;
  el.innerHTML='<div class="wrap"><span class="kicker">'+esc(u('i2K'))+'</span><h2>'+esc(u('i2H'))+'</h2><p class="lead">'+esc(u('i2P'))+'</p><div class="featgrid">'+D.rubric.i2.map((x,i)=>'<div class="feat rv" style="--i:'+i+'"><span class="tech">'+esc(x.tech)+'</span><b>'+esc(L(x.t))+'</b><p>'+esc(L(x.d))+'</p></div>').join('')+'</div><p class="small muted">'+esc(L(D.rubric.srcg))+'</p></div>'}
@@ -131,7 +131,7 @@ function dash(){const el=$('#dash');if(!el)return;const r=el.dataset.room;let ht
   html+='<div class="herostats">'+[[D.concept.zones.length,u('rs_z')],[D.concept.modules.length,u('rs_m')],[acts,u('stat4')],[D.tecc2.summary.total+' '+(LG==='en'?'h':'j'),u('dtot')],[D.tecc2.summary.factor+'%',u('dfa')],[D.register.filter(x=>x.room==='tecc2'||x.room==='both').length,u('stat5')]].map(x=>'<div class="hs"><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div>').join('')+'</div>';
   html+='<div class="dgrid"><div class="dcard"><h3>'+esc(u('dday'))+'</h3>'+D.timetable.days.map((dn,d)=>'<div class="barrow"><span>'+esc(L(dn))+'</span><div class="bartrack"><div class="barfill" style="width:'+(100*perDay[d]/mx)+'%"></div></div><b>'+perDay[d]+' '+esc(u('hrs'))+'</b></div>').join('')+'<p class="small muted">'+esc(u('dnote'))+'</p></div>'
   +'<div class="dcard"><h3>'+esc(u('dext'))+'</h3>'+D.tecc2.monthly.map(x=>'<div class="barrow"><span>'+mon(x.m)+'</span><div class="bartrack">'+(x.extra?'<div class="barfill v" style="width:'+(100*x.extra/Math.max(...ex))+'%"></div>':'')+'</div><b>'+(x.extra?x.extra+' '+esc(u('hrs')):'—')+'</b></div>').join('')+'</div></div>'}
- el.innerHTML=html+(r==='tecc4'?'':'<p class="small muted">'+esc(L(D.rubric.note))+'</p>')}
+ el.innerHTML=html+(r==='tecc4'?'':'<p class="small muted">'+esc(L(D.rubric[r].note||D.rubric.note))+'</p>')}
 function admin(){const el=$('#admin');if(!el||el.dataset.static==='true')return;const r=el.dataset.room,E=D.rubric[r].els[1];
  el.innerHTML='<h3 class="sub">'+esc(L(E.n))+' · '+E.w+'%</h3><div class="rbitems">'+E.items.map(i=>'<div class="rbi"><div><b>'+esc(L(i.n))+'</b>'+(i.link?'<a href="'+i.link+'">'+esc(u('see'))+' ↗</a>':'')+'</div><span class="mk">'+i.mk+'</span><span class="badge '+i.st+'">'+esc(L(D.ui[i.st]))+'</span></div>').join('')+'</div>'}
 function analysis(){const el=$('#analysis');if(!el)return;const r=el.dataset.room;
@@ -168,4 +168,5 @@ function tabsInit(){const bar=$('.tabbar');if(!bar)return;const panels=$$('.tabp
  show(btns[0].dataset.tab,false);if(location.hash)go(location.hash.slice(1),false)}
 document.addEventListener('DOMContentLoaded',tabsInit);
 })();
+
 
