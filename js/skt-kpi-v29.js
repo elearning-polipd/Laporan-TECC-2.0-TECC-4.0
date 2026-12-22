@@ -246,14 +246,14 @@
       var list = vs.filter(function (r) { return r.items.indexOf(item) >= 0; });
       return '<h4>' + esc(title) + ' <small>(' + list.length + ' ' + esc(t('video', 'videos')) + ')</small></h4><div class="k-vgrid">' + list.map(function (r) {
         var v = r.video, h = '<article class="k-vid"><div class="k-vthumb">';
-        h += v.youtube ? '<button type="button" class="k-vplay" data-yt="' + esc(v.youtube) + '" aria-label="' + esc(t('Main video ', 'Play video ') + r.name) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(v.youtube) + '/hqdefault.jpg)"><span>▶</span></button>' : '<div class="k-vnone">' + esc(t('Belum ada pautan', 'No link yet')) + '</div>';
+        h += v.youtube ? '<button type="button" class="k-vplay" data-yt="' + esc(v.youtube) + '" aria-label="' + esc(t('Main video ', 'Play video ') + r.name) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(v.youtube) + '/hqdefault.jpg)"><span>▶</span></button>' : (v.shoutstore ? '<div class="k-vnone"><a href="' + esc(v.shoutstore) + '" target="_blank" rel="noopener">SHOUT!STORE ↗</a></div>' : '<div class="k-vnone">' + esc(t('Belum ada pautan', 'No link yet')) + '</div>');
         h += '</div><b>' + esc(r.name) + '</b><span>' + esc(t('Jabatan ', 'Department ') + v.dept) + '</span><em>' + esc(L(v.validation)) + '</em><p>';
         h += v.youtube ? '<a href="https://youtu.be/' + esc(v.youtube) + '" target="_blank" rel="noopener">YouTube ↗</a> ' : '';
         h += v.shoutstore ? '<a href="' + esc(v.shoutstore) + '" target="_blank" rel="noopener">SHOUT!STORE ↗</a>' : '';
         return h + '</p></article>';
       }).join('') + '</div>';
     };
-    el.innerHTML = '<h3>' + esc(t('Video pembangun 2026 (SKT item 2 dan 4)', '2026 video developers (SKT items 2 and 4)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Daftar Nama Pembangun Video 2026 (dibaca 6 Dis 2026). Enam video berpautan disahkan oleh penyelaras unit (eDOLA 2026); satu belum ada pautan. Tiada kiraan pencapaian. Nama pembangun, no. IC dan telefon tidak dipaparkan.', 'Source: 2026 Video Developer Register (read 6 Dec 2026). Six linked videos are verified by the unit coordinator (eDOLA 2026); one has no links yet. No achievement is counted. Developer names, IC and phone numbers are not shown.')) + '</p>' +
+    el.innerHTML = '<h3>' + esc(t('Video pembangun 2026 (SKT item 2 dan 4)', '2026 video developers (SKT items 2 and 4)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Laporan SKT BIPD PPD 18 Disember 2026. Tujuh video tersedia melalui SHOUT!STORE.', 'Source: PPD BIPD SKT report, 18 December 2026. Seven videos are available through SHOUT!STORE.')) + '</p>' +
       grp('2', t('Item 2 · Video PdP', 'Item 2 · Teaching video')) + grp('4', t('Item 4 · Video AI', 'Item 4 · AI video'));
     if (!el.dataset.bound) { el.dataset.bound = '1'; el.addEventListener('click', function (e) {
       var b = e.target.closest('[data-yt]'); if (!b) return;
@@ -275,17 +275,17 @@
   function mcs() {
     var el = $('#k-mcs'); if (!el) return;
     var list = D.rows.filter(function (r) { return r.mc; }); if (!list.length) { el.innerHTML = ''; return; }
-    el.innerHTML = '<h3>' + esc(t('Micro-credential 2026 (SKT item 3)', '2026 Micro-credentials (SKT item 3)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Daftar Pembangunan MC 2026 dan platform MC@PolyCC. No. telefon dan nama pembangun tidak dipaparkan.', 'Source: 2026 MC Development Register and the MC@PolyCC platform. Phone numbers and developer names are not shown.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
-      return '<article class="k-vid"><b>' + esc(r.name) + '</b><span>' + esc(t('Jabatan ', 'Department ') + r.mc.dept + (r.mc.program ? ' · ' + r.mc.program : '')) + '</span><em>' + esc(L(r.mc.validation)) + (r.mc.titlePending ? ' ' + esc(t('Tajuk rasmi belum diisi.', 'Official title not yet entered.')) : '') + '</em><p>' + r.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join(' ') + '</p></article>';
+    el.innerHTML = '<h3>' + esc(t('Micro-credential 2026 (SKT item 3)', '2026 Micro-credentials (SKT item 3)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Laporan SKT BIPD PPD 18 Disember 2026 dan platform MC@PolyCC.', 'Source: PPD BIPD SKT report, 18 December 2026 and MC@PolyCC.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
+      return '<article class="k-vid"><b>' + esc(r.name) + '</b><span>' + esc((r.mc.dept ? t('Jabatan ', 'Department ') + r.mc.dept : 'POLIPD') + (r.mc.program ? ' · ' + r.mc.program : '')) + '</span><em>' + esc(L(r.mc.validation)) + (r.mc.titlePending ? ' ' + esc(t('Tajuk rasmi belum diisi.', 'Official title not yet entered.')) : '') + '</em><p>' + r.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join(' ') + '</p></article>';
     }).join('') + '</div>';
   }
   function ebooks() {
     var el = $('#k-ebooks'); if (!el) return;
     var list = D.rows.filter(function (r) { return r.ebook; }); if (!list.length) { el.innerHTML = ''; return; }
     var bd = function (on, lab) { return '<span class="k-bd' + (on ? ' on' : '') + '">' + esc(lab) + '</span>'; };
-    el.innerHTML = '<h3>' + esc(t('Perpustakaan e-Book digital 2026 (SKT item 1)', '2026 digital e-Book library (SKT item 1)')) + '</h3><p class="k-basis">' + esc(t('Sumber: daftar eBOOK 2026 seperti dikemukakan penyelaras. Nama dan telefon pembangun tidak dipaparkan.', 'Source: the 2026 eBOOK register as provided by the coordinator. Developer names and phone numbers are not shown.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
+    el.innerHTML = '<h3>' + esc(t('Perpustakaan e-Book digital 2026 (SKT item 1)', '2026 digital e-Book library (SKT item 1)')) + '</h3><p class="k-basis">' + esc(t('Sumber: Laporan SKT BIPD PPD 18 Disember 2026.', 'Source: PPD BIPD SKT report, 18 December 2026.')) + '</p><div class="k-vgrid">' + list.map(function (r) {
       var e = r.ebook;
-      return '<article class="k-vid"><b>' + esc(r.name.replace(/ \([A-Z]+\)$/, '')) + '</b><span>' + esc(t('Jabatan ', 'Department ') + e.dept + ' · ' + e.code) + '</span><p>' + bd(e.eisbn, 'eISBN') + bd(e.flipbook, 'Flipbook') + bd(e.shoutstore, 'SHOUT!STORE') + '</p><em>' + esc(L(e.validation)) + '</em></article>';
+      return '<article class="k-vid"><b>' + esc(r.name.replace(/ \([A-Z]+\)$/, '')) + '</b><span>' + esc((e.dept ? t('Jabatan ', 'Department ') + e.dept : 'POLIPD') + (e.code ? ' · ' + e.code : '')) + '</span><p>' + (e.eisbn===true ? bd(true, 'eISBN') : '') + (e.flipbook===true ? bd(true, 'Flipbook') : '') + bd(e.shoutstore, 'SHOUT!STORE') + '</p><em>' + esc(L(e.validation)) + '</em><p>' + r.links.map(function(l){return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';}).join(' ') + '</p></article>';
     }).join('') + '</div>';
   }
   function static_() {
@@ -355,3 +355,4 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+

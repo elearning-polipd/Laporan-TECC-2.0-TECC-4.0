@@ -66,7 +66,7 @@
       '<div class="s-stat m2"><b><span data-count="' + T.ratio + '">' + (reduce() ? T.ratio : 0) + '</span>%</b><span>' + esc(t('nisbah rekod / sasaran ' + T.tgt, 'record / target ' + T.tgt)) + '</span></div>' +
       '<div class="s-stat m3"><b>' + pad(6) + '</b><span>' + esc(t('Item SKT', 'SKT items')) + '</span></div>' +
       '<div class="s-stat m4"><b>' + pad(4) + '</b><span>' + esc(t('kategori bahan digital', 'digital material categories')) + '</span></div></div>' +
-      '<p class="s-fine">' + esc(t('Nisbah ialah rekod pembangunan yang disahkan penyelaras, bukan status penghantaran rasmi PERSYST / SHOUT!STORE.', 'The ratio is the coordinator-verified development record, not the official PERSYST / SHOUT!STORE submission status.')) + '</p>';
+      '<p class="s-fine">' + esc(t('Rekod SKT BIPD PPD · 18 Disember 2026 · 1 produk lulus semakan KPI PERSIST.', 'PPD BIPD SKT register · 18 December 2026 · 1 product passed KPI PERSIST review.')) + '</p>';
   }
 
   /* ---------- 02 KPI dashboard ---------- */
@@ -85,7 +85,7 @@
       '<p class="s-rtag">' + esc(T.over > 0 ? t('+' + T.over + ' melebihi sasaran Kategori ' + D.institution.category, '+' + T.over + ' above the Category ' + D.institution.category + ' target') : t('Sasaran Kategori ' + D.institution.category, 'Category ' + D.institution.category + ' target')) + '</p></div>' +
       '<div class="s-bars s-rv"><h3>' + esc(t('Mengikut item SKT', 'By SKT item')) + '</h3>' + bars +
       '<p class="s-min">' + esc(t('Syarat minimum 1 bahan setiap item: ', 'Minimum 1 material per item: ') + (T.min1 ? t('dipenuhi dalam rekod', 'met in the record') : t('belum lengkap', 'not yet complete'))) + '</p></div></div>' +
-      '<p class="s-basis s-rv">' + esc(t('Item 1, 2 dan 4 dikira rasmi selepas didaftar di SHOUT!STORE dengan pautan dalam laporan bukti.', 'Items 1, 2 and 4 count officially only after SHOUT!STORE registration with the link stated in the evidence report.') + (w ? t(' ' + w + ' bahan masih menunggu pautan.', ' ' + w + ' materials are still waiting for links.') : '')) + '</p></section>';
+      '<p class="s-basis s-rv">' + esc(t('20 produk berpautan dalam laporan SKT BIPD; 1 lulus semakan KPI PERSIST, 19 belum.', '20 linked products in the BIPD SKT report; 1 passed KPI PERSIST review, 19 not yet.') + (w ? t(' ' + w + ' bahan masih menunggu pautan.', ' ' + w + ' materials are still waiting for links.') : '')) + '</p></section>';
   }
 
   /* ---------- 03 six-item bento ---------- */
@@ -136,7 +136,7 @@
     var anyGen = list.some(function (r) { return !r.ebook.cover; });
     var det = cur ? (function () {
       var e = cur.ebook;
-      return '<div class="s-bdetail s-bookdetail" role="region" aria-live="polite"><h3>' + esc(cleanName(cur)) + '</h3><p class="s-mut">' + esc(t('Jabatan ', 'Department ') + e.dept + ' · ' + t('Kursus ', 'Course ') + e.code) + '</p><p class="s-bds">' + badge(e.flipbook, t('Flipbook', 'Flipbook')) + badge(e.shoutstore, 'SHOUT!STORE') + badge(e.eisbn, 'eISBN') + '</p><p class="s-mut">' + esc(L(e.validation)) + '</p>' +
+      return '<div class="s-bdetail s-bookdetail" role="region" aria-live="polite"><h3>' + esc(cleanName(cur)) + '</h3><p class="s-mut">' + esc((e.dept ? t('Jabatan ', 'Department ') + e.dept : 'POLIPD') + (e.code ? ' · ' + t('Kursus ', 'Course ') + e.code : '')) + '</p><p class="s-bds">' + (e.flipbook === true ? badge(true, 'Flipbook') : '') + badge(e.shoutstore, 'SHOUT!STORE') + (e.eisbn === true ? badge(true, 'eISBN') : '') + '</p><p class="s-mut">' + esc(L(e.validation)) + '</p><p>' + cur.links.map(function(l){return '<a class="s-btn" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';}).join(' ') + '</p>' +
         ((cur.outstanding || []).indexOf('ebook_progress') >= 0 ? '<p class="s-mut">' + esc(t('Masih dalam pembangunan: eISBN, flipbook dan SHOUT!STORE belum ada.', 'Still in development: eISBN, flipbook and SHOUT!STORE are not yet available.')) + '</p>' : '') + '</div>';
     })() : '';
     return '<section class="s-sec" id="s-books" aria-labelledby="s-books-h">' + head('04', t('SKT ITEM 01', 'SKT ITEM 01'), 'Digital Bookshelf', t(list.length + ' e-Book interaktif. Tekan sebuah buku untuk melihat butirannya.', list.length + ' interactive e-Books. Press a book to see its details.')).replace('<h2>', '<h2 id="s-books-h">') +
@@ -151,12 +151,12 @@
   function cinema() {
     var all = vids();
     var shown = all.filter(function (r) { return S.tab === 'all' || r.items.indexOf(S.tab) >= 0; });
-    var cur = all.filter(function (r) { return r.id === S.vid; })[0] || shown[0] || all[0];
+    var cur = shown.filter(function (r) { return r.id === S.vid; })[0] || shown[0] || all[0];
     var tabs = [['all', t('Semua', 'All') + ' (' + all.length + ')'], ['2', t('Item 2 · Video PdP', 'Item 2 · Teaching video') + ' (' + all.filter(function (r) { return r.items.indexOf('2') >= 0; }).length + ')'], ['4', t('Item 4 · Video AI', 'Item 4 · AI video') + ' (' + all.filter(function (r) { return r.items.indexOf('4') >= 0; }).length + ')']];
     var stage = '';
     if (cur) {
       var v = cur.video;
-      stage = '<div class="s-stage"><div class="s-player" id="s-player">' + (v.youtube ? '<button type="button" class="s-play" data-yt="' + esc(v.youtube) + '" aria-label="' + esc(t('Main video ', 'Play video ') + cleanName(cur)) + '" style="background-image:url(' + ytThumb(v.youtube) + ')"><span>▶</span></button>' : '<div class="s-nolink">' + esc(t('Pautan video belum ada', 'Video link not yet available')) + '</div>') + '</div>' +
+      stage = '<div class="s-stage"><div class="s-player" id="s-player">' + (v.youtube ? '<button type="button" class="s-play" data-yt="' + esc(v.youtube) + '" aria-label="' + esc(t('Main video ', 'Play video ') + cleanName(cur)) + '" style="background-image:url(' + ytThumb(v.youtube) + ')"><span>▶</span></button>' : (v.shoutstore ? '<div class="s-nolink"><a class="s-btn" href="' + esc(v.shoutstore) + '" target="_blank" rel="noopener">' + esc(t('Tonton di SHOUT!STORE ↗','Watch on SHOUT!STORE ↗')) + '</a></div>' : '<div class="s-nolink">' + esc(t('Pautan video belum ada', 'Video link not yet available')) + '</div>')) + '</div>' +
         '<div class="s-vmeta"><h3>' + esc(cleanName(cur)) + '</h3><p class="s-mut">' + esc(t('Jabatan ', 'Department ') + v.dept + ' · Item ' + cur.items.join(', ')) + '</p><p class="s-mut">' + esc(L(v.validation)) + '</p><p>' +
         (v.youtube ? '<a href="https://youtu.be/' + esc(v.youtube) + '" target="_blank" rel="noopener">YouTube ↗</a> ' : '') + (v.shoutstore ? '<a href="' + esc(v.shoutstore) + '" target="_blank" rel="noopener">SHOUT!STORE ↗</a>' : '') + '</p></div></div>';
     }
@@ -179,12 +179,12 @@
     var m = r.mc, id = (String(m.url).match(/id=(\d+)/) || [0, ''])[1], c = DEPT[m.dept] || '#2f7bd9';
     var banner = m.banner ? '<img src="' + esc(m.banner) + '" alt="" loading="lazy">' : '<span class="s-mcb" style="--dc:' + c + '"><small>MC@PolyCC</small><em>' + esc(id ? 'ID ' + id : '') + '</em></span>';
     var title = m.titlePending ? t('Tajuk rasmi menyusul', 'Official title to follow') : cleanName(r);
-    return '<button type="button" class="s-mcard' + (S.mc === r.id ? ' on' : '') + '" data-mc="' + esc(r.id) + '" aria-pressed="' + (S.mc === r.id) + '"><span class="s-mban">' + banner + '</span><b>' + esc(title) + '</b><small>' + esc(m.dept + (m.program ? ' · ' + m.program : '')) + '</small></button>';
+    return '<button type="button" class="s-mcard' + (S.mc === r.id ? ' on' : '') + '" data-mc="' + esc(r.id) + '" aria-pressed="' + (S.mc === r.id) + '"><span class="s-mban">' + banner + '</span><b>' + esc(title) + '</b><small>' + esc((m.dept || 'POLIPD') + (m.program ? ' · ' + m.program : '')) + '</small></button>';
   }
   function mcs() {
     var list = rows.filter(function (r) { return r.mc; });
     var cur = list.filter(function (r) { return r.id === S.mc; })[0] || list[0];
-    var det = cur ? '<div class="s-bdetail" role="region" aria-live="polite"><h3>' + esc(cur.mc.titlePending ? t('Tajuk rasmi menyusul', 'Official title to follow') : cleanName(cur)) + '</h3><p class="s-mut">' + esc(t('Jabatan ', 'Department ') + cur.mc.dept + (cur.mc.program ? ' · ' + cur.mc.program : '')) + '</p><p class="s-mut">' + esc(L(cur.mc.validation)) + '</p><p>' +
+    var det = cur ? '<div class="s-bdetail" role="region" aria-live="polite"><h3>' + esc(cur.mc.titlePending ? t('Tajuk rasmi menyusul', 'Official title to follow') : cleanName(cur)) + '</h3><p class="s-mut">' + esc((cur.mc.dept ? t('Jabatan ', 'Department ') + cur.mc.dept : 'POLIPD') + (cur.mc.program ? ' · ' + cur.mc.program : '')) + '</p><p class="s-mut">' + esc(L(cur.mc.validation)) + '</p>' + (cur.persistReview==='passed' ? '<p>' + badge(true,t('Lulus semakan KPI PERSIST','Passed KPI PERSIST review')) + '</p>' : '') + '<p>' +
       cur.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join(' ') + '</p></div>' : '';
     var pad3 = D.showcase.padlet.filter(function (p) { return p.item === '3'; })[0];
     return '<section class="s-sec" id="s-mc" aria-labelledby="s-mc-h">' + head('06', t('SKT ITEM 03', 'SKT ITEM 03'), 'Micro-credential Campus', t(list.length + ' kursus micro-credential mandiri di MC@PolyCC.', list.length + ' stand-alone micro-credential courses on MC@PolyCC.')).replace('<h2>', '<h2 id="s-mc-h">') +
@@ -202,7 +202,7 @@
   function blxSec() {
     return '<section class="s-sec" id="s-blx" aria-labelledby="s-blx-h">' + head('08', t('SKT ITEM 05 DAN 06', 'SKT ITEMS 05 AND 06'), t('BLX dan Laporan Ruang Pembelajaran', 'BLX and the Learning Space Report')).replace('<h2>', '<h2 id="s-blx-h">') +
       '<div class="s-two s-rv"><article class="s-card"><span class="s-bn">05</span><b class="s-big">60%</b><h3>Blended Learning Index</h3><p>' + esc(L(blx.official.method)) + '</p><p class="s-mut">' + esc(t('Sasaran 60% setiap semester. Pencapaian sebenar akan dikemas kini selepas data CIDOS disahkan.', 'Target 60% per semester. Actual achievement will be updated once the CIDOS data is confirmed.')) + '</p></article>' +
-      '<article class="s-card"><span class="s-bn">06</span><b class="s-big">1</b><h3>' + esc(t('Laporan ruang pembelajaran', 'Learning space report')) + '</h3><p>' + esc(L(skt6.official.target)) + '</p><p><a href="tecc2.html">TECC 2.0 ↗</a> · <a href="tecc4.html">TECC 4.0 ↗</a> · <a href="lampiran.html">' + esc(t('Bukti & Lampiran ↗', 'Evidence & Appendix ↗')) + '</a></p></article></div></section>';
+      '<article class="s-card"><span class="s-bn">06</span><b class="s-big">1</b><h3>' + esc(t('Laporan ruang pembelajaran', 'Learning space report')) + '</h3><p>' + esc(L(skt6.official.target)) + '</p><p><a href="tecc2.html">TECC 2.0 ↗</a> · <a href="tecc4.html">TECC 4.0 ↗</a> · <a href="https://sites.google.com/polipd.edu.my/teccppd" target="_blank" rel="noopener">Google Sites TECC@PPD ↗</a> · <a href="lampiran.html">' + esc(t('Bukti & Lampiran ↗', 'Evidence & Appendix ↗')) + '</a></p></article></div></section>';
   }
 
   /* ---------- strategic mapping ---------- */
@@ -284,3 +284,4 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
