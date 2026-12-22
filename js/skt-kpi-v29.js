@@ -126,11 +126,13 @@
       var flds = REQ_FIELDS.map(function (f) {
         return '<div><dt>' + esc(L(FLD[f])) + '</dt><dd>' + (c.official[f] ? esc(ov(c.official[f])) : '<em class="k-pend">' + esc(t('Menunggu dokumen rasmi', 'Awaiting official document')) + '</em>') + '</dd></div>';
       }).join('');
-      return '<article class="k-crit" id="crit-' + c.id + '"><header><span class="k-kind">' + esc(c.type === 'skt' ? 'SKT' : c.type === 'kpi' ? 'KPI' : t('Indeks', 'Index')) + '</span><h3>' + esc(L(c.label)) + '</h3></header>' +
+      var label = c.id === 'kpi14' ? t('Bahan digital · SKT 1–4','Digital materials · AWT 1–4') : c.id === 'blx' ? 'Blended Learning Index (BLX)' : t('Laporan ruang pembelajaran','Learning space report');
+      var target = c.id === 'kpi14' ? D.institution.itemsTarget + ' ' + t('bahan','materials') : c.id === 'blx' ? '60% / ' + t('semester','semester') : '1 ' + t('laporan','report');
+      return '<article class="k-crit" id="crit-' + c.id + '"><header><div><span class="k-kind">' + esc(L(c.short)) + '</span><h3>' + esc(label) + '</h3></div><div class="v39-target"><strong>' + esc(target) + '</strong><small>' + esc(t('Sasaran rasmi','Official target')) + '</small></div></header><details><summary>' + esc(t('Kriteria dan medan rasmi','Criteria and official fields')) + '</summary><h4>' + esc(L(c.label)) + '</h4>' +
         '<p class="k-carried"><b>' + esc(c.officialStatus === 'from_official' ? t('Sumber rasmi: ', 'Official source: ') : t('Teks bawaan v28 (belum disahkan): ', 'Carried from v28 (unverified): ')) + '</b>' + esc(c.officialStatus === 'from_official' ? L(c.source) : L(c.carriedTarget)) + '</p>' +
         (c.items ? '<ol class="k-items">' + c.items.map(function (it) { return '<li>' + esc(L(it.label)) + (it.shout ? ' <small>· SHOUT!STORE</small>' : '') + '</li>'; }).join('') + '</ol>' : '') +
         (c.officialStatus === 'from_official' && c.carriedTarget ? '<p class="k-basis">' + esc(L(c.carriedTarget)) + '</p>' : '') +
-        '<details><summary>' + esc(t('Medan rasmi', 'Official fields')) + '</summary><dl class="k-dl">' + flds + '</dl><p class="k-basis">' + esc(L(c.labelBasis)) + '</p></details>' +
+        '<dl class="k-dl">' + flds + '</dl><p class="k-basis">' + esc(L(c.labelBasis)) + '</p></details>' +
         '<button type="button" class="k-btn" data-crit="' + c.id + '">' + esc(t('Lihat ' + n + ' program', 'View ' + n + ' programmes')) + '</button></article>';
     }).join('');
   }
@@ -289,7 +291,7 @@
     }).join('') + '</div>';
   }
   function static_() {
-    $('#k-note').innerHTML = '<b>' + esc(t('Status: ', 'Status: ')) + '</b>' + esc(L(D.note));
+    $('#k-note').textContent = t('Nisbah berdasarkan rekod pembangunan; pencapaian rasmi KPI berdasarkan semakan PERSIST.', 'Ratio based on development records; official KPI achievement follows PERSIST review.');
   }
 
   /* ---------- events ---------- */
@@ -300,7 +302,7 @@
     dlg.showModal();
   }
   function sync() {
-    var p = new URLSearchParams();
+    var p = new URLSearchParams(location.search); p.delete('room'); p.delete('criterion');
     if (S.room !== 'all') p.set('room', S.room);
     if (S.crit !== 'all') p.set('criterion', S.crit);
     history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash);
@@ -313,7 +315,7 @@
   }
   function refresh() { sync(); syncControls(); list(); }
   function setFilter(k, v) { S[k] = v; refresh(); }
-  function scrollToEl(el) { var y = el.getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  function scrollToEl(el) { if(window.TECC39Reveal && el) window.TECC39Reveal(el.id); if(!el)return; var y = el.getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
   function bind() {
     document.addEventListener('click', function (e) {
       var b;

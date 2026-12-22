@@ -71,21 +71,9 @@
 
   /* ---------- 02 KPI dashboard ---------- */
   function kpi() {
-    var T = totals(), C = 2 * Math.PI * 52;
-    var max = Math.max(T.c[1], T.c[2], T.c[3], T.c[4], 1);
-    var lab = { 1: t('e-Book / AR', 'e-Book / AR'), 2: t('Video PdP', 'Teaching video'), 3: t('Micro-credential', 'Micro-credential'), 4: t('Video PdP AI', 'AI teaching video') };
-    var col = { 1: '#7c5cff', 2: '#14a37f', 3: '#e0a800', 4: '#ef6a55' };
-    var bars = [1, 2, 3, 4].map(function (n) {
-      return '<div class="s-bar"><span class="s-bl">' + esc(t('Item ', 'Item ') + n + ' · ' + lab[n]) + '</span><span class="s-bt"><i style="--w:' + (T.c[n] / max * 100) + '%;background:' + col[n] + '"></i></span><b>' + T.c[n] + '</b></div>';
-    }).join('');
-    var w = waiting();
-    return '<section class="s-sec" id="s-kpi" aria-labelledby="s-kpi-h">' + head('02', t('PENCAPAIAN KPI 14', 'KPI 14 ACHIEVEMENT'), t('Rekod pembangunan bahan digital', 'Digital material development record')).replace('<h2>', '<h2 id="s-kpi-h">') +
-      '<div class="s-kgrid"><div class="s-ring s-rv"><svg viewBox="0 0 120 120" role="img" aria-label="' + esc(T.tot + ' / ' + T.tgt) + '"><circle cx="60" cy="60" r="52" class="s-r0"/><circle cx="60" cy="60" r="52" class="s-r1" style="--c:' + C.toFixed(1) + '" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + C.toFixed(1) + '"/></svg>' +
-      '<div class="s-rc"><b><span data-count="' + T.tot + '">' + (reduce() ? T.tot : 0) + '</span></b><span>/ ' + T.tgt + '</span></div>' +
-      '<p class="s-rtag">' + esc(T.over > 0 ? t('+' + T.over + ' melebihi sasaran Kategori ' + D.institution.category, '+' + T.over + ' above the Category ' + D.institution.category + ' target') : t('Sasaran Kategori ' + D.institution.category, 'Category ' + D.institution.category + ' target')) + '</p></div>' +
-      '<div class="s-bars s-rv"><h3>' + esc(t('Mengikut item SKT', 'By SKT item')) + '</h3>' + bars +
-      '<p class="s-min">' + esc(t('Syarat minimum 1 bahan setiap item: ', 'Minimum 1 material per item: ') + (T.min1 ? t('dipenuhi dalam rekod', 'met in the record') : t('belum lengkap', 'not yet complete'))) + '</p></div></div>' +
-      '<p class="s-basis s-rv">' + esc(t('20 produk berpautan dalam laporan SKT BIPD; 1 lulus semakan KPI PERSIST, 19 belum.', '20 linked products in the BIPD SKT report; 1 passed KPI PERSIST review, 19 not yet.') + (w ? t(' ' + w + ' bahan masih menunggu pautan.', ' ' + w + ' materials are still waiting for links.') : '')) + '</p></section>';
+    var T=totals(), passed=rows.filter(function(r){return r.persistReview==='passed'&&isVer(r);}).length;
+    var labels=[t('e-Book / AR','e-Book / AR'),t('Video PdP','Teaching video'),'Micro-credential',t('Video AI','AI video')];
+    return '<section id="s-kpi" class="v39-dashboard"><h3>'+esc(t('Komposisi produk digital','Digital product breakdown'))+'</h3><div class="v39-dashgrid"><div class="v39-bars">'+[1,2,3,4].map(function(n){return '<div class="v39-bar"><span>'+esc(labels[n-1])+'</span><div class="v39-track"><i style="width:'+T.c[n]/Math.max(1,T.tot)*100+'%"></i></div><b>'+T.c[n]+'</b></div>';}).join('')+'<p>'+esc(t('Minimum 1 bahan setiap item: ','Minimum 1 material per item: ')+(T.min1?t('dipenuhi dalam rekod','met in the record'):t('belum lengkap','not yet complete')))+'</p></div><div class="v39-review"><small>'+esc(t('Semakan KPI PERSIST','KPI PERSIST review'))+'</small><strong>'+passed+' / '+T.tot+'</strong><div class="v39-track"><i style="width:'+passed/Math.max(1,T.tot)*100+'%"></i></div><p>'+esc(t('Lulus: ','Passed: '))+passed+' · '+esc(t('Belum lulus: ','Not yet passed: '))+(T.tot-passed)+'</p><a href="#v39-catalogue">'+esc(t('Lihat senarai produk','View product directory'))+' →</a></div></div></section>';
   }
 
   /* ---------- 03 six-item bento ---------- */
@@ -112,11 +100,11 @@
       body = '<p>' + esc(L(skt6.official.wording)) + '</p><p class="s-mut">' + esc(L(skt6.official.target)) + '</p><p><a href="tecc2.html">TECC 2.0 ↗</a> · <a href="tecc4.html">TECC 4.0 ↗</a></p>';
     }
     return '<div class="s-bdetail" role="region" aria-live="polite" aria-label="' + esc(t('Butiran item SKT ', 'SKT item details ') + n) + '"><h3>' + esc(t('SKT Item ', 'SKT Item ') + pad(+n) + ' · ' + d.a) + '</h3>' + body +
-      '<p><button type="button" class="s-btn" data-go="' + d.go + '"' + (d.tab ? ' data-tab="' + d.tab + '"' : '') + '>' + esc(t('Lihat galeri ↓', 'View gallery ↓')) + '</button> <a href="lampiran.html#register">' + esc(t('Bukti & Lampiran ↗', 'Evidence & Appendix ↗')) + '</a></p></div>';
+      '<p><button type="button" class="s-btn" data-go="' + d.go + '"' + (d.tab ? ' data-tab="' + d.tab + '"' : '') + '>' + esc((n <= 4 ? t('Lihat galeri', 'View gallery') : t('Lihat pelaksanaan', 'View delivery'))) + '</button> <a href="lampiran.html#register">' + esc(t('Bukti & Lampiran ↗', 'Evidence & Appendix ↗')) + '</a></p></div>';
   }
   function bento() {
     var defs = bentoDefs(), cur = defs.filter(function (d) { return d.n === S.bento; })[0] || defs[0];
-    return '<section class="s-sec" id="s-bento" aria-labelledby="s-bento-h">' + head('03', t('JELAJAH PENCAPAIAN DIGITAL KAMI', 'EXPLORE OUR DIGITAL ACHIEVEMENTS'), t('Enam sasaran. Satu ekosistem.', 'Six targets. One ecosystem.')).replace('<h2>', '<h2 id="s-bento-h">') +
+    return '<section class="s-sec" id="s-bento" aria-labelledby="s-bento-h">' + head('03', t('',''), t('Enam item SKT', 'Six AWT items')).replace('<h2>', '<h2 id="s-bento-h">') +
       '<div class="s-bento s-rv" role="group" aria-label="' + esc(t('Enam item SKT', 'Six SKT items')) + '">' + defs.map(function (d) {
         return '<button type="button" class="s-bc s-bc' + d.n + (d.n === cur.n ? ' on' : '') + '" data-bento="' + d.n + '" aria-pressed="' + (d.n === cur.n) + '"><span class="s-bn">' + pad(+d.n) + '</span><b class="s-bv">' +
           (typeof d.val === 'number' ? '<span data-count="' + d.val + '">' + (reduce() ? d.val : 0) + '</span>' : esc(d.val)) + '</b><span class="s-ba">' + esc(d.a) + '</span><span class="s-bb">' + esc(d.b) + '</span></button>';
@@ -210,9 +198,9 @@
     var T = totals(), te = D.teras[0];
     var node = function (cls, k, v, sub) { return '<div class="s-node ' + cls + '"><small>' + esc(k) + '</small><b>' + esc(v) + '</b>' + (sub ? '<span>' + esc(sub) + '</span>' : '') + '</div>'; };
     var itemNodes = [1, 2, 3, 4].map(function (n) { return '<div class="s-node it"><small>' + esc(t('SKT Item ', 'SKT Item ') + n) + '</small><b>' + T.c[n] + '</b><span>' + esc(L(items[n].label).replace(/^Item \d · /, '').split(' / ')[0]) + '</span></div>'; }).join('');
-    return '<section class="s-sec" id="s-map" aria-labelledby="s-map-h">' + head('09', t('PERSEJAJARAN STRATEGIK', 'STRATEGIC ALIGNMENT'), 'Teras 4 → OS 4.1 → KPI 14 → SKT 1–4').replace('<h2>', '<h2 id="s-map-h">') +
+    return '<section class="s-sec" id="s-map" aria-labelledby="s-map-h">' + head('09', t('',''), t('Teras 4 → OS 4.1 → KPI 14 → SKT 1–4','Thrust 4 → SO 4.1 → KPI 14 → AWT 1–4')).replace('<h2>', '<h2 id="s-map-h">') +
       '<div class="s-flow s-rv">' + node('t', 'Teras', L(te.label).replace(/^Teras 4 · /, 'T4 · ')) + '<i class="s-ar" aria-hidden="true"></i>' + node('o', t('Objektif strategik', 'Strategic objective'), L(te.objective).replace(/ · .*/, ''), L(te.objective).replace(/^OS 4\.1 · /, '').replace(/^SO 4\.1 · /, '')) + '<i class="s-ar" aria-hidden="true"></i>' + node('k', 'KPI PERSYST', 'KPI 14', t('Kategori ', 'Category ') + D.institution.category + ' · ' + D.institution.itemsTarget + ' ' + t('bahan', 'materials')) + '<i class="s-ar" aria-hidden="true"></i><div class="s-items">' + itemNodes + '</div></div>' +
-      '<div class="s-flow2 s-rv"><div class="s-node b"><small>SKT BIPD</small><b>Item 5 · BLX</b><span>' + esc(t('Bukan KPI PERSYST', 'Not a PERSYST KPI')) + '</span></div><div class="s-node b"><small>SKT BIPD</small><b>Item 6 · ' + esc(t('Laporan ruang', 'Space report')) + '</b><span>' + esc(t('Bukan KPI PERSYST', 'Not a PERSYST KPI')) + '</span></div></div></section>';
+      '<div class="s-flow2 s-rv"><div class="s-node b"><small>SKT BIPD</small><b>Item 5 · BLX</b><span>' + esc(t('Sasaran: 60% setiap semester · Di luar KPI 14', 'Target: 60% per semester · Outside KPI 14')) + '</span></div><div class="s-node b"><small>SKT BIPD</small><b>Item 6 · ' + esc(t('Laporan ruang', 'Space report')) + '</b><span>' + esc(t('Sasaran: 1 laporan · Di luar KPI 14', 'Target: 1 report · Outside KPI 14')) + '</span></div></div></section>';
   }
 
   /* ---------- assemble ---------- */
