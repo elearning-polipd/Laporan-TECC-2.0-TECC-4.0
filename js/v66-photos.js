@@ -48,9 +48,12 @@
       groups:{a:['Ruang & peralatan','Space & equipment'],b:['PdP & bengkel','Teaching & workshops'],c:['Lawatan','Visits']},
       items:[
       ['gallery/idx-studio-lebar.webp','Pandangan luas: zon VR, skrin LED dan studio skrin hijau','Wide view: VR zone, LED wall and green-screen studio','a'],
+      ['gallery/tecc4-evxplore-2026-cuba-vr.webp','Kursus EV-Xplore: peserta mencuba headset VR','EV-Xplore course: participants trying VR headsets','b'],
+      ['gallery/tecc4-evxplore-2026-kumpulan.webp','Peserta Kursus EV-Xplore 2026 di TECC 4.0','EV-Xplore 2026 course participants in TECC 4.0','b'],
       ['activity/c24-pelajar-skrin-xr.webp','Pelajar Kolej Komuniti Bukit Beruang di hadapan skrin XR','Kolej Komuniti Bukit Beruang students at the XR screen','c'],
       ['gallery/tecc4-raya-jpa-kumpulan-skrin-hijau.webp','Raya JPA: kumpulan merakam di skrin hijau, Mac 2026','Raya JPA: group recording on the green screen, March 2026','b'],
       ['gallery/tecc4-kemudahan-stesen-vr.webp','Stesen VR dan skrin','VR stations and screens','a'],
+      ['gallery/tecc4-evxplore-2026-demo-headset.webp','Kursus EV-Xplore: demonstrasi headset VR','EV-Xplore course: VR headset demonstration','b'],
       ['gallery/tecc4-jan2026-demo-vr.webp','Kursus TECC JPA: demonstrasi headset VR, Jan 2026','TECC JPA course: VR headset demonstration, Jan 2026','b'],
       ['gallery/idx-penonton-skrin.webp','Peserta mengikuti paparan skrin LED','Participants following the LED wall','b'],
       ['gallery/tecc4-kemudahan-kamera-mikrofon.webp','Kamera 4K dan mikrofon dalam studio','4K camera and microphones in the studio','a'],
