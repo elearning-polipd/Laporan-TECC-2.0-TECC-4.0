@@ -133,15 +133,15 @@
   /* v69 · galeri tambahan dalam bahagian halaman (cth. rekod kerja penyelenggaraan) */
   var EXTRA={
     tecc4:[{at:'#penyelenggaraan .t4p-maint',pos:'after',id:'v69-penyelenggaraan',inline:true,
-      title:['Rekod kerja penyelenggaraan, 11–12 Jun 2026','Maintenance work record, 11–12 June 2026'],
-      sub:['Foto kerja pemeriksaan dan penyelenggaraan lampu studio, bekalan elektrik, dinding LED dan ruang TECC 4.0.','Photos of inspection and maintenance work on the studio lights, power supply, LED wall and the TECC 4.0 space.'],
+      title:['Pemeriksaan vendor mengikut kontrak, 11–12 Jun 2026','Vendor inspection under the contract, 11–12 June 2026'],
+      sub:['Vendor memeriksa lampu studio, bekalan elektrik, dinding LED dan ruang TECC 4.0 mengikut kontrak dan perjanjian.','The vendor checked the studio lights, power supply, LED wall and the TECC 4.0 space under the contract and agreement.'],
       groups:{a:['Lampu studio','Studio lights'],b:['Dinding LED','LED wall'],c:['Elektrik & ruang','Power & room']},
       items:[
-      ['maintenance/tecc4-jun2026-lampu-studio-perancah.webp','Juruteknik di atas perancah menyelenggara lampu studio di atas skrin hijau','Technician on scaffolding servicing the studio lights above the green screen','a'],
-      ['maintenance/tecc4-jun2026-penalaan-dinding-led.webp','Penalaan paparan dinding LED','Calibrating the LED wall display','b'],
+      ['maintenance/tecc4-jun2026-lampu-studio-perancah.webp','Juruteknik vendor memeriksa lampu studio dari perancah di atas skrin hijau','Vendor technician checking the studio lights from scaffolding above the green screen','a'],
+      ['maintenance/tecc4-jun2026-penalaan-dinding-led.webp','Semakan paparan dinding LED','Checking the LED wall display','b'],
       ['maintenance/tecc4-jun2026-papan-suis.webp','Pemeriksaan papan suis elektrik','Inspecting the electrical switchboard','c'],
       ['maintenance/tecc4-jun2026-ujian-dinding-led.webp','Ujian paparan dinding LED','LED wall display test','b'],
-      ['maintenance/tecc4-jun2026-lampu-studio-pemasangan.webp','Kerja pada rig lampu studio','Work on the studio lighting rig','a'],
+      ['maintenance/tecc4-jun2026-lampu-studio-pemasangan.webp','Pemeriksaan rig lampu studio','Inspecting the studio lighting rig','a'],
       ['maintenance/tecc4-jun2026-pengawal-led.webp','Pengawal LED: input HDMI 1080p 60Hz','LED controller: HDMI input at 1080p 60Hz','b'],
       ['maintenance/tecc4-jun2026-semakan-paparan-led.webp','Semakan paparan desktop pada dinding LED','Checking the desktop display on the LED wall','b'],
       ['maintenance/tecc4-jun2026-perancah-skrin-hijau.webp','Perancah di studio skrin hijau','Scaffolding in the green screen studio','a'],
