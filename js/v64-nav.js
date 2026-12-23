@@ -41,7 +41,9 @@ function prevNext(g){g.tabs.forEach(function(t,i){var p=g.panel(t);if(!p)return;
   var d=document.createElement('nav');d.className='v64-pn';d.setAttribute('aria-label',T('Bahagian lain','Other sections'));
   if(pv){var b=document.createElement('button');b.type='button';b.innerHTML='<small>← '+T('SEBELUMNYA','PREVIOUS')+'</small><b></b>';b.querySelector('b').textContent=label(pv);b.addEventListener('click',function(){pv.click();afterSwitch(g,pv)});d.appendChild(b)}
   if(nx){var c=document.createElement('button');c.type='button';c.className='nx';c.innerHTML='<small>'+T('SETERUSNYA','NEXT')+' →</small><b></b>';c.querySelector('b').textContent=label(nx);c.addEventListener('click',function(){nx.click();afterSwitch(g,nx)});d.appendChild(c)}
-  p.appendChild(d)})}
+  p.appendChild(d);
+  /* v69: one pager per section, hide the older chapter footer pager */
+  Array.prototype.forEach.call(p.querySelectorAll('.chfoot'),function(f){f.hidden=true;f.style.display='none'})})}
 
 function wire(g){if(g.list.dataset.v64)return;g.list.dataset.v64='1';
  g.tabs.forEach(function(t){t.addEventListener('click',function(e){if(e.isTrusted)afterSwitch(g,t)})})}

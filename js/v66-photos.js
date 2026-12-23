@@ -130,16 +130,38 @@
       ['tecc4-explorer/room-wide-view.webp','Pandangan luas TECC 4.0','Wide view of TECC 4.0','b']
     ]}
   };
+  /* v69 · galeri tambahan dalam bahagian halaman (cth. rekod kerja penyelenggaraan) */
+  var EXTRA={
+    tecc4:[{at:'#penyelenggaraan .t4p-maint',pos:'after',id:'v69-penyelenggaraan',inline:true,
+      title:['Rekod kerja penyelenggaraan, 11–12 Jun 2026','Maintenance work record, 11–12 June 2026'],
+      sub:['Foto kerja pemeriksaan dan penyelenggaraan lampu studio, bekalan elektrik, dinding LED dan ruang TECC 4.0.','Photos of inspection and maintenance work on the studio lights, power supply, LED wall and the TECC 4.0 space.'],
+      groups:{a:['Lampu studio','Studio lights'],b:['Dinding LED','LED wall'],c:['Elektrik & ruang','Power & room']},
+      items:[
+      ['maintenance/tecc4-jun2026-lampu-studio-perancah.webp','Juruteknik di atas perancah menyelenggara lampu studio di atas skrin hijau','Technician on scaffolding servicing the studio lights above the green screen','a'],
+      ['maintenance/tecc4-jun2026-penalaan-dinding-led.webp','Penalaan paparan dinding LED','Calibrating the LED wall display','b'],
+      ['maintenance/tecc4-jun2026-papan-suis.webp','Pemeriksaan papan suis elektrik','Inspecting the electrical switchboard','c'],
+      ['maintenance/tecc4-jun2026-ujian-dinding-led.webp','Ujian paparan dinding LED','LED wall display test','b'],
+      ['maintenance/tecc4-jun2026-lampu-studio-pemasangan.webp','Kerja pada rig lampu studio','Work on the studio lighting rig','a'],
+      ['maintenance/tecc4-jun2026-pengawal-led.webp','Pengawal LED: input HDMI 1080p 60Hz','LED controller: HDMI input at 1080p 60Hz','b'],
+      ['maintenance/tecc4-jun2026-semakan-paparan-led.webp','Semakan paparan desktop pada dinding LED','Checking the desktop display on the LED wall','b'],
+      ['maintenance/tecc4-jun2026-perancah-skrin-hijau.webp','Perancah di studio skrin hijau','Scaffolding in the green screen studio','a'],
+      ['maintenance/tecc4-jun2026-rig-lampu-studio.webp','Rig lampu studio di atas skrin hijau','Studio lighting rig above the green screen','a'],
+      ['maintenance/tecc4-jun2026-modul-led.webp','Pemeriksaan permukaan modul LED','Inspecting the LED module surface','b'],
+      ['maintenance/tecc4-jun2026-lampu-siling.webp','Pemeriksaan lampu siling','Inspecting the ceiling lights','c'],
+      ['maintenance/tecc4-jun2026-stesen-vr.webp','Stesen VR dan skrin','VR stations and screens','c']
+    ]}]
+  };
   function page(){var p=(location.pathname.split('/').pop()||'index.html').replace('.html','');return p||'index'}
   function en(){return (document.documentElement.lang||'').slice(0,2)==='en'}
   function t(a){return a[en()?1:0]}
-  var cfg=SETS[page()]; if(!cfg) return;
+  [].concat(SETS[page()]||[],EXTRA[page()]||[]).forEach(function(c){G(c)});
+  function G(cfg){
   var root, filter='all', box, cur=0, list=[], lastFocus=null;
   function shown(){return filter==='all'?cfg.items:cfg.items.filter(function(x){return x[3]===filter})}
   function el(tag,cls,txt){var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e}
   function build(){
     var anchor=document.querySelector(cfg.at); if(!anchor) return;
-    root=el('section','v66-reel wrap'); root.id='v66-galeri';
+    root=el('section',cfg.inline?'v66-reel v66-inline':'v66-reel wrap'); root.id=cfg.id||'v66-galeri';
     anchor.parentNode.insertBefore(root, cfg.pos==='after'?anchor.nextSibling:anchor);
     render();
   }
@@ -226,4 +248,5 @@
   function go(d){cur=(cur+d+list.length)%list.length; paint()}
   function init(){ build(); new MutationObserver(function(){render(); if(box&&!box.hidden) paint()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']}) }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+  }
 })();
