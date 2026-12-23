@@ -51,9 +51,6 @@ function muet(){
  return wrap(t('PLATFORM MUET','MUET PLATFORM'),t('Smart MUET Guide','Smart MUET Guide'),t('Bahan persediaan MUET yang digunakan bersama kelas persediaan MUET.','MUET preparation material used with the MUET preparatory class.'),body,'');
 }
 function home(){
- var qg='https://www.canva.com/design/DAGcEP6BQEs/-STfccumEB_Maplh5pp_Wg/view';
- var guide='<div class="pfh">'+t('Panduan pantas: tatacara penggunaan fasiliti TECC','Quick guide: how to use TECC facilities')+'</div><div class="pfe"><iframe loading="lazy" src="'+qg+'?embed" title="'+esc(t('Tatacara penggunaan fasiliti TECC','TECC facilities usage guide'))+'" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe></div><p class="pfn" style="margin:0 0 1.4rem">'+t('Reka bentuk Canva oleh Julie Marlina binti Hasan (POLIPD). Jika tidak muncul, ','Canva design by Julie Marlina binti Hasan (POLIPD). If it does not appear, ')+'<a href="'+qg+'" target="_blank" rel="noopener">'+t('buka di Canva','open in Canva')+' ↗</a></p>'
- ;
  var body='<div class="pfs"><button class="pfi" type="button" data-src="'+P+'dd-series-poster.webp" aria-label="'+esc(t('Besarkan poster','Enlarge poster'))+'"><img src="'+P+'dd-series-poster.webp" alt="'+esc(t('Poster Digital Discovery Series 2026: tiga bengkel AI','Digital Discovery Series 2026 poster: three AI workshops'))+'" loading="lazy"/></button></div>'
  +'<div class="pfg">'
  +card({t:'Web Wizard: From Idea to Live',d:t('Rabu 11 Nov 2026, Google Meet. Bina dan terbit laman web.','Wed 11 Nov 2026, Google Meet. Build and publish a website.'),s:t('Foto dokumentasi sesi dalam talian','Online session documentation'),a:[['https://elearning-polipd.github.io/WebWizard-PoliPD/?v=3',t('Buka Web Wizard','Open Web Wizard')]]})
@@ -69,7 +66,7 @@ function home(){
  +card({t:'Teach Nova Synergy (Canva)',a:[['https://www.canva.com/design/DAHAh5zSXZw/XOFHIbfM70dh1S7DLLZYdg/view',t('Buka di Canva','Open in Canva')]]})
  +card({t:t('CPCM 2026: Outcomes','CPCM 2026: Outcomes'),a:[[S+'CPCM-2026-Outcomes/',t('Buka laman','Open site')]]})
  +'</div>';
- return '<div class="pf">'+guide+'</div>'+wrap(t('PLATFORM DAN BAHAN MODUL','PLATFORMS AND MODULE MATERIALS'),t('Platform digital 2026','Digital platforms 2026'),t('Bengkel Digital Discovery dan platform pembelajaran yang dibangunkan atau digunakan semasa 2026.','Digital Discovery workshops and learning platforms built or used during 2026.'),body,t('Pautan dan foto ialah bahan program. Web Wizard dan Canvas Magic dikira dalam TECC 4.0 ikut rekod aktiviti; Powerful Video with Flow di makmal komputer, bukan bilik TECC.','Links and photos are programme materials. Web Wizard and Canvas Magic count under TECC 4.0 per the activity records; Powerful Video with Flow was in the computer lab, not a TECC room.'));
+ return wrap(t('PLATFORM DAN BAHAN MODUL','PLATFORMS AND MODULE MATERIALS'),t('Platform digital 2026','Digital platforms 2026'),t('Bengkel Digital Discovery dan platform pembelajaran yang dibangunkan atau digunakan semasa 2026.','Digital Discovery workshops and learning platforms built or used during 2026.'),body,t('Pautan dan foto ialah bahan program. Web Wizard dan Canvas Magic dikira dalam TECC 4.0 ikut rekod aktiviti; Powerful Video with Flow di makmal komputer, bukan bilik TECC.','Links and photos are programme materials. Web Wizard and Canvas Magic count under TECC 4.0 per the activity records; Powerful Video with Flow was in the computer lab, not a TECC room.'));
 }
 function place(){
  var html,anchor,mode;
@@ -92,3 +89,4 @@ function run(){try{var x=$('#pf22');if(!x||x.dataset.l!==(en()?'en':'ms'))place(
 var inn=$('#innovation');if(inn&&'MutationObserver' in window)new MutationObserver(function(){setTimeout(run,60)}).observe(inn,{childList:true});
 run();addEventListener('load',run);setTimeout(run,1200);
 })();
+
