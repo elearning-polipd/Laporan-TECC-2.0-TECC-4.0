@@ -138,8 +138,51 @@ function improve(){const el=$('#improve');if(!el||el.dataset.static==='true')ret
  const pl=['hi','mid','lo'],pt=[u('pHi'),u('pMid'),u('pLo')];
  el.innerHTML='<h3 class="sub">'+esc(u('imK'))+'</h3><div class="tablewrap"><table><thead><tr><th>'+esc(u('imA'))+'</th><th>'+esc(u('imE'))+'</th><th>'+esc(u('imP'))+'</th><th>'+esc(u('imS'))+'</th></tr></thead><tbody>'+rows.map(x=>'<tr><td><b>'+esc(L(x.n))+'</b>'+(x.link?' <a class="inl" href="'+x.link+'">↗</a>':'')+'</td><td>'+esc(L(x.e))+'</td><td><span class="prio '+pl[x.p]+'">'+esc(pt[x.p])+'</span></td><td><span class="badge '+x.st+'">'+esc(L(D.ui[x.st]))+'</span></td></tr>').join('')+'</tbody></table></div>'
  +'<h3 class="sub">'+esc(u('imC'))+'</h3><ol class="objs">'+D.improve[r].map((x,i)=>'<li><button type="button" tabindex="-1"><b>'+(i+1)+'</b><span>'+esc(L(x))+'</span></button></li>').join('')+'</ol><p class="small muted">'+esc(u('imN'))+'</p>'}
+const v60groups=[
+ {id:'governance',b:'Panduan & tadbir urus',e:'Guidelines & governance',tone:'#c7b2f4',match:x=>['l_guide','l_gp2','l_g2','l_edu','l_carta_tecc2_2026','l_carta_tecc2_asal_signed','v59_jkm_kpi'].includes(x.id)},
+ {id:'usage',b:'Jadual & rekod penggunaan',e:'Timetables & usage records',tone:'#80d9b9',match:x=>['l_jan','l_aug','l_ebook','l_stat','l_takwim_elearning_2026'].includes(x.id)||['sched','record'].includes(x.kind)},
+ {id:'teaching',b:'PdP, RMS & platform digital',e:'Teaching, RMS & digital platforms',tone:'#b6ff40',match:x=>x.id.startsWith('rms58_')||['l_cidos','l_micro','v59_cidos','v59_refresher','v59_jkm_cidos'].includes(x.id)},
+ {id:'activity',b:'Dokumentasi aktiviti & latihan',e:'Activity & training documentation',tone:'#ff8370',match:x=>['l_muet','l_ph1','l_ph2','l_vid','l_f2','l_brief','new_a9','v59_chatbot'].includes(x.id)},
+ {id:'publicity',b:'Hebahan & kolaborasi',e:'Publicity & collaboration',tone:'#80d9b9',match:x=>x.id.startsWith('fb_')||['l_site','portal_polipd_shout_tvet','v59_sols','v59_hebah'].includes(x.id)},
+ {id:'department',b:'Eviden jabatan & KPI',e:'Departmental evidence & KPI',tone:'#c7b2f4',match:x=>x.id.startsWith('v59_dept_')||x.id==='v59_jmsk_kpi'},
+ {id:'other',b:'Rujukan lain',e:'Other references',tone:'#e8f5ef',match:()=>true}
+];
+const v60filter={query:'',status:'all',open:new Set(['governance'])};
+function attach60(el,rows){
+ const t=(bm,en)=>LG==='en'?en:bm;
+ const assigned=new Map(v60groups.map(g=>[g.id,[]]));
+ rows.forEach(x=>assigned.get(v60groups.find(g=>g.match(x)).id).push(x));
+ const groupMarkup=v60groups.filter(g=>assigned.get(g.id).length).map(g=>{
+  const items=assigned.get(g.id);
+  return '<details class="v60-group" data-group="'+g.id+'" style="--tone:'+g.tone+'"'+(v60filter.open.has(g.id)?' open':'')+'><summary><span>'+esc(t(g.b,g.e))+'</span><small>'+items.length+'</small></summary>'+
+  items.map(x=>{
+   const type=L(D.kinds[x.kind])||x.kind;
+   const search=[x.title?.bm,x.title?.en,D.kinds[x.kind]?.bm,D.kinds[x.kind]?.en,x.note?.bm,x.note?.en].filter(Boolean).join(' ').toLocaleLowerCase();
+   return '<div class="v60-doc" data-status="'+esc(x.status)+'" data-search="'+esc(search)+'"><div class="v60-docinfo"><b>'+esc(L(x.title))+'</b><span class="v60-kind">'+esc(type)+'</span></div><span class="badge '+esc(x.status)+'">'+esc(L(D.ui[x.status])||x.status)+'</span>'+(x.url?'<a class="v60-action" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(t('Buka','Open'))+' ↗</a>':'')+'</div>';
+  }).join('')+'</details>';
+ }).join('');
+ el.innerHTML='<div class="v60-registry"><div class="v60-reghead"><div><h2>'+esc(t('Daftar bukti TECC 2.0','TECC 2.0 evidence register'))+'</h2><p>'+rows.length+' '+esc(t('dokumen mengikut kategori','documents by category'))+'</p></div><span class="badge ready" data-v60-count aria-live="polite"></span></div><div class="v60-searchbar"><label>'+esc(t('Carian dokumen','Search documents'))+'<input type="search" data-v60-search placeholder="'+esc(t('Tajuk, RMS, kata kunci…','Title, RMS, keyword…'))+'"></label><label>'+esc(t('Status','Status'))+'<select data-v60-status><option value="all">'+esc(t('Semua status','All statuses'))+'</option><option value="ready">'+esc(t('Sedia','Ready'))+'</option><option value="internal">'+esc(t('Rujukan','Reference'))+'</option></select></label></div>'+groupMarkup+'<p class="v60-empty" hidden>'+esc(t('Tiada dokumen sepadan dengan carian.','No documents match your search.'))+'</p><p class="v60-regfooter"><a class="pillink" href="lampiran.html?lang='+LG+'#register">'+esc(t('Daftar bukti keseluruhan','Full evidence register'))+' →</a></p></div>';
+ const input=$('[data-v60-search]',el),select=$('[data-v60-status]',el),groups=$$('.v60-group',el);
+ input.value=v60filter.query;select.value=v60filter.status;
+ let filtering=false, wasFiltered=false;
+ function apply(){
+  const q=v60filter.query.trim().toLocaleLowerCase(),st=v60filter.status;filtering=!!q||st!=='all';let total=0;
+  for(const g of groups){
+   let n=0;for(const item of $$('.v60-doc',g)){const show=(!q||item.dataset.search.includes(q))&&(st==='all'||item.dataset.status===st);item.hidden=!show;if(show)n++;}
+   total+=n;g.hidden=n===0;$('summary small',g).textContent=n;
+   if(filtering)g.open=n>0;
+   else if(wasFiltered)g.open=v60filter.open.has(g.dataset.group);
+  }
+  $('[data-v60-count]',el).textContent=total+' / '+rows.length;
+  $('.v60-empty',el).hidden=total!==0;wasFiltered=filtering;
+ }
+ groups.forEach(g=>g.addEventListener('toggle',()=>{if(!filtering){if(g.open)v60filter.open.add(g.dataset.group);else v60filter.open.delete(g.dataset.group)}}));
+ input.addEventListener('input',()=>{v60filter.query=input.value;apply()});
+ select.addEventListener('change',()=>{v60filter.status=select.value;apply()});apply();
+}
 function attach(){const el=$('#attach');if(!el)return;const r=el.dataset.room;
  const rows=D.register.filter(x=>x.room===r||x.room==='both');
+ if(r==='tecc2'){attach60(el,rows);return;}
  el.innerHTML='<div class="tablewrap"><table><thead><tr><th>'+esc(u('atD'))+'</th><th>'+esc(u('atT'))+'</th><th>'+esc(u('imS'))+'</th><th></th></tr></thead><tbody>'+rows.map(x=>'<tr><td><b>'+esc(L(x.title))+'</b></td><td>'+esc(L(D.kinds[x.kind]))+'</td><td><span class="badge '+x.status+'">'+esc(L(D.ui[x.status]))+'</span></td><td>'+(x.url?'<a class="inl" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(L(D.ui.open))+'</a>':'—')+'</td></tr>').join('')+'</tbody></table></div><p><a class="pillink" href="lampiran.html#register">'+esc(u('atAll'))+' →</a></p>'}
 let io;function reveal(){if(!('IntersectionObserver' in window)){$$('.rv').forEach(e=>e.classList.add('in'));return}
  io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);$$('[data-count]',e.target).forEach(count)}}),{threshold:.12});
@@ -165,5 +208,6 @@ function tabsInit(){const bar=$('.tabbar');if(!bar)return;const panels=$$('.tabp
  show(btns[0].dataset.tab,false);if(location.hash)go(location.hash.slice(1),false)}
 document.addEventListener('DOMContentLoaded',tabsInit);
 })();
+
 
 
