@@ -8,7 +8,7 @@ function T(b,e){return en()?e:b}
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function href(p){return p+(p.indexOf('?')<0?'?':'&')+'lang='+(en()?'en':'ms')}
+function href(p){var h='',i=p.indexOf('#');if(i>=0){h=p.slice(i);p=p.slice(0,i)}return p+(p.indexOf('?')<0?'?':'&')+'lang='+(en()?'en':'ms')+h}
 function num(s){var m=String(s||'').replace(/,/g,'').match(/-?\d+(\.\d+)?/);return m?parseFloat(m[0]):null}
 function metric(key,fb){var el=$('[data-v7-metric="'+key+'"]');var v=el?num(el.textContent):null;return v==null?fb:v}
 function fmt(v,dp){return v.toLocaleString(en()?'en-MY':'ms-MY',{minimumFractionDigits:dp,maximumFractionDigits:dp})}
@@ -16,8 +16,8 @@ function dps(s){var m=String(s).match(/\.(\d+)/);return m?m[1].length:0}
 
 /* ---------- count-up ---------- */
 function countUp(el,to,dp,suf){if(RM||!('IntersectionObserver' in window)){el.textContent=fmt(to,dp)+(suf||'');return}
- el.classList.add('ab-counting');el.textContent=fmt(0,dp)+(suf||'');
- var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io.disconnect();var t0=null,d=1300;
+ el.classList.add('ab-counting');
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io.disconnect();el.textContent=fmt(0,dp)+(suf||'');var t0=null,d=1300;
   function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=fmt(to*e,dp)+(suf||'');if(p<1)requestAnimationFrame(f)}
   requestAnimationFrame(f)})},{threshold:.35});io.observe(el)}
 function whenSeen(el,cb){if(RM||!('IntersectionObserver' in window)){cb();return}var io=new IntersectionObserver(function(es){if(es.some(function(x){return x.isIntersecting})){io.disconnect();cb()}},{threshold:.3});io.observe(el)}
@@ -47,8 +47,8 @@ function bento(){if(!document.body.classList.contains('v7-index'))return;var old
  +'<h2 id="ab-h">'+T('Ruang pembelajaran. Impak sebenar.','Learning spaces. Real impact.')+'</h2>'
  +'<p class="ab-sub">'+T('Laporan prestasi TECC 2.0 dan TECC 4.0 bagi tahun 2026, berdasarkan kapasiti 37 jam seminggu untuk '+wk+' minggu.','TECC 2.0 and TECC 4.0 performance report for 2026, based on a capacity of 37 hours a week over '+wk+' weeks.')+'</p>'
  +'<div class="ab-grid">'
- +'<a class="ab-card ab-stat t2" href="'+href('tecc2.html#dash')+'"><div class="ab-meta"><small>TECC 2.0 · '+T('PEMBELAJARAN KOLABORATIF','COLLABORATIVE LEARNING')+'</small><span class="ab-big" data-ab-to="'+f2+'" data-ab-dp="1" data-ab-suf="%">'+fmt(f2,1)+'%</span><b><span data-ab-to="'+h2+'" data-ab-dp="'+dps(h2)+'">'+fmt(h2,dps(h2))+'</span> '+T('jam penggunaan','usage hours')+'</b><span class="ab-chip">'+T('Melepasi sasaran 75–80%','Above the 75–80% target')+'</span><span class="ab-go">'+T('Terokai TECC 2.0','Explore TECC 2.0')+' →</span></div>'+ring(f2,'#2fae84',80)+'</a>'
- +'<a class="ab-card ab-stat t4" href="'+href('tecc4.html#dash')+'"><div class="ab-meta"><small>TECC 4.0 · '+T('PEMBELAJARAN IMERSIF','IMMERSIVE LEARNING')+'</small><span class="ab-big" data-ab-to="'+f4+'" data-ab-dp="1" data-ab-suf="%">'+fmt(f4,1)+'%</span><b><span data-ab-to="'+h4+'" data-ab-dp="'+dps(h4)+'">'+fmt(h4,dps(h4))+'</span> '+T('jam penggunaan','usage hours')+'</b><span class="ab-chip soft">'+T('Aktiviti, studio dan tempahan','Activities, studio and bookings')+'</span><span class="ab-go">'+T('Terokai TECC 4.0','Explore TECC 4.0')+' →</span></div>'+ring(f4,'#9b7be6')+'</a>'
+ +'<a class="ab-card ab-stat t2" href="'+href('tecc2.html#dash')+'"><div class="ab-meta"><small>TECC 2.0 · '+T('PEMBELAJARAN KOLABORATIF','COLLABORATIVE LEARNING')+'</small><span class="ab-big" data-ab-to="'+f2+'" data-ab-dp="1" data-ab-suf="%">'+fmt(f2,1)+'%</span><b><span data-ab-to="'+h2+'" data-ab-dp="'+dps(h2)+'">'+fmt(h2,dps(h2))+'</span> '+T('jam penggunaan','usage hours')+'</b><span class="ab-chip">'+T('Melepasi sasaran 75–80%','Above the 75–80% target')+'</span><span class="ab-go">'+T('Terokai TECC 2.0','Explore TECC 2.0')+' →</span></div>'+ring(f2,'#80D9B9',80)+'</a>'
+ +'<a class="ab-card ab-stat t4" href="'+href('tecc4.html#dash')+'"><div class="ab-meta"><small>TECC 4.0 · '+T('PEMBELAJARAN IMERSIF','IMMERSIVE LEARNING')+'</small><span class="ab-big" data-ab-to="'+f4+'" data-ab-dp="1" data-ab-suf="%">'+fmt(f4,1)+'%</span><b><span data-ab-to="'+h4+'" data-ab-dp="'+dps(h4)+'">'+fmt(h4,dps(h4))+'</span> '+T('jam penggunaan','usage hours')+'</b><span class="ab-chip soft">'+T('Aktiviti, studio dan tempahan','Activities, studio and bookings')+'</span><span class="ab-go">'+T('Terokai TECC 4.0','Explore TECC 4.0')+' →</span></div>'+ring(f4,'#C7B2F4')+'</a>'
  +'<a class="ab-card ab-tile doc" href="'+href('lampiran.html')+'"><small>'+T('EVIDEN & LAMPIRAN','EVIDENCE & ATTACHMENTS')+'</small><span class="ab-num" data-ab-to="'+regN+'" data-ab-dp="0">'+regN+'</span><p>'+T('Dokumentasi dan rekod sokongan, boleh dicari mengikut kategori.','Supporting documents and records, searchable by category.')+'</p><span class="ab-go">'+T('Buka lampiran','Open attachments')+' →</span></a>'
  +'<a class="ab-card ab-tile kpi" href="'+href('skt-kpi.html')+'"><small>SKT & KPI</small><h3>'+T('Prestasi Unit e-Pembelajaran','e-Learning Unit performance')+'</h3><p>'+T('Produk digital dan penjajaran strategik.','Digital products and strategic alignment.')+'</p><span class="ab-go">'+T('Lihat prestasi','View performance')+' →</span></a>'
  +'<div class="ab-card ab-tile mix"><small>'+T('GABUNGAN DUA RUANG','BOTH SPACES COMBINED')+'</small><span class="ab-num"><span data-ab-to="'+all+'" data-ab-dp="1" data-ab-suf="%">'+fmt(all,1)+'%</span></span><div class="ab-bar" role="img" aria-label="'+esc('TECC 2.0 '+fmt(h2,dps(h2))+' j, TECC 4.0 '+fmt(h4,dps(h4))+' j')+'"><i style="width:0;background:#80D9B9" data-w="'+(h2/(h2+h4)*100).toFixed(1)+'"></i><i style="width:0;background:#C7B2F4" data-w="'+(h4/(h2+h4)*100).toFixed(1)+'"></i></div><p>'+fmt(h2+h4,2)+' '+T('jam daripada','hours of')+' '+fmt(cap*2,0)+' '+T('jam kapasiti','capacity hours')+'</p></div>'
@@ -59,7 +59,7 @@ function bento(){if(!document.body.classList.contains('v7-index'))return;var old
  animRings(s);$$('.ab-bar i[data-w]',s).forEach(function(i){whenSeen(i,function(){i.style.width=i.getAttribute('data-w')+'%'})})}
 
 /* ---------- 2) rubric progress rings ---------- */
-var ELC=['#2fae84','#7ccf2b','#9b7be6','#ff8370'];
+var ELC=['#80D9B9','#B6FF40','#C7B2F4','#FF8370'];
 function rings(){[['#t2board','tecc2'],['#t4board','tecc4']].forEach(function(p){var b=$(p[0]);if(!b)return;var R=D.rubric&&D.rubric[p[1]];if(!R||!R.els)return;
  $$('.t2b-el',b).forEach(function(el,x){var e=R.els[x];if(!e)return;var h=$('summary header',el);if(!h||$('.ab-mini',h))return;
   var n=e.items.length,ok=e.items.filter(function(i){return i.st==='ready'}).length,pa=e.items.filter(function(i){return i.st==='partial'}).length,pct=Math.round((ok+pa/2)/n*100);
@@ -94,7 +94,7 @@ function zoomUI(){if(Z)return Z;var d=document.createElement('div');d.className=
   d.hidden=false;document.documentElement.style.overflow='hidden';if(im.getAttribute('src')!==src){im.onload=center;im.src=src}else center();setTimeout(function(){$('[data-z="close"]',d).focus()},30)}};return Z}
 function zoomCharts(){$$('img.v59-org, img.pg-org, .t44-chartlink img, img[src*="carta-organisasi"]').forEach(function(img){if(img.dataset.abZoom)return;img.dataset.abZoom='1';img.classList.add('ab-zoomable');
  var a=img.closest('a'),tgt=a||img;if(!a){img.tabIndex=0;img.setAttribute('role','button')}
- tgt.setAttribute('aria-haspopup','dialog');
+ tgt.setAttribute('aria-haspopup','dialog');if(!tgt.nextElementSibling||!tgt.nextElementSibling.classList.contains('ab-zhintchip')){var hc=document.createElement('button');hc.type='button';hc.className='ab-zhintchip';hc.textContent=T('Tekan carta untuk zum','Tap the chart to zoom');hc.addEventListener('click',function(){zoomUI().open(img.currentSrc||img.src,img.alt,hc)});tgt.parentNode.insertBefore(hc,tgt.nextSibling)}
  tgt.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();zoomUI().open(img.currentSrc||img.src,img.alt,tgt)});
  if(!a)img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zoomUI().open(img.currentSrc||img.src,img.alt,img)}})})}
 

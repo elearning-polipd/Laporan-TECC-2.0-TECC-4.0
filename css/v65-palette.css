@@ -1,0 +1,81 @@
+/* v65 · Palet seragam untuk semua halaman (palet asal laman web)
+   Forest #14352C (tajuk) · Mint #80D9B9 (pentadbiran) · Lime #B6FF40 (pencapaian)
+   Coral #FF8370 (aktiviti) · Lavender #C7B2F4 (dokumen) · Warm Ivory #F7F6F0 (latar)
+   Lapisan tambahan sahaja: header, nav, logo dan footer tidak diubah. Selamat dibuang. */
+:root{--p-forest:#14352C;--p-mint:#80D9B9;--p-lime:#B6FF40;--p-coral:#FF8370;--p-lav:#C7B2F4;--p-ivory:#F7F6F0;--p-line:#dce8e2;--p-mute:#4f655d;--p-acc:#B6FF40;--p-hi:#B6FF40}
+body.v7-tecc2{--p-acc:#80D9B9;--p-hi:#80D9B9}
+body.v7-tecc4{--p-acc:#C7B2F4;--p-hi:#C7B2F4}
+body.v7-lampiran,body.v7-guide{--p-acc:#C7B2F4;--p-hi:#C7B2F4}
+body.ar-page{--p-acc:#FF8370;--p-hi:#B6FF40;--ar-ink:#14352C;--ar-lime:#B6FF40;--ar-mint:#80D9B9;--ar-lav:#C7B2F4;--ar-coral:#FF8370;--ar-soft:#eef8f3}
+html body{background-color:var(--p-ivory)}
+
+/* ---------- 1. one hero style: white card, forest text, page accent bar ---------- */
+html body .v7-hero,html body .inside-hero.v7-roomhero,html body .t4p-hero .t4p-hero-inner,html body .v34-hero,html body .pg-hero,html body.kpi-v40 #main .a40 .a40-hero,html body .a40 .a40-hero,html body .ar-hero{background:#fff!important;color:var(--p-forest)!important;border:1px solid var(--p-line)!important;border-top:6px solid var(--p-acc)!important;box-shadow:0 10px 28px #14352c0f!important}
+/* headline: forest; second part marked with the page highlight */
+html body .v7-hero h1,html body .inside-hero h1,html body .t4p-hero h1,html body .v34-hero h1,html body .pg-hero h1,html body.kpi-v40 #main .a40 .a40-hero h1,html body .ar-hero h1,
+html body .v7-hero h1 *,html body .inside-hero h1 *,html body .t4p-hero h1 *,html body .v34-hero h1 *,html body .pg-hero h1 *,html body.kpi-v40 #main .a40 .a40-hero h1 *,html body .ar-hero h1 *{color:var(--p-forest)!important;-webkit-text-fill-color:var(--p-forest)!important;background-image:none!important;font-style:normal!important}
+html body .v7-hero h1>:last-child,html body .inside-hero h1>:last-child,html body .v34-hero h1>:last-child,html body .pg-hero h1>:last-child,html body.kpi-v40 #main .a40 .a40-hero h1>:last-child,html body .ar-hero h1>:last-child{background:linear-gradient(transparent 64%,var(--p-hi) 64%,var(--p-hi) 92%,transparent 92%)!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+html body .t4p-hero h1 span{background:linear-gradient(transparent 64%,var(--p-hi) 64%,var(--p-hi) 92%,transparent 92%)!important}
+/* supporting text, kickers, back links */
+html body .v7-hero p,html body .inside-hero p,html body .t4p-herocopy>p:not(.t4p-eyebrow),html body .v34-hero p,html body .pg-hero p,html body.kpi-v40 #main .a40 .a40-copy p,html body .ar-hero p{color:var(--p-mute)!important}
+html body .v7-hero .eyebrow,html body .inside-hero .eyebrow,html body .t4p-eyebrow,html body .v34-kicker,html body .pg-kicker,html body.kpi-v40 #main .a40 .a40-eyebrow,html body .ar-k,html body .v7-hero .eyebrow *,html body .inside-hero .eyebrow *{color:var(--p-forest)!important;opacity:.85}
+html body .inside-hero .back,html body .t4p-back,html body .t4p-back *{color:var(--p-forest)!important}
+/* hero buttons: primary lime, secondary outline */
+html body .v7-hero .journey-link.lp-primary,html body .t4p-primary,html body .pg-jump,html body.kpi-v40 #main .a40 .a40-button,html body .ar-hero .ar-btn,html body .v34-hero .s-btn{background:var(--p-lime)!important;color:var(--p-forest)!important;border:1px solid var(--p-lime)!important;-webkit-text-fill-color:var(--p-forest)!important}
+html body .v7-hero .journey-link:not(.lp-primary),html body .t4p-outline,html body .ar-hero .ar-outline{background:#fff!important;color:var(--p-forest)!important;border:1px solid var(--p-forest)!important}
+html body .t4p-outline *,html body .t4p-primary *{color:var(--p-forest)!important}
+/* SKT & KPI hero figures and target strip */
+html body.kpi-v40 #main .a40 .a40-points strong{color:var(--p-forest)!important}
+html body.kpi-v40 #main .a40 .a40-points,html body.kpi-v40 #main .a40 .a40-points *:not(strong){color:var(--p-mute)!important}
+html body.kpi-v40 #main .a40 .a40-photo-caption{background:#14352Ce6!important;color:#fff!important}
+html body.kpi-v40 #main .a40 .a40-hero-photo{background:#eef8f3!important}
+
+/* ---------- 2. off-palette purples and ambers on SKT & KPI ---------- */
+html body.kpi-v40 #main .a40 .a40-targetlabel strong,html body.kpi-v40 #main .a40 .a40-marker span,html body.kpi-v40 #main .a40 .a40-excess strong,html body.kpi-v40 #main .a40 .a40-symbol,html body.kpi-v40 #main .a40 .a40-cat-link,html body.kpi-v40 #main .a40 .a40-other strong,html body.kpi-v40 #main .a40 .a40-cat-number strong{color:var(--p-forest)!important}
+html body.kpi-v40 #main .a40 .a40-symbol{background:#eef8f3!important}
+html body.kpi-v40 #main .a40 .a40-excess span,html body.kpi-v40 #main .a40 .a40-source,html body.kpi-v40 #main .a40 .a40-sectionhead p,html body.kpi-v40 #main .a40 .a40-cat-top,html body.kpi-v40 #main .a40 .a40-cat-number span{color:var(--p-mute)!important}
+html body.kpi-v40 #main .a40 .a40-bullet-fill{background:var(--p-mint)!important}
+html body.kpi-v40 #main .a40 .a40-excess{background:#f4ffe6!important}
+
+/* ---------- 3. one set of stat tiles everywhere: mint, lime, lavender, coral ---------- */
+html body .v34-metrics .v34-metric,html body .pg-stats .pg-stat{border:0!important;border-radius:18px!important;color:var(--p-forest)!important;box-shadow:none!important}
+html body .v34-metrics .v34-metric:nth-child(4n+1),html body .pg-stats .pg-stat:nth-child(4n+1){background:var(--p-mint)!important}
+html body .v34-metrics .v34-metric:nth-child(4n+2),html body .pg-stats .pg-stat:nth-child(4n+2){background:var(--p-lime)!important}
+html body .v34-metrics .v34-metric:nth-child(4n+3),html body .pg-stats .pg-stat:nth-child(4n+3){background:var(--p-lav)!important}
+html body .v34-metrics .v34-metric:nth-child(4n+4),html body .pg-stats .pg-stat:nth-child(4n+4){background:var(--p-coral)!important}
+html body .v34-metrics .v34-metric *,html body .pg-stats .pg-stat *{color:var(--p-forest)!important}
+
+/* ---------- 4. page top stripes ---------- */
+html body .stripe{background:linear-gradient(90deg,var(--p-acc),transparent)!important}
+
+/* ---------- 5. TECC 4.0 page accent: lavender, not violet ---------- */
+html body.report-4 .inside-hero h1 .ab{color:var(--p-forest)!important}
+html body .tabbar [role=tab][aria-selected="true"],html body .tabbar .tabbtn.on{background:var(--p-forest)!important;color:#fff!important}
+html body .tabbar [role=tab][aria-selected="true"] *,html body .tabbar .tabbtn.on *{color:#fff!important}
+
+/* ---------- 6. alignment fixes seen in the live preview ---------- */
+/* SKT & KPI hero sat wider than the header; align it to the same page width */
+html body.kpi-v40 #main .a40{max-width:min(1220px,calc(100% - 36px))!important;margin-left:auto!important;margin-right:auto!important}
+/* Report Archive menu wrapped onto two lines; keep each item on one line like the other pages */
+html body.ar-page .topbar .nav a,html body.ar-page .topbar .nav a span{white-space:nowrap!important}
+html body.ar-page .topbar .nav a{flex:0 0 auto!important;width:auto!important}
+
+/* ---------- 7. organisation chart: one full-width official chart ---------- */
+.t44-org,.t44-chartlink{display:block;width:100%}
+.t44-chartlink img,img.v59-org,img.pg-org{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;background:#fff;border-radius:14px}
+*:has(> a > img.v59-org),*:has(> img.v59-org),*:has(> a > img.pg-org),*:has(> img.pg-org){grid-column:1/-1!important;width:100%!important;max-width:none!important}
+.ab-zhintchip{all:unset;cursor:zoom-in;display:inline-flex;align-items:center;gap:6px;margin:10px 0 0;padding:7px 14px;border-radius:999px;background:#eef8f3;border:1px solid #dce8e2;color:#14352C;font:700 .82rem/1.2 "DM Sans",system-ui,sans-serif}
+.ab-zhintchip::before{content:"⤢";font-size:.95rem}
+.ab-zhintchip:hover,.ab-zhintchip:focus-visible{background:#B6FF40}
+.ab-zhintchip:focus-visible{outline:3px solid #14352C;outline-offset:2px}
+
+/* ---------- 8. timeline: expandable photo galleries ---------- */
+.u-photos.v65-collapsed>button:not(:first-child):not(.v65-more){display:none!important}
+.u-photos .v65-more{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border-radius:12px;background:#eef8f3;border:1px dashed #80D9B9;color:#14352C;font:800 .84rem/1.2 "DM Sans",system-ui,sans-serif;text-align:center}
+.u-photos .v65-more:hover,.u-photos .v65-more:focus-visible{background:#B6FF40;border-style:solid}
+.u-photos .v65-more:focus-visible{outline:3px solid #14352C;outline-offset:2px}
+
+/* ---------- 9. one outline icon set in every section bar ---------- */
+.tabbar .ico-tab{display:inline-block!important;width:22px!important;height:22px!important;border-radius:6px;flex:0 0 22px}
+.v65-ico{width:22px;height:22px;border-radius:6px;flex:0 0 22px;display:inline-block}
+.tabbar [role=tab] i,.v35-tabs [role=tab] i{display:none!important}

@@ -1,8 +1,8 @@
 /* V39 · scoped to SKT/KPI. Preserve the rest of the reporting site's theme. */
-body.kpi-v39{--ink:#19142e;--purple:#48296d;--amber:#ffbe21;--paper:#f7f5f2;--line:#e7e2eb;background:var(--paper);color:var(--ink)}
+body.kpi-v39{--ink:#14352C;--purple:#1d4a3d;--amber:#B6FF40;--paper:#F7F6F0;--line:#dce8e2;background:var(--paper);color:var(--ink)}
 .kpi-v39 #main{padding-top:clamp(18px,3vw,42px);color:var(--ink)}
 .kpi-v39 #main h2,.kpi-v39 #main h3,.kpi-v39 #main h4{color:var(--ink);letter-spacing:-.025em}
-.kpi-v39 #main .v34-hero{background:linear-gradient(120deg,#19142e,#352250 75%,#48296d)!important;color:#fff;display:grid!important;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,60px);align-items:center;padding:clamp(24px,4vw,52px)!important;border-radius:24px!important;min-height:0!important;margin:0 0 16px!important}
+.kpi-v39 #main .v34-hero{background:linear-gradient(120deg,#14352C,#1d4a3d 75%,#1d4a3d)!important;color:#fff;display:grid!important;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,60px);align-items:center;padding:clamp(24px,4vw,52px)!important;border-radius:24px!important;min-height:0!important;margin:0 0 16px!important}
 .kpi-v39 .v34-hero-copy{min-width:0}
 .kpi-v39 .v34-hero .v34-kicker{font-size:.73rem!important;color:#ffce54!important;letter-spacing:.11em}
 .kpi-v39 .v34-hero h1{margin:14px 0!important;font-size:clamp(2.15rem,4.4vw,4.6rem)!important;line-height:1.02!important;letter-spacing:-.06em!important;color:white!important}

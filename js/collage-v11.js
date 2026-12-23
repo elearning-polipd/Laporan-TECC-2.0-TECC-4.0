@@ -21,7 +21,7 @@ ak:P('assets/images/activity/c6-bengkel-prep-akri.webp','E38','Ogos 2026','Perse
 kn:P('assets/images/activity/c17-konvo.webp','','Sep 2026','Fotografi konvokesyen Zon Selatan','Southern Zone convocation photography','pend','4'),
 go:P('assets/images/archi/archi-vr-orientasi-stesen.webp','E15','','Pelajar berkumpul di stesen VR','Students gathering at VR stations','ok','4'),
 oh:P('assets/images/archi/archi-vr-demonstrasi-terbuka.webp','E15','','Kumpulan lebih besar memerhati percubaan VR langsung','A larger group watching a live VR try-on','ok','4'),
-ov:P('assets/images/archi/archi-space-lab-overview.webp','E15','','Bilik TECC 4.0 DigitalEyez: skrin, stesen VR dan tempat duduk fleksibel','TECC 4.0 DigitalEyez: screens, VR stations and flexible seating','ok','4'),
+ov:P('assets/images/archi/archi-space-lab-overview.webp','E15','','Bilik TECC 4.0: skrin, stesen VR dan tempat duduk fleksibel','TECC 4.0: screens, VR stations and flexible seating','ok','4'),
 st:P('assets/images/archi/archi-space-lab-stations.webp','E15','','Stesen kolaboratif TECC 4.0 dari sudut lain','TECC 4.0 collaborative stations from another angle','ok','4'),
 ko:P('assets/images/activity/c21-kick-off.webp','E56','Jul 2025','Kick Off TECC 4.0 (rujukan 2025)','TECC 4.0 Kick Off (2025 reference)','ref','4'),
 pm:P('assets/images/activity/c22-pemasangan-led.webp','E48','Ogos 2025','Pemasangan peralatan (rujukan 2025)','Equipment installation (2025 reference)','ref','4'),
