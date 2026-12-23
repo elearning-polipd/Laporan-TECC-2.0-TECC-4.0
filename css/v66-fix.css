@@ -97,3 +97,23 @@ html body .totop{display:none!important}
 /* jarak galeri di Laman Utama dan lebar galeri di Panduan */
 html body #ab-bento+.v66-reel{margin-top:26px!important}
 html body .pg-shell .v66-reel{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box}
+
+/* v69 · one clean pager per section, steady sticky bar on phone and tablet */
+.tabpanel:has(.v64-pn) .chfoot{display:none!important}
+.v64-pn small,.v64-pn b{white-space:normal}
+@media (max-width:560px){
+ .v64-pn{grid-template-columns:1fr 1fr!important;gap:8px!important;margin:22px 0 6px!important}
+ .v64-pn .nx{grid-column:2!important}
+ .v64-pn button{padding:11px 13px!important;border-radius:14px!important}
+ .v64-pn small{font-size:.66rem!important}
+ .v64-pn b{font-size:.9rem!important}
+}
+html body .tabbar,html body .rl .tabbar,html body .v35-tabs,html body .pg-nav{background:#F7F6F0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 6px 14px -10px #14352c55}
+html body .tabbar .wrap,html body .tabbar [role=tablist]{scrollbar-width:none!important}
+html body .tabbar .wrap::-webkit-scrollbar,html body .tabbar [role=tablist]::-webkit-scrollbar{display:none!important;height:0!important}
+@media (max-width:800px){
+ html body .rl .tabbar{border-radius:0!important;margin:0 -16px 16px!important;width:auto!important;padding:0 10px!important}
+}
+html body .tabpanel h2,html body .tabpanel h3,html body .tabpanel [id]{scroll-margin-top:76px}
+html body .v66-reel.v66-inline{width:100%;max-width:none;margin:22px 0 4px!important;box-sizing:border-box;box-shadow:none}
+html body .v66-reel.v66-inline .v66-title{font-size:clamp(1.15rem,2.2vw,1.45rem)}
