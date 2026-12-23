@@ -13,7 +13,7 @@ function hrs(s){const m=/(\d+)j(?:\s*(\d+)m)?/.exec(s||'');return m?+m[1]+(m[2]?
 function views(D,room){
  if(room==='tecc2'){
   const S=D.tecc2.summary,sem=D.tecc2.semesters||[];
-  const cat=S.rows.map((r,i)=>({v:r.h,c:[LIL,YEL,BLU,MINT,LIM,ORG][i],l:T(...[['PdP berjadual','Ko-kurikulum','Program & institusi','Tempahan','Tanpa tempahan','Pengemasan Jumaat'][i],['Scheduled classes','Co-curricular','Programmes','Bookings','Unbooked use','Friday tidy'][i]]),d:(EN()?r.k.en:r.k.bm)}));
+  const cat=S.rows.map((r,i)=>({v:r.h,c:[LIL,YEL,BLU,MINT,LIM,ORG,'#c9b6f7'][i],l:T(...[['PdP berjadual','Ko-kurikulum','Program & institusi','Tempahan','Tanpa tempahan','Pengemasan Jumaat','PdP tanpa tempahan'][i],['Scheduled classes','Co-curricular','Programmes','Bookings','Unbooked use','Friday tidy','Unbooked class'][i]]),d:(EN()?r.k.en:r.k.bm)}));
   return [
    {id:'year',name:T('Setahun','Full year'),max:S.capacity,bars:[
      {v:S.capacity,c:'#fff',t:'glass',l:T('Kapasiti','Capacity'),d:T('Kapasiti setahun: 37 j seminggu × 27 minggu kuliah','Annual capacity: 37 h a week × 27 teaching weeks')},

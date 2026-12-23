@@ -6,8 +6,8 @@ var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){re
 var lg=function(){var b=$('.lang-option[aria-pressed="true"]');return b&&b.dataset.lang==='en'?'en':'ms'};
 var L=function(o){var g=lg();return o==null?'':(typeof o==='string'?o:(o[g]||o.bm||''))};
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var T={ms:{k:'FASILITI & ZON',h:'Masuk ke dalam TECC 2.0.',p:'Pilih zon dan kamera akan zum ke kawasan itu pada pelan sebenar.',all:'Semua zon',feat:'Ciri pintar',see:'Lihat di pelan',tools:'Platform digital',src:'Kandungan zon dan ciri daripada laporan TECC 2025 dan pelan bilik TECC 2.0. Bukan statistik 2026.',auto:'Main sendiri',pause:'Jeda'},
-en:{k:'FACILITIES & ZONES',h:'Step inside TECC 2.0.',p:'Pick a zone and the camera zooms into that area on the real plan.',all:'All zones',feat:'Smart features',see:'Show on plan',tools:'Digital platforms',src:'Zone and feature content from the TECC 2025 report and the TECC 2.0 room plan. Not 2026 statistics.',auto:'Autoplay',pause:'Pause'}};
+var T={ms:{k:'FASILITI & ZON',h:'Masuk ke dalam TECC 2.0.',p:'Pilih zon dan kamera akan zum ke kawasan itu pada pelan sebenar.',all:'Semua zon',feat:'Ciri pintar',see:'Lihat di pelan',tools:'Platform digital',src:'Kandungan zon dan ciri daripada laporan TECC 2025 dan pelan bilik TECC 2.0.',auto:'Main sendiri',pause:'Jeda'},
+en:{k:'FACILITIES & ZONES',h:'Step inside TECC 2.0.',p:'Pick a zone and the camera zooms into that area on the real plan.',all:'All zones',feat:'Smart features',see:'Show on plan',tools:'Digital platforms',src:'Zone and feature content from the TECC 2025 report and the TECC 2.0 room plan.',auto:'Autoplay',pause:'Pause'}};
 var M=[[[222,365],[580,715]],[[435,533],[795,533]],[[537,233],[948,533],[310,712]],[[222,588]]];
 var COL=['#7EE2BC','#B8FF3C','#FF7F6B','#C9B6F7'];
 var W=1400,H=847;

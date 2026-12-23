@@ -1,0 +1,14 @@
+/* v62 · TECC 4.0 rubric board (shares .t2board styles in v29.css) · palette: forest #14352C, mint #80D9B9, lime #B6FF40, coral #FF8370, lavender #C7B2F4, ivory #F7F6F0 */
+.t2b-el.e3{border-top:5px solid #FF8370}
+.t4board .t2b-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.t4w{display:flex;width:100%;height:46px;border-radius:14px;overflow:hidden;margin:16px 0 18px;border:1px solid #d9e6dd;background:#F7F6F0}
+.t4w button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;padding:0 12px;min-width:0;color:#14352C;font:700 .78rem/1.15 "DM Sans",system-ui,sans-serif;transition:filter .2s,transform .2s}
+.t4w button b{font-size:1.05rem}
+.t4w button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.t4w button:hover,.t4w button:focus-visible{filter:brightness(1.06);transform:translateY(-1px)}
+.t4w button:focus-visible{outline:3px solid #14352C;outline-offset:-3px}
+.t4w .w0{background:#80D9B9}.t4w .w1{background:#B6FF40}.t4w .w2{background:#C7B2F4}.t4w .w3{background:#FF8370}
+.t2b-el.flash{animation:t4flash 1.2s ease}
+@keyframes t4flash{0%{box-shadow:0 0 0 0 #B6FF40}40%{box-shadow:0 0 0 6px #B6FF4099}100%{box-shadow:0 0 0 0 #B6FF4000}}
+@media (max-width:620px){.t4w{height:auto;flex-wrap:wrap}.t4w button{flex:1 1 50%!important;padding:9px 12px}}
+@media (prefers-reduced-motion:reduce){.t4w button,.t2b-el.flash{transition:none;animation:none}}

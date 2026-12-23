@@ -1,7 +1,7 @@
 /* v37: curated hero photos (real TECC photographs). Edit the lists below to change them. */
 (function(){
 var SETS={
- k34hero:[['assets/images/hero/tecc4.webp','Studio TECC 4.0 Digital EyeZ','TECC 4.0 Digital EyeZ studio'],
+ k34hero:[['assets/images/hero/tecc4.webp','Studio TECC 4.0','TECC 4.0 studio'],
           ['assets/images/gallery/idx-vr-studio.webp','Sesi VR di studio TECC 4.0','VR session in the TECC 4.0 studio'],
           ['assets/images/gallery/tecc2-ruang.webp','Ruang TECC 2.0','TECC 2.0 learning space']],
  ev34hero:[['assets/images/gallery/tecc2-ruang.webp','Ruang TECC 2.0','TECC 2.0 learning space'],
