@@ -1,0 +1,32 @@
+/* v66 · Pembetulan selepas semakan laman sebenar (23 Dis 2026). Palet asal dikekalkan.
+   Tidak mengubah header, nav utama, logo atau footer. Selamat dibuang. */
+
+/* 1. TECC 2.0 & TECC 4.0: satu lajur penuh, bar bab melekit di atas (bukan bar sisi) */
+html body .rl.wrap{display:block!important;grid-template-columns:none!important;margin-top:8px!important}
+html body .rl .v64-anchor{display:block;height:0;margin:0;padding:0}
+html body .rl .tabbar{width:100%!important;max-width:none!important;margin:0 0 18px!important;top:0!important;border-radius:0 0 16px 16px!important}
+html body .rl .tabbar>[role=tablist]{flex-direction:row!important;flex-wrap:nowrap!important;width:100%!important;overflow-x:auto!important}
+html body .rl .tabbar .tabbtn{width:auto!important;display:inline-flex!important;grid-template-columns:none!important;flex:0 0 auto!important;min-height:40px!important}
+html body .rl .tabbar .tabbtn>span{white-space:nowrap!important}
+html body .rl .panels{width:100%!important;max-width:none!important}
+/* tab aktif: forest pada kedua-dua halaman TECC */
+html body .t4premium .tabbar .tabbtn.on,html body .t4premium .tabbar .tabbtn[aria-selected=true],
+html body .rl .tabbar .tabbtn.on,html body .rl .tabbar .tabbtn[aria-selected=true]{background:#14352C!important;border-color:#14352C!important;color:#fff!important}
+html body .t4premium .tabbar .tabbtn.on *,html body .t4premium .tabbar .tabbtn[aria-selected=true] *,
+html body .rl .tabbar .tabbtn.on *,html body .rl .tabbar .tabbtn[aria-selected=true] *{color:#fff!important}
+
+/* 2. TECC 2.0 hero: baris kedua tajuk dalam forest (serlahan mint kekal), gambar penuh lebar */
+html body.report-2 .inside-hero h1 .ab{color:#14352C!important;-webkit-text-fill-color:#14352C!important}
+html body .v7-roomportrait{width:100%!important;justify-self:stretch!important;margin:0!important}
+
+/* 3. Papan rubrik: kepala elemen kemas (pemberat, nama, cincin), bar di baris bawah, tiada ruang kosong */
+html body .t2b-grid{align-items:start!important}
+html body .t2b-el[open] .t2b-go{margin-top:10px!important}
+html body .t2b-el summary header{display:grid!important;grid-template-columns:auto minmax(0,1fr) 46px;align-items:center;gap:8px 10px;padding-right:24px}
+html body .t2b-el summary header .w{grid-row:1!important;grid-column:1}
+html body .t2b-el summary header .nm{grid-row:1;grid-column:2}
+html body .t2b-el summary header .ab-mini{grid-row:1;grid-column:3;margin-left:0}
+html body .t2b-el summary header .t2b-bar{grid-row:2;grid-column:1/-1;width:100%}
+
+/* 4. Bukti & Lampiran dan SKT & KPI: bar bab sejajar dengan kandungan */
+html body .v35-tabs{margin-left:auto!important;margin-right:auto!important}
