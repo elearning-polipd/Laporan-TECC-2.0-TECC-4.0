@@ -104,7 +104,7 @@
   }
   function bento() {
     var defs = bentoDefs(), cur = defs.filter(function (d) { return d.n === S.bento; })[0] || defs[0];
-    return '<section class="s-sec" id="s-bento" aria-labelledby="s-bento-h">' + head('03', t('',''), t('Enam item SKT', 'Six AWT items')).replace('<h2>', '<h2 id="s-bento-h">') +
+    return '<section class="s-sec" id="s-bento" aria-labelledby="s-bento-h">' + head('03', t('',''), t('Enam item SKT', 'Six SKT items')).replace('<h2>', '<h2 id="s-bento-h">') +
       '<div class="s-bento s-rv" role="group" aria-label="' + esc(t('Enam item SKT', 'Six SKT items')) + '">' + defs.map(function (d) {
         return '<button type="button" class="s-bc s-bc' + d.n + (d.n === cur.n ? ' on' : '') + '" data-bento="' + d.n + '" aria-pressed="' + (d.n === cur.n) + '"><span class="s-bn">' + pad(+d.n) + '</span><b class="s-bv">' +
           (typeof d.val === 'number' ? '<span data-count="' + d.val + '">' + (reduce() ? d.val : 0) + '</span>' : esc(d.val)) + '</b><span class="s-ba">' + esc(d.a) + '</span><span class="s-bb">' + esc(d.b) + '</span></button>';
@@ -198,7 +198,7 @@
     var T = totals(), te = D.teras[0];
     var node = function (cls, k, v, sub) { return '<div class="s-node ' + cls + '"><small>' + esc(k) + '</small><b>' + esc(v) + '</b>' + (sub ? '<span>' + esc(sub) + '</span>' : '') + '</div>'; };
     var itemNodes = [1, 2, 3, 4].map(function (n) { return '<div class="s-node it"><small>' + esc(t('SKT Item ', 'SKT Item ') + n) + '</small><b>' + T.c[n] + '</b><span>' + esc(L(items[n].label).replace(/^Item \d · /, '').split(' / ')[0]) + '</span></div>'; }).join('');
-    return '<section class="s-sec" id="s-map" aria-labelledby="s-map-h">' + head('09', t('',''), t('Teras 4 → OS 4.1 → KPI 14 → SKT 1–4','Thrust 4 → SO 4.1 → KPI 14 → AWT 1–4')).replace('<h2>', '<h2 id="s-map-h">') +
+    return '<section class="s-sec" id="s-map" aria-labelledby="s-map-h">' + head('09', t('',''), t('Teras 4 → OS 4.1 → KPI 14 → SKT 1–4','Thrust 4 → SO 4.1 → KPI 14 → SKT 1–4')).replace('<h2>', '<h2 id="s-map-h">') +
       '<div class="s-flow s-rv">' + node('t', 'Teras', L(te.label).replace(/^Teras 4 · /, 'T4 · ')) + '<i class="s-ar" aria-hidden="true"></i>' + node('o', t('Objektif strategik', 'Strategic objective'), L(te.objective).replace(/ · .*/, ''), L(te.objective).replace(/^OS 4\.1 · /, '').replace(/^SO 4\.1 · /, '')) + '<i class="s-ar" aria-hidden="true"></i>' + node('k', 'KPI PERSYST', 'KPI 14', t('Kategori ', 'Category ') + D.institution.category + ' · ' + D.institution.itemsTarget + ' ' + t('bahan', 'materials')) + '<i class="s-ar" aria-hidden="true"></i><div class="s-items">' + itemNodes + '</div></div>' +
       '<div class="s-flow2 s-rv"><div class="s-node b"><small>SKT BIPD</small><b>Item 5 · BLX</b><span>' + esc(t('Sasaran: 60% setiap semester · Di luar KPI 14', 'Target: 60% per semester · Outside KPI 14')) + '</span></div><div class="s-node b"><small>SKT BIPD</small><b>Item 6 · ' + esc(t('Laporan ruang', 'Space report')) + '</b><span>' + esc(t('Sasaran: 1 laporan · Di luar KPI 14', 'Target: 1 report · Outside KPI 14')) + '</span></div></div></section>';
   }

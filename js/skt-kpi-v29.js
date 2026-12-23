@@ -126,7 +126,7 @@
       var flds = REQ_FIELDS.map(function (f) {
         return '<div><dt>' + esc(L(FLD[f])) + '</dt><dd>' + (c.official[f] ? esc(ov(c.official[f])) : '<em class="k-pend">' + esc(t('Menunggu dokumen rasmi', 'Awaiting official document')) + '</em>') + '</dd></div>';
       }).join('');
-      var label = c.id === 'kpi14' ? t('Bahan digital · SKT 1–4','Digital materials · AWT 1–4') : c.id === 'blx' ? 'Blended Learning Index (BLX)' : t('Laporan ruang pembelajaran','Learning space report');
+      var label = c.id === 'kpi14' ? t('Bahan digital · SKT 1–4','Digital materials · SKT 1–4') : c.id === 'blx' ? 'Blended Learning Index (BLX)' : t('Laporan ruang pembelajaran','Learning space report');
       var target = c.id === 'kpi14' ? D.institution.itemsTarget + ' ' + t('bahan','materials') : c.id === 'blx' ? '60% / ' + t('semester','semester') : '1 ' + t('laporan','report');
       return '<article class="k-crit" id="crit-' + c.id + '"><header><div><span class="k-kind">' + esc(L(c.short)) + '</span><h3>' + esc(label) + '</h3></div><div class="v39-target"><strong>' + esc(target) + '</strong><small>' + esc(t('Sasaran rasmi','Official target')) + '</small></div></header><details><summary>' + esc(t('Kriteria dan medan rasmi','Criteria and official fields')) + '</summary><h4>' + esc(L(c.label)) + '</h4>' +
         '<p class="k-carried"><b>' + esc(c.officialStatus === 'from_official' ? t('Sumber rasmi: ', 'Official source: ') : t('Teks bawaan v28 (belum disahkan): ', 'Carried from v28 (unverified): ')) + '</b>' + esc(c.officialStatus === 'from_official' ? L(c.source) : L(c.carriedTarget)) + '</p>' +
