@@ -114,11 +114,11 @@
       groups:{a:['TECC 2.0','TECC 2.0'],b:['TECC 4.0','TECC 4.0']},
       items:[
       ['layout/tecc2-pelan-bilik.webp','Pelan susun atur bilik TECC 2.0 (empat zon)','TECC 2.0 room layout plan (four zones)','a'],
-      ['layout/tecc4-pelan-atas.webp','Pelan atas cadangan TECC 4.0','TECC 4.0 proposed top-view plan','b'],
+      ['tecc4-explorer/studio-recording-floor.webp','Studio TECC 4.0: lantai rakaman','TECC 4.0 studio: recording floor','b'],
       ['tecc2-sop/quick-guide-cover.webp','TECC Quick Guide, Jabatan Pengajian Am','TECC Quick Guide, General Studies Department','a'],
       ['tecc4-explorer/studio-mic-setup.webp','Studio TECC 4.0: susunan mikrofon','TECC 4.0 studio: microphone set-up','b'],
       ['tecc2-sop/smart-tv.webp','Smart TV di TECC 2.0','Smart TV in TECC 2.0','a'],
-      ['layout/tecc4-pelan-hadapan.webp','Pandangan hadapan cadangan TECC 4.0','TECC 4.0 proposed front view','b'],
+      ['tecc4-explorer/studio-lighting.webp','Studio TECC 4.0: lampu studio','TECC 4.0 studio: studio lighting','b'],
       ['tecc2-explorer/room-wide.webp','Susun atur TECC 2.0','TECC 2.0 layout','a'],
       ['tecc4-explorer/i2-led-chairs.webp','Zon I2: skrin LED dan tempat duduk','I2 zone: LED wall and seating','b'],
       ['tecc2-sop/lcd-projector.webp','Projektor LCD di TECC 2.0','LCD projector in TECC 2.0','a'],

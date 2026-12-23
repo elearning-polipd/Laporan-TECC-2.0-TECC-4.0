@@ -2,7 +2,7 @@
    butang sebelumnya/seterusnya dan kembali ke atas. Selamat dibuang. */
 (function(){'use strict';
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function en(){return (document.documentElement.lang||'ms')==='en'}
+function en(){return (document.documentElement.lang||'ms').slice(0,2)==='en'}
 function T(b,e){return en()?e:b}
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
@@ -75,4 +75,5 @@ function run(){try{galleries();icons()}catch(e){}groups().forEach(function(g){tr
 function start(){run();setTimeout(run,900);setTimeout(run,2200)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 document.addEventListener('click',function(e){if(e.target.closest('.lang-option,.ar-language [data-lang]'))setTimeout(function(){$$('.v64-inpage').forEach(function(n){n.remove()});run()},700)});
+var v66t=null;try{new MutationObserver(function(){clearTimeout(v66t);v66t=setTimeout(function(){$$('.v64-inpage').forEach(function(n){n.remove()});run()},300)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}catch(e){}
 })();
