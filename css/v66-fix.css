@@ -117,3 +117,6 @@ html body .tabbar .wrap::-webkit-scrollbar,html body .tabbar [role=tablist]::-we
 html body .tabpanel h2,html body .tabpanel h3,html body .tabpanel [id]{scroll-margin-top:76px}
 html body .v66-reel.v66-inline{width:100%;max-width:none;margin:22px 0 4px!important;box-sizing:border-box;box-shadow:none}
 html body .v66-reel.v66-inline .v66-title{font-size:clamp(1.15rem,2.2vw,1.45rem)}
+html body .v70-simlab{margin-top:20px;padding:18px 20px;border:1px solid #dce8e2;border-left:6px solid #C7B2F4;border-radius:18px;background:#fff}
+html body .v70-simlab h3{margin:0 0 8px;color:#14352C}
+html body .v70-simlab .v70-note{margin:10px 0 0;font-size:.85rem;color:#4f655d}

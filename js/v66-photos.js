@@ -65,7 +65,16 @@
       ['gallery/idx-sesi-bersama.webp','Peserta sesi dalam ruang','Session participants in the room','b'],
       ['tecc4-explorer/studio-lighting.webp','Lampu studio','Studio lighting','a'],
       ['activity/p4-pandu-vr-1.webp','Bimbingan penggunaan set VR, Okt 2025','Guided VR headset use, Oct 2025','c'],
-      ['gallery/idx-lawatan-studio.webp','Lawatan ke studio TECC 4.0','Visit to the TECC 4.0 studio','c']
+      ['gallery/idx-lawatan-studio.webp','Lawatan ke studio TECC 4.0','Visit to the TECC 4.0 studio','c'],
+      ['activity/kkbb-2026-skrin-tecc40.webp','Lawatan KK Bukit Beruang, 5 Okt 2026: pelajar di hadapan skrin sambutan TECC 4.0','KK Bukit Beruang visit, 5 Oct 2026: students at the TECC 4.0 welcome screen','c'],
+      ['activity/kkbb-2026-cuba-vr.webp','Pelajar KK Bukit Beruang mencuba headset VR di stesen TECC 4.0','A KK Bukit Beruang student trying a VR headset at a TECC 4.0 station','c'],
+      ['activity/kkbb-2026-bersama-pensyarah.webp','Pelajar KK Bukit Beruang bersama pensyarah di TECC 4.0','KK Bukit Beruang students with lecturers in TECC 4.0','c'],
+      ['activity/kkbb-2026-stesen-skrin.webp','Pelajar KK Bukit Beruang di stesen skrin TECC 4.0','KK Bukit Beruang students at a TECC 4.0 screen station','c'],
+      ['activity/kkbb-2026-paparan-skrin.webp','Pelajar KK Bukit Beruang dipaparkan pada skrin stesen TECC 4.0','KK Bukit Beruang students shown on a TECC 4.0 station screen','c'],
+      ['activity/kkbb-2026-kumpulan-skrin-sambutan.webp','Foto kumpulan lawatan KK Bukit Beruang di TECC 4.0','Group photo of the KK Bukit Beruang visit in TECC 4.0','c'],
+      ['activity/kkbb-2026-rombongan-luar.webp','Rombongan KK Bukit Beruang bersama pensyarah di luar bangunan','The KK Bukit Beruang group with lecturers outside the building','c'],
+      ['activity/smkbbss-2026-skrin-sambutan.webp','Skrin sambutan untuk lawatan SMK Bandar Baru Sri Sendayan, 2 Jul 2026','Welcome screen for the SMK Bandar Baru Sri Sendayan visit, 2 Jul 2026','c'],
+      ['gallery/tecc4-openbrush-2026.webp','Lukisan 3D dalam VR menggunakan Open Brush, Okt 2026','3D drawing in VR with Open Brush, Oct 2026','b']
     ]},
     'skt-kpi':{at:'#k-note',pos:'after',title:['Produk & program dalam gambar','Products and programmes in pictures'],sub:['Bahan digital, platform dan bengkel yang menyokong SKT dan KPI 14.','Digital materials, platforms and workshops behind the SKT and KPI 14.'],
       groups:{a:['Produk digital','Digital products'],b:['Program & bengkel','Programmes & workshops']},

@@ -37,8 +37,8 @@ function rub(k){var R=D.rubric&&D.rubric[k],o={ready:0,partial:0,pending:0,all:0
 /* ---------- 1) home bento ---------- */
 function bento(){if(!document.body.classList.contains('v7-index'))return;var old=$('#ab-bento');if(old)old.remove();
  var hero=$('.v7-hero')||$('.hero');if(!hero)return;
- var h2=metric('tecc2.summary.total',826.5),f2=metric('tecc2.summary.factor',82.7),
-     h4=(D.tecc4&&D.tecc4.dashboardHours)||metric('tecc4.dashboardHours',666.82),f4=(D.tecc4&&D.tecc4.dashboardFactor)||metric('tecc4.dashboardFactor',66.7),
+ var h2=metric('tecc2.summary.total',835.25),f2=metric('tecc2.summary.factor',83.6),
+     h4=(D.tecc4&&D.tecc4.dashboardHours)||metric('tecc4.dashboardHours',705.07),f4=(D.tecc4&&D.tecc4.dashboardFactor)||metric('tecc4.dashboardFactor',70.6),
      wk=(D.tecc4&&D.tecc4.weeks)||27,cap=37*wk,all=+(((h2+h4)/(2*cap))*100).toFixed(1);
  var reg=D.register||[],regN=reg.length,regOk=reg.filter(function(x){return x.status==='ready'}).length;
  var r2=rub('tecc2'),r4=rub('tecc4'),rr=r2.ready+r4.ready,ra=r2.all+r4.all;
