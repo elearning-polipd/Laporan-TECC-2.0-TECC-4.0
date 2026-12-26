@@ -141,7 +141,7 @@ function improve(){const el=$('#improve');if(!el||el.dataset.static==='true')ret
 const v60groups=[
  {id:'governance',b:'Panduan & tadbir urus',e:'Guidelines & governance',tone:'#c7b2f4',match:x=>['l_guide','l_gp2','l_g2','l_edu','l_carta_tecc2_2026','l_carta_tecc2_asal_signed','v59_jkm_kpi'].includes(x.id)},
  {id:'usage',b:'Jadual & rekod penggunaan',e:'Timetables & usage records',tone:'#80d9b9',match:x=>['l_jan','l_aug','l_ebook','l_stat','l_takwim_elearning_2026'].includes(x.id)||['sched','record'].includes(x.kind)},
- {id:'teaching',b:'PdP, RMS & platform digital',e:'Teaching, RMS & digital platforms',tone:'#b6ff40',match:x=>x.id.startsWith('rms58_')||['l_cidos','l_micro','v59_cidos','v59_refresher','v59_jkm_cidos'].includes(x.id)},
+ {id:'teaching',b:'PdP, RMS & platform digital',e:'Teaching, RMS & digital platforms',tone:'#b6ff40',match:x=>x.id.startsWith('rms58_')||['l_tecc2_survey_2026','l_cidos','l_micro','v59_cidos','v59_refresher','v59_jkm_cidos'].includes(x.id)},
  {id:'activity',b:'Dokumentasi aktiviti & latihan',e:'Activity & training documentation',tone:'#ff8370',match:x=>['l_muet','l_ph1','l_ph2','l_vid','l_f2','l_brief','new_a9','v59_chatbot'].includes(x.id)},
  {id:'publicity',b:'Hebahan & kolaborasi',e:'Publicity & collaboration',tone:'#80d9b9',match:x=>x.id.startsWith('fb_')||['l_site','portal_polipd_shout_tvet','v59_sols','v59_hebah'].includes(x.id)},
  {id:'department',b:'Eviden jabatan & KPI',e:'Departmental evidence & KPI',tone:'#c7b2f4',match:x=>x.id.startsWith('v59_dept_')||x.id==='v59_jmsk_kpi'},
