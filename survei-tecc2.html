@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14352C"><title>Dashboard Survei TECC 2.0 | TECC POLIPD 2026</title><meta name="description" content="Dashboard interaktif kajian kepuasan dan pengalaman pelajar TECC 2.0, Politeknik Port Dickson 2026."><link rel="icon" href="assets/images/icons/dashboard.webp"><link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/premium.css?v=6.3"><link rel="stylesheet" href="css/v63-bento.css?v=65"><link rel="stylesheet" href="css/v64-nav.css?v=65"><link rel="stylesheet" href="css/v65-palette.css?v=65c"><link rel="stylesheet" href="css/v66-fix.css?v=67"><style>.sv-page{--ink:#14352C;--mint:#80D9B9;--lime:#B6FF40;--coral:#FF8370;--lav:#C7B2F4;--ivory:#F7F6F0;--agree:#1F5E4C;--neu:#C9D1CC;--dis:#D9573F;--line:#E3E6DF;--muted:#55635D;background:var(--ivory);color:var(--ink)}
+.sv-page *{box-sizing:border-box}.sv-shell{width:min(1180px,100%);margin:auto;padding:22px clamp(14px,3vw,32px) 56px}
+.sv-page h1,.sv-page h2,.sv-page h3,.sv-page h4{color:var(--ink);letter-spacing:-.02em;line-height:1.15;margin:0}
+.sv-page h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 6px}.sv-page h3{font-size:18px;margin:0 0 4px}.sv-page h4{font-size:15px;margin:16px 0 8px}
+.sv-page p,.sv-page li,.sv-page td,.sv-page th{font-size:16px;line-height:1.55}
+.sv-k{font-size:12px!important;font-weight:800;letter-spacing:.12em;color:#176454;margin:0 0 8px}
+.sv-sub,.sv-note{color:var(--muted);font-size:14px!important;margin:0 0 14px}
+.sv-hero{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(18px,3vw,36px);align-items:center;background:var(--ink);border-radius:24px;padding:clamp(22px,3.5vw,40px);color:#fff}
+.sv-hero h1{color:#fff;font-size:clamp(28px,3.6vw,44px);margin:0 0 12px}.sv-hero p{color:#E6F2EC;margin:0 0 18px}.sv-hero .sv-k{color:var(--lime)}
+.sv-hero-img{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3}.sv-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sv-cta{display:flex;flex-wrap:wrap;gap:10px}.sv-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid #fff;color:#fff}.sv-btn.main{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.sv-block{margin-top:34px;scroll-margin-top:90px}
+.sv-filterbar{position:sticky;top:8px;z-index:5;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:22px;box-shadow:0 6px 18px rgba(20,53,44,.06)}
+.sv-fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.sv-flabel{font-size:13px;font-weight:700;color:var(--muted);margin-right:2px}
+.sv-filterbar button,.sv-chips button{min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.sv-filterbar button[aria-pressed=true],.sv-chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.sv-filterbar button:focus-visible,.sv-chips button:focus-visible,.sv-item:focus-visible,#sv-compare button:focus-visible{outline:3px solid #2E9E7A;outline-offset:2px}
+.sv-now{margin:0 0 0 auto!important;font-size:14px!important;color:var(--muted)}.sv-now b{color:var(--ink)}
+.sv-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0 14px}
+.sv-kpi{border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px;min-height:132px}.sv-kpi b{font-size:clamp(30px,3.4vw,42px);line-height:1;font-weight:800;letter-spacing:-.03em}.sv-kpi span{font-weight:700;font-size:15px}.sv-kpi small{font-size:13px;color:#2E3F39}
+.sv-kpi.k1{background:var(--lav)}.sv-kpi.k2{background:var(--mint)}.sv-kpi.k3{background:var(--lime)}.sv-kpi.k4{background:#FFD2C9}
+.sv-grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sv-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.sv-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.sv-row{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin:14px 0 6px}.sv-row b{white-space:nowrap}
+.sv-track{display:block;height:10px;border-radius:999px;background:#EDF0EC;overflow:hidden}.sv-track i{display:block;height:100%;border-radius:999px;background:var(--agree);transition:width .35s}.sv-track.sm{height:8px}
+.sv-coral .sv-track i{background:var(--dis)}
+.sv-find ol{margin:8px 0 0;padding-left:20px}.sv-find li{margin:0 0 8px;font-size:15px!important}
+.sv-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.sv-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}.sv-chips{display:flex;gap:6px}
+.sv-select{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}.sv-select select{min-height:40px;border-radius:10px;border:1.5px solid var(--line);padding:6px 10px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+.sv-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:0 0 10px;align-items:center}.sv-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}.sv-legend i.a{background:var(--agree)}.sv-legend i.n{background:var(--neu)}.sv-legend i.d{background:var(--dis)}.sv-legend-r{margin-left:auto}
+.sv-items{padding:8px 10px}.sv-item{display:grid;grid-template-columns:minmax(180px,1.15fr) 2fr 52px 50px;gap:12px;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid #F0F2EE;padding:11px 8px;font:inherit;color:var(--ink);text-align:left;cursor:pointer;border-radius:10px}
+.sv-item:hover,.sv-item.on{background:#F3F8F5}.sv-iname{font-size:15px}.sv-iname em{font-style:normal;font-weight:800;margin-right:8px;color:#176454}
+.sv-stack{display:flex;height:22px;border-radius:6px;overflow:hidden;gap:2px;background:#fff}.sv-stack i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:700;min-width:0;transition:width .35s}.sv-stack i.a{background:var(--agree);color:#fff}.sv-stack i.n{background:var(--neu);color:var(--ink)}.sv-stack i.d{background:var(--dis)}
+.sv-mean{font-size:16px;text-align:right}.sv-n{font-size:13px;color:var(--muted);text-align:right}
+.sv-detail{background:#F3F8F5;border-radius:12px;padding:12px 16px 14px;margin:2px 0 10px}.sv-detail p{margin:0 0 8px;font-size:15px!important}
+.sv-drow{display:grid;grid-template-columns:170px 1fr 36px;gap:10px;align-items:center;font-size:14px;margin:6px 0}.sv-drow b{text-align:right}
+.sv-hbar{display:grid;grid-template-columns:minmax(120px,1fr) 1.3fr 34px 54px;gap:10px;align-items:center;font-size:15px;margin:9px 0}.sv-hbar b{text-align:right}.sv-hbar small{font-size:13px;color:var(--muted);text-align:right}
+.sv-grid4 .sv-hbar,#sv-e2 .sv-hbar,#sv-e3 .sv-hbar{grid-template-columns:minmax(90px,1.3fr) 1fr 30px}
+.sv-card blockquote{margin:14px 0 0;padding:10px 14px;border-left:4px solid var(--lav);background:#F7F4FD;border-radius:0 10px 10px 0;font-style:italic;font-size:15px}
+.sv-tablewrap{margin-top:12px}.sv-tablewrap summary{cursor:pointer;font-weight:700;min-height:32px}
+.sv-page table{width:100%;border-collapse:collapse}.sv-page caption{text-align:left;font-weight:700;padding:10px 0 6px;font-size:14px}.sv-page th,.sv-page td{padding:9px 10px;border-bottom:1px solid #EEF0EC;text-align:right;font-size:14px!important;white-space:nowrap}.sv-page th:first-child{text-align:left;white-space:normal}.sv-page thead th{color:var(--muted);font-weight:700}
+.sv-scroll{overflow-x:auto;padding:6px 10px}#sv-compare tr.on{background:#EAF6F0}#sv-compare button{background:none;border:0;font:inherit;font-weight:700;color:#176454;text-decoration:underline;cursor:pointer;padding:6px 0;text-align:left}
+.sv-cell{display:inline-flex;align-items:center;gap:8px}.sv-cell .sv-track{width:90px}
+.sv-cqi{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:12px}.sv-cqi article{background:#fff;border:1px solid var(--line);border-top:5px solid #FFC94A;border-radius:16px;padding:16px}.sv-cqi article.hi{border-top-color:var(--dis)}
+.sv-cqi em{font-style:normal;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.sv-cqi h3{font-size:16px;margin:6px 0}.sv-cqi p{font-size:14px!important;margin:0}
+.sv-tip{position:fixed;display:none;z-index:50;max-width:300px;background:var(--ink);color:#fff;font-size:13px;line-height:1.4;padding:8px 10px;border-radius:8px;pointer-events:none}
+@media (max-width:980px){.sv-cqi{grid-template-columns:1fr 1fr}.sv-grid4{grid-template-columns:1fr 1fr}.sv-kpis{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.sv-hero,.sv-grid2{grid-template-columns:1fr}.sv-item{grid-template-columns:1fr 46px;row-gap:6px}.sv-stack{grid-column:1/3;grid-row:2}.sv-n{display:none}.sv-now{margin:0!important;width:100%}.sv-filterbar{position:static}.sv-cqi,.sv-grid4{grid-template-columns:1fr}.sv-drow{grid-template-columns:130px 1fr 30px}.sv-legend-r{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.sv-track i,.sv-stack i{transition:none}}
+@media print{.sv-filterbar,.sv-cta,.topbar,.footer{display:none}}
+</style></head><body class="report-2"><a class="skip" href="#main"><span data-bm="Langkau ke kandungan" data-en="Skip to content">Langkau ke kandungan</span></a><header class="wrap topbar"><a class="brand" href="index.html"><span class="brand-icon">◈</span><span><b>POLIPD / TECC</b><small><span data-bm="RUANG PEMBELAJARAN TERMAJU" data-en="ADVANCED LEARNING SPACES">RUANG PEMBELAJARAN TERMAJU</span></small></span></a><nav class="nav" id="nav" aria-label="Main"><div class="ar-language" role="group" aria-label="Language"><button type="button" data-lang="ms" aria-pressed="true">BM</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a href="index.html"><span data-bm="Laman Utama" data-en="Overview">Laman Utama</span></a><a href="tecc2.html" class="active" aria-current="page"><span data-bm="TECC 2.0" data-en="TECC 2.0">TECC 2.0</span></a><a href="tecc4.html"><span data-bm="TECC 4.0" data-en="TECC 4.0">TECC 4.0</span></a><a href="skt-kpi.html"><span data-bm="SKT &amp; KPI" data-en="SKT &amp; KPI">SKT &amp; KPI</span></a><a href="lampiran.html"><span data-bm="Bukti &amp; Lampiran" data-en="Evidence &amp; Attachments">Bukti &amp; Lampiran</span></a><a href="panduan.html"><span data-bm="Panduan" data-en="Guide">Panduan</span></a><a href="arkib2025.html"><span data-bm="Arkib Laporan" data-en="Report Archive">Arkib Laporan</span></a><span class="year"><span data-bm="LAPORAN 2026" data-en="REPORT 2026">LAPORAN 2026</span></span></nav><div class="ar-mobile"><div class="ar-language" role="group" aria-label="Language"><button type="button" data-lang="ms" aria-pressed="true">BM</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div><button class="menu" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button></header><main id="main" class="sv-page"><div class="sv-shell">
+<section class="sv-hero">
+ <div>
+  <p class="sv-k"><span data-bm="KAJIAN PELAJAR · TECC 2.0" data-en="STUDENT SURVEY · TECC 2.0">KAJIAN PELAJAR · TECC 2.0</span></p>
+  <h1 data-bm="Dashboard survei kepuasan dan pengalaman pelajar" data-en="Student satisfaction and experience survey dashboard">Dashboard survei kepuasan dan pengalaman pelajar</h1>
+  <p data-bm="Terokai dapatan 54 responden mengikut kelas dan kekerapan penggunaan. Semua angka ialah agregat; tiada jawapan individu dipaparkan." data-en="Explore the findings from 54 respondents by class and frequency of use. All figures are aggregates; no individual answers are shown.">Terokai dapatan 54 responden mengikut kelas dan kekerapan penggunaan. Semua angka ialah agregat; tiada jawapan individu dipaparkan.</p>
+  <div class="sv-cta"><a class="sv-btn main" href="assets/documents/tecc2-survei-2026.pdf" target="_blank" rel="noopener"><span data-bm="Muat turun laporan PDF" data-en="Download the PDF report">Muat turun laporan PDF</span> ↓</a><a class="sv-btn" href="tecc2.html#tecc2-survey"><span data-bm="Kembali ke TECC 2.0" data-en="Back to TECC 2.0">Kembali ke TECC 2.0</span></a></div>
+ </div>
+ <figure class="sv-hero-img"><img src="assets/images/gallery/tecc2-survei-cover.webp" alt="" loading="eager"></figure>
+</section>
+
+<section id="sv-explore" class="sv-block" aria-labelledby="sv-h-explore">
+ <div class="sv-filterbar" role="group" aria-label="Filter">
+  <div class="sv-fgroup"><span class="sv-flabel" data-bm="Kelas" data-en="Class">Kelas</span>
+   <button type="button" data-seg-btn="all" aria-pressed="true"><span data-bm="Semua" data-en="All">Semua</span></button><button type="button" data-seg-btn="DAC2A" aria-pressed="false">DAC2A</button><button type="button" data-seg-btn="DAC2B" aria-pressed="false">DAC2B</button><button type="button" data-seg-btn="DTK3A" aria-pressed="false">DTK3A</button></div>
+  <div class="sv-fgroup"><span class="sv-flabel" data-bm="Kekerapan" data-en="Frequency">Kekerapan</span>
+   <button type="button" data-seg-btn="lo" aria-pressed="false"><span data-bm="1–3 kali" data-en="1–3 times">1–3 kali</span></button><button type="button" data-seg-btn="hi" aria-pressed="false"><span data-bm="4 kali ke atas" data-en="4+ times">4 kali ke atas</span></button></div>
+  <p class="sv-now" aria-live="polite"><span data-bm="Paparan:" data-en="Showing:">Paparan:</span> <b id="sv-segname"></b></p>
+ </div>
+ <h2 id="sv-h-explore" data-bm="Keputusan utama" data-en="Key results">Keputusan utama</h2>
+ <div id="sv-kpis" class="sv-kpis"></div>
+ <div class="sv-grid2">
+  <div class="sv-card"><h3 data-bm="Skor mengikut domain" data-en="Scores by domain">Skor mengikut domain</h3><p class="sv-sub" data-bm="Min / 5 · peratus penilaian positif" data-en="Mean / 5 · share of positive ratings">Min / 5 · peratus penilaian positif</p><div id="sv-dims"></div></div>
+  <div class="sv-card sv-find"><h3 data-bm="Dapatan utama (semua responden)" data-en="Key findings (all respondents)">Dapatan utama (semua responden)</h3>
+   <ol>
+    <li><b data-bm="Kepuasan tinggi." data-en="High satisfaction.">Kepuasan tinggi.</b> <span data-bm="Min keseluruhan 4.15/5 dengan 81.0% penilaian positif; 87.0% mengesyorkan TECC 2.0." data-en="Overall mean 4.15/5 with 81.0% positive ratings; 87.0% would recommend TECC 2.0.">Min keseluruhan 4.15/5 dengan 81.0% penilaian positif; 87.0% mengesyorkan TECC 2.0.</span></li>
+    <li><b data-bm="Kekuatan utama." data-en="Main strengths.">Kekuatan utama.</b> <span data-bm="Komunikasi dan kerja berpasukan (C3, 4.26) serta keselesaan ruang (B1, 4.22)." data-en="Communication and teamwork (C3, 4.26) and a comfortable space (B1, 4.22).">Komunikasi dan kerja berpasukan (C3, 4.26) serta keselesaan ruang (B1, 4.22).</span></li>
+    <li><b data-bm="Keutamaan penambahbaikan." data-en="Priority for improvement.">Keutamaan penambahbaikan.</b> <span data-bm="Akses teknologi (D3, 3.95); Wi-Fi paling kerap disebut sebagai cabaran (11 jawapan)." data-en="Access to technology (D3, 3.95); Wi-Fi was the most mentioned challenge (11 answers).">Akses teknologi (D3, 3.95); Wi-Fi paling kerap disebut sebagai cabaran (11 jawapan).</span></li>
+    <li><b data-bm="Kekerapan penggunaan." data-en="Frequency of use.">Kekerapan penggunaan.</b> <span data-bm="Pengguna 4 kali ke atas mencatat persetujuan pemahaman (C1) 82.8%, berbanding 64.0% bagi pengguna 1–3 kali." data-en="Students who used it 4 times or more agreed 82.8% on understanding (C1), against 64.0% for those who used it 1–3 times.">Pengguna 4 kali ke atas mencatat persetujuan pemahaman (C1) 82.8%, berbanding 64.0% bagi pengguna 1–3 kali.</span></li>
+   </ol></div>
+ </div>
+</section>
+
+<section class="sv-block" aria-labelledby="sv-h-items">
+ <div class="sv-head"><div><h2 id="sv-h-items" data-bm="Penilaian setiap item" data-en="Rating for each item">Penilaian setiap item</h2><p class="sv-sub" data-bm="Tekan satu item untuk melihat taburan skor 1–5." data-en="Tap an item to see its 1–5 score breakdown.">Tekan satu item untuk melihat taburan skor 1–5.</p></div>
+  <div class="sv-tools"><div class="sv-chips" role="group" aria-label="Domain"><button type="button" data-dim="all" aria-pressed="true"><span data-bm="Semua" data-en="All">Semua</span></button><button type="button" data-dim="B" aria-pressed="false">B</button><button type="button" data-dim="C" aria-pressed="false">C</button><button type="button" data-dim="D" aria-pressed="false">D</button></div>
+  <label class="sv-select"><span data-bm="Susun" data-en="Sort">Susun</span><select id="sv-sort"><option value="code" data-bm="Ikut kod" data-en="By code">Ikut kod</option><option value="hi" data-bm="Min tertinggi" data-en="Highest mean">Min tertinggi</option><option value="lo" data-bm="Min terendah" data-en="Lowest mean">Min terendah</option></select></label></div></div>
+ <div class="sv-legend"><span><i class="a"></i><span data-bm="Setuju / sangat setuju" data-en="Agree / strongly agree">Setuju / sangat setuju</span></span><span><i class="n"></i>Neutral</span><span><i class="d"></i><span data-bm="Tidak setuju" data-en="Disagree">Tidak setuju</span></span><span class="sv-legend-r" data-bm="Min / 5" data-en="Mean / 5">Min / 5</span></div>
+ <div id="sv-items" class="sv-card sv-items"></div>
+ <details class="sv-card sv-tablewrap"><summary data-bm="Lihat jadual data" data-en="Show the data table">Lihat jadual data</summary>
+  <table id="sv-table"><caption id="sv-table-cap"></caption><thead><tr><th scope="col">Item</th><th scope="col">n</th><th scope="col" data-bm="Min" data-en="Mean">Min</th><th scope="col" data-bm="Setuju" data-en="Agree">Setuju</th><th scope="col">Neutral</th><th scope="col" data-bm="Tidak setuju" data-en="Disagree">Tidak setuju</th><th scope="col">N/A</th></tr></thead><tbody></tbody></table></details>
+</section>
+
+<section class="sv-block" aria-labelledby="sv-h-cmp">
+ <h2 id="sv-h-cmp" data-bm="Bandingkan kumpulan" data-en="Compare groups">Bandingkan kumpulan</h2>
+ <p class="sv-sub" data-bm="Tekan nama kumpulan untuk memaparkannya di atas." data-en="Tap a group name to show it above.">Tekan nama kumpulan untuk memaparkannya di atas.</p>
+ <div class="sv-card sv-scroll"><table id="sv-compare"><thead><tr><th scope="col" data-bm="Kumpulan" data-en="Group">Kumpulan</th><th scope="col">n</th><th scope="col" data-bm="Min / 5" data-en="Mean / 5">Min / 5</th><th scope="col" data-bm="Penilaian positif" data-en="Positive ratings">Penilaian positif</th><th scope="col" data-bm="Mengesyorkan" data-en="Recommend">Mengesyorkan</th><th scope="col" data-bm="Min teknologi (D)" data-en="Technology mean (D)">Min teknologi (D)</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="sv-block sv-grid2" aria-label="Technology and voices">
+ <div class="sv-card"><h3 data-bm="Teknologi yang digunakan" data-en="Technology used">Teknologi yang digunakan</h3><p class="sv-sub" data-bm="Bilangan pelajar bagi kumpulan dipilih; boleh pilih lebih daripada satu." data-en="Number of students in the selected group; more than one could be chosen.">Bilangan pelajar bagi kumpulan dipilih; boleh pilih lebih daripada satu.</p><div id="sv-tech"></div></div>
+ <div class="sv-card"><h3 data-bm="Suara pelajar (semua responden)" data-en="Student voices (all respondents)">Suara pelajar (semua responden)</h3>
+  <h4 data-bm="Cabaran yang disebut" data-en="Challenges mentioned">Cabaran yang disebut</h4><div id="sv-e2" class="sv-coral"></div>
+  <h4 data-bm="Cadangan yang disebut" data-en="Suggestions made">Cadangan yang disebut</h4><div id="sv-e3"></div>
+  <blockquote>“Group activities and presentations helped me understand the topics better and improve my communication skills.”</blockquote>
+  <blockquote>“Ensure stronger, more stable Wi-Fi bandwidth and provide extra charging ports at each group table.”</blockquote></div>
+</section>
+
+<section class="sv-block" aria-labelledby="sv-h-cqi">
+ <h2 id="sv-h-cqi" data-bm="Pelan tindakan CQI" data-en="CQI action plan">Pelan tindakan CQI</h2>
+ <div class="sv-cqi">
+  <article class="hi"><em data-bm="Tinggi" data-en="High">Tinggi</em><h3 data-bm="Wi-Fi dan sambungan" data-en="Wi-Fi and connections">Wi-Fi dan sambungan</h3><p data-bm="Semak liputan, kelajuan dan paparan tanpa wayar; rekod isu dan tindakan. Pantau D3 dan D4." data-en="Check coverage, speed and wireless display; log issues and fixes. Monitor D3 and D4.">Semak liputan, kelajuan dan paparan tanpa wayar; rekod isu dan tindakan. Pantau D3 dan D4.</p></article>
+  <article class="hi"><em data-bm="Tinggi" data-en="High">Tinggi</em><h3 data-bm="Panduan peralatan" data-en="Equipment guides">Panduan peralatan</h3><p data-bm="Paparkan kod QR SOP serta panduan pantas LCD, Smart TV, HDMI dan MirrorOp. Pantau D3." data-en="Display SOP QR codes and quick guides for the LCD, Smart TV, HDMI and MirrorOp. Monitor D3.">Paparkan kod QR SOP serta panduan pantas LCD, Smart TV, HDMI dan MirrorOp. Pantau D3.</p></article>
+  <article><em data-bm="Sederhana" data-en="Medium">Sederhana</em><h3 data-bm="Kejelasan PdP" data-en="Clearer lessons">Kejelasan PdP</h3><p data-bm="Templat tugasan, contoh praktikal dan arahan aktiviti berstruktur. Pantau C1." data-en="Task templates, worked examples and structured activity instructions. Monitor C1.">Templat tugasan, contoh praktikal dan arahan aktiviti berstruktur. Pantau C1.</p></article>
+  <article><em data-bm="Sederhana" data-en="Medium">Sederhana</em><h3 data-bm="Fasiliti ruang" data-en="Room facilities">Fasiliti ruang</h3><p data-bm="Nilai soket pengecasan, susun atur, kerusi dan penyaman udara. Pantau B1 dan B2." data-en="Review charging sockets, layout, chairs and air conditioning. Monitor B1 and B2.">Nilai soket pengecasan, susun atur, kerusi dan penyaman udara. Pantau B1 dan B2.</p></article>
+  <article><em data-bm="Sederhana" data-en="Medium">Sederhana</em><h3 data-bm="Capaian lebih luas" data-en="Wider reach">Capaian lebih luas</h3><p data-bm="Luaskan hebahan kepada kelas dan jabatan lain yang menggunakan TECC 2.0." data-en="Share the survey with other classes and departments that use TECC 2.0.">Luaskan hebahan kepada kelas dan jabatan lain yang menggunakan TECC 2.0.</p></article>
+ </div>
+</section>
+
+<section class="sv-block" aria-labelledby="sv-h-prof">
+ <h2 id="sv-h-prof" data-bm="Profil responden" data-en="Respondent profile">Profil responden</h2>
+ <div class="sv-grid4">
+  <div class="sv-card"><h3 data-bm="Kelas" data-en="Class">Kelas</h3><div id="sv-p-cls"></div></div>
+  <div class="sv-card"><h3 data-bm="Jabatan" data-en="Department">Jabatan</h3><div id="sv-p-dept"></div></div>
+  <div class="sv-card"><h3 data-bm="Kekerapan penggunaan" data-en="Frequency of use">Kekerapan penggunaan</h3><div id="sv-p-freq"></div></div>
+  <div class="sv-card"><h3 data-bm="Sesi penggunaan" data-en="Session of use">Sesi penggunaan</h3><div id="sv-p-sess"></div></div>
+ </div>
+ <p class="sv-note" data-bm="Kaedah: soal selidik Google Forms, 54 responden layak daripada sasaran 60 pelajar (kadar respons 90.0%). Analisis deskriptif; N/A dikecualikan mengikut item. Kumpulan dipaparkan hanya jika mempunyai sekurang-kurangnya 10 responden. Data setakat 26 Disember 2026." data-en="Method: Google Forms survey, 54 eligible respondents out of a target of 60 students (90.0% response rate). Descriptive analysis; N/A answers are excluded per item. Groups are shown only when they have at least 10 respondents. Data as of 26 December 2026.">Kaedah: soal selidik Google Forms, 54 responden layak daripada sasaran 60 pelajar (kadar respons 90.0%). Analisis deskriptif; N/A dikecualikan mengikut item. Kumpulan dipaparkan hanya jika mempunyai sekurang-kurangnya 10 responden. Data setakat 26 Disember 2026.</p>
+</section>
+</div></main>
+<footer class="footer"><div class="wrap footflex"><div><b>POLIPD / TECC</b><p><span data-bm="Ruang Pembelajaran Termaju · Pelaporan 2026" data-en="Advanced Learning Spaces · 2026 Reporting">Ruang Pembelajaran Termaju · Pelaporan 2026</span></p></div><div class="footlinks"><a href="index.html"><span data-bm="Laman Utama" data-en="Overview">Laman Utama</span></a><a href="tecc2.html" class="active" aria-current="page"><span data-bm="TECC 2.0" data-en="TECC 2.0">TECC 2.0</span></a><a href="tecc4.html"><span data-bm="TECC 4.0" data-en="TECC 4.0">TECC 4.0</span></a><a href="skt-kpi.html"><span data-bm="SKT &amp; KPI" data-en="SKT &amp; KPI">SKT &amp; KPI</span></a><a href="lampiran.html"><span data-bm="Bukti &amp; Lampiran" data-en="Evidence &amp; Attachments">Bukti &amp; Lampiran</span></a><a href="panduan.html"><span data-bm="Panduan" data-en="Guide">Panduan</span></a><a href="arkib2025.html"><span data-bm="Arkib Laporan" data-en="Report Archive">Arkib Laporan</span></a><a href="assets/documents/panduan-pelaporan-ruang.pdf" target="_blank" rel="noopener"><span data-bm="Lihat panduan rasmi" data-en="Official guide">Lihat panduan rasmi</span> ↗</a></div></div></footer><script src="data/survei-tecc2-data.js?v=72"></script><script>(()=>{
+const D=window.TECC2_SURVEY;if(!D)return;
+const q=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const L=()=>document.documentElement.lang==='en'?'en':'bm';
+const t=(bm,en)=>L()==='en'?en:bm;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f2=x=>x.toFixed(2),p1=x=>x.toFixed(1)+'%';
+let seg='all',sort='code',dim='all',open=null;
+const SEGNAME={all:['Semua responden','All respondents'],DAC2A:['Kelas DAC2A','Class DAC2A'],DAC2B:['Kelas DAC2B','Class DAC2B'],DTK3A:['Kelas DTK3A','Class DTK3A'],lo:['Pengguna 1–3 kali','Used 1–3 times'],hi:['Pengguna 4 kali ke atas','Used 4 times or more']};
+const DIMS={B:['Persekitaran dan kemudahan','Environment and facilities'],C:['Keberkesanan PdP dan kolaborasi','Teaching, learning and collaboration'],D:['Pembelajaran berasaskan teknologi','Technology-based learning']};
+function stat(cnt){const v=cnt.slice(1),n=v.reduce((a,b)=>a+b,0),sum=v.reduce((a,b,i)=>a+b*(i+1),0);return{n,na:cnt[0],mean:n?sum/n:0,agree:n?(v[3]+v[4])/n*100:0,neutral:n?v[2]/n*100:0,dis:n?(v[0]+v[1])/n*100:0,dist:v}}
+function segStats(k){const S=D.seg[k],items={};let cnt=[0,0,0,0,0,0];const dimc={B:[0,0,0,0,0,0],C:[0,0,0,0,0,0],D:[0,0,0,0,0,0]};
+ for(const c in S.items){items[c]=stat(S.items[c]);S.items[c].forEach((x,i)=>{cnt[i]+=x;dimc[c[0]][i]+=x})}
+ const o=stat(cnt);return{n:S.n,items,all:o,dims:{B:stat(dimc.B),C:stat(dimc.C),D:stat(dimc.D)},rec:S.items.B5[4]+S.items.B5[5],tech:S.tech}}
+function kpis(s){const rr=s.n/D.meta.target*100;
+ const cards=[[s.n,t('Responden','Respondents'),seg==='all'?t(`Kadar respons ${p1(rr)} daripada sasaran ${D.meta.target}`,`${p1(rr)} response rate, target ${D.meta.target}`):esc(t(SEGNAME[seg][0],SEGNAME[seg][1])),'k1'],
+ [f2(s.all.mean),t('Skor min / 5','Mean score / 5'),t(`${s.all.n} penilaian Likert`,`${s.all.n} Likert ratings`),'k2'],
+ [p1(s.all.agree),t('Penilaian positif','Positive ratings'),t('Setuju dan sangat setuju','Agree and strongly agree'),'k3'],
+ [p1(s.rec/s.n*100),t('Mengesyorkan TECC 2.0','Would recommend TECC 2.0'),t(`${s.rec} daripada ${s.n} pelajar`,`${s.rec} of ${s.n} students`),'k4']];
+ q('#sv-kpis').innerHTML=cards.map(([a,b,c,k])=>`<div class="sv-kpi ${k}"><b>${a}</b><span>${b}</span><small>${c}</small></div>`).join('');}
+function domains(s){q('#sv-dims').innerHTML=Object.keys(DIMS).map(k=>{const d=s.dims[k];return `<div class="sv-dim"><div class="sv-row"><span>${esc(t(...DIMS[k]))}</span><b>${f2(d.mean)} · ${p1(d.agree)}</b></div><div class="sv-track" role="img" aria-label="${esc(t(...DIMS[k]))}: ${p1(d.agree)}"><i style="width:${d.agree}%"></i></div></div>`}).join('')}
+function itemName(c){const it=D.items.find(x=>x.code===c);return t(it.bm,it.en)}
+function items(s){let list=D.items.map(x=>x.code).filter(c=>dim==='all'||c[0]===dim);
+ if(sort==='hi')list.sort((a,b)=>s.items[b].mean-s.items[a].mean);if(sort==='lo')list.sort((a,b)=>s.items[a].mean-s.items[b].mean);
+ q('#sv-items').innerHTML=list.map(c=>{const v=s.items[c];const tip=`${c} ${itemName(c)}: ${t('min','mean')} ${f2(v.mean)}, ${t('setuju','agree')} ${p1(v.agree)}, neutral ${p1(v.neutral)}, ${t('tidak setuju','disagree')} ${p1(v.dis)} (n=${v.n})`;
+ return `<button type="button" class="sv-item${open===c?' on':''}" data-item="${c}" aria-expanded="${open===c}" data-tip="${esc(tip)}"><span class="sv-iname"><em>${c}</em>${esc(itemName(c))}</span><span class="sv-stack" aria-hidden="true"><i class="a" style="width:${v.agree}%">${v.agree>=12?Math.round(v.agree)+'%':''}</i><i class="n" style="width:${v.neutral}%">${v.neutral>=12?Math.round(v.neutral)+'%':''}</i><i class="d" style="width:${v.dis}%"></i></span><b class="sv-mean">${f2(v.mean)}</b><small class="sv-n">n=${v.n}</small></button>${open===c?detail(c,v):''}`}).join('');
+ all('#sv-items .sv-item').forEach(b=>b.onclick=()=>{open=open===b.dataset.item?null:b.dataset.item;render()});tips('#sv-items .sv-item');}
+function detail(c,v){const mx=Math.max(...v.dist,1),lab=[t('Sangat tidak setuju','Strongly disagree'),t('Tidak setuju','Disagree'),'Neutral',t('Setuju','Agree'),t('Sangat setuju','Strongly agree')];
+ return `<div class="sv-detail"><p><b>${c} ${esc(itemName(c))}</b> · ${esc(t(SEGNAME[seg][0],SEGNAME[seg][1]))}</p>${v.dist.map((x,i)=>`<div class="sv-drow"><span>${i+1} · ${lab[i]}</span><span class="sv-track sm"><i style="width:${x/mx*100}%"></i></span><b>${x}</b></div>`).join('')}${v.na?`<p class="sv-note">${t('Tidak berkaitan / tidak digunakan','Not applicable / not used')}: ${v.na}</p>`:''}</div>`}
+function tech(s){const rows=D.tech.map((x,i)=>[t(x.bm,x.en),s.tech[i]]).sort((a,b)=>b[1]-a[1]),mx=rows[0][1]||1;
+ q('#sv-tech').innerHTML=rows.map(([a,v])=>`<div class="sv-hbar" data-tip="${esc(a)}: ${v} (${p1(v/s.n*100)})"><span>${esc(a)}</span><span class="sv-track"><i style="width:${v/mx*100}%"></i></span><b>${v}</b><small>${p1(v/s.n*100)}</small></div>`).join('');tips('#sv-tech .sv-hbar')}
+function compare(){const ks=['all','DAC2A','DAC2B','DTK3A','lo','hi'];
+ q('#sv-compare tbody').innerHTML=ks.map(k=>{const s=segStats(k);return `<tr class="${k===seg?'on':''}"><th scope="row"><button type="button" data-seg="${k}">${esc(t(...SEGNAME[k]))}</button></th><td>${s.n}</td><td>${f2(s.all.mean)}</td><td><span class="sv-cell"><span class="sv-track sm"><i style="width:${s.all.agree}%"></i></span>${p1(s.all.agree)}</span></td><td>${p1(s.rec/s.n*100)}</td><td>${f2(s.dims.D.mean)}</td></tr>`}).join('');
+ all('#sv-compare [data-seg]').forEach(b=>b.onclick=()=>{setSeg(b.dataset.seg);q('#sv-explore').scrollIntoView({behavior:'smooth',block:'start'})})}
+function bars(sel,rows){const mx=Math.max(...rows.map(r=>r[1]),1);q(sel).innerHTML=rows.map(([a,v])=>`<div class="sv-hbar"><span>${esc(a)}</span><span class="sv-track"><i style="width:${v/mx*100}%"></i></span><b>${v}</b></div>`).join('')}
+function statics(){const P=D.profile;
+ bars('#sv-p-cls',P.cls.map(x=>[x[0],x[2]]));bars('#sv-p-dept',P.dept.map(x=>[t(x[0],x[1]),x[2]]));bars('#sv-p-freq',P.freq.map(x=>[t(x[0],x[1]),x[2]]));bars('#sv-p-sess',P.sess.map(x=>[t(x[0],x[1]),x[2]]));
+ bars('#sv-e2',D.themes.E2.map(x=>[t(x[0],x[1]),x[2]]));bars('#sv-e3',D.themes.E3.map(x=>[t(x[0],x[1]),x[2]]))}
+function table(s){q('#sv-table tbody').innerHTML=D.items.map(x=>{const v=s.items[x.code];return `<tr><th scope="row">${x.code} ${esc(t(x.bm,x.en))}</th><td>${v.n}</td><td>${f2(v.mean)}</td><td>${p1(v.agree)}</td><td>${p1(v.neutral)}</td><td>${p1(v.dis)}</td><td>${v.na}</td></tr>`}).join('');q('#sv-table-cap').textContent=t(`Jadual data: ${SEGNAME[seg][0]} (n=${s.n})`,`Data table: ${SEGNAME[seg][1]} (n=${s.n})`)}
+let tipEl;function tips(sel){if(!tipEl){tipEl=document.createElement('div');tipEl.className='sv-tip';tipEl.setAttribute('role','tooltip');document.body.appendChild(tipEl)}
+ all(sel).forEach(el=>{el.onmousemove=e=>{tipEl.textContent=el.dataset.tip;tipEl.style.display='block';const x=Math.min(e.clientX+14,innerWidth-tipEl.offsetWidth-8);tipEl.style.left=x+'px';tipEl.style.top=(e.clientY+16)+'px'};el.onmouseleave=()=>tipEl.style.display='none'})}
+function setSeg(k){seg=k;open=null;all('[data-seg-btn]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.segBtn===k)));render()}
+function render(){const s=segStats(seg);q('#sv-segname').textContent=t(SEGNAME[seg][0],SEGNAME[seg][1])+` · n=${s.n}`;kpis(s);domains(s);items(s);tech(s);compare();table(s)}
+all('[data-seg-btn]').forEach(b=>b.onclick=()=>setSeg(b.dataset.segBtn));
+q('#sv-sort').onchange=e=>{sort=e.target.value;render()};
+all('[data-dim]').forEach(b=>b.onclick=()=>{dim=b.dataset.dim;all('[data-dim]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});
+function setLang(l){document.documentElement.lang=l==='en'?'en':'ms';all('[data-bm][data-en]').forEach(e=>e.textContent=e.dataset[L()]);all('[data-bm-ph]').forEach(e=>e.setAttribute('aria-label',e.dataset[L()+'Ph']));all('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===document.documentElement.lang)));
+ try{localStorage.setItem('tecc_language',document.documentElement.lang);localStorage.setItem('teccLang',document.documentElement.lang)}catch(e){}
+ document.title=t('Dashboard Survei TECC 2.0','TECC 2.0 Survey Dashboard')+' | TECC POLIPD 2026';
+ all('a[href]').forEach(a=>{const h=a.getAttribute('href');if(!/^(index|tecc2|tecc4|skt-kpi|lampiran|panduan|arkib2025|survei-tecc2)\.html(?:[?#].*)?$/.test(h))return;const u=new URL(h,location.href);u.searchParams.set('lang',document.documentElement.lang);a.setAttribute('href',u.pathname.split('/').pop()+u.search+u.hash)});
+ statics();render()}
+all('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+const menu=q('#menu');if(menu)menu.onclick=()=>{const on=q('#nav').classList.toggle('open');menu.setAttribute('aria-expanded',String(on))};
+let l='ms';try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('tecc_language')||localStorage.getItem('teccLang')||'ms'}catch(e){}
+setLang(l);
+})();
+</script><script defer src="js/v63-bento.js?v=65c"></script><script defer src="js/v64-nav.js?v=67"></script></body></html>
