@@ -66,14 +66,14 @@
       '<div class="s-stat m2"><b><span data-count="' + T.ratio + '">' + (reduce() ? T.ratio : 0) + '</span>%</b><span>' + esc(t('nisbah rekod / sasaran ' + T.tgt, 'record / target ' + T.tgt)) + '</span></div>' +
       '<div class="s-stat m3"><b>' + pad(6) + '</b><span>' + esc(t('Item SKT', 'SKT items')) + '</span></div>' +
       '<div class="s-stat m4"><b>' + pad(4) + '</b><span>' + esc(t('kategori bahan digital', 'digital material categories')) + '</span></div></div>' +
-      '<p class="s-fine">' + esc(t('Rekod SKT BIPD PPD · 18 Disember 2026 · 1 produk lulus semakan KPI PERSIST.', 'PPD BIPD SKT register · 18 December 2026 · 1 product passed KPI PERSIST review.')) + '</p>';
+      '<p class="s-fine">' + esc(t('Paparan PERSIST · 28 Disember 2026 · 20 bahan dihantar, 15 diterima, pencapaian 125%.', 'PERSIST display · 28 December 2026 · 20 materials submitted, 15 accepted, 125% achievement.')) + '</p>';
   }
 
   /* ---------- 02 KPI dashboard ---------- */
   function kpi() {
-    var T=totals(), passed=rows.filter(function(r){return r.persistReview==='passed'&&isVer(r);}).length;
+    var T=totals(), passed=D.progress.productReview.passed;
     var labels=[t('e-Book / AR','e-Book / AR'),t('Video PdP','Teaching video'),'Micro-credential',t('Video AI','AI video')];
-    return '<section id="s-kpi" class="v39-dashboard"><h3>'+esc(t('Komposisi produk digital','Digital product breakdown'))+'</h3><div class="v39-dashgrid"><div class="v39-bars">'+[1,2,3,4].map(function(n){return '<div class="v39-bar"><span>'+esc(labels[n-1])+'</span><div class="v39-track"><i style="width:'+T.c[n]/Math.max(1,T.tot)*100+'%"></i></div><b>'+T.c[n]+'</b></div>';}).join('')+'<p>'+esc(t('Minimum 1 bahan setiap item: ','Minimum 1 material per item: ')+(T.min1?t('dipenuhi dalam rekod','met in the record'):t('belum lengkap','not yet complete')))+'</p></div><div class="v39-review"><small>'+esc(t('Semakan KPI PERSIST','KPI PERSIST review'))+'</small><strong>'+passed+' / '+T.tot+'</strong><div class="v39-track"><i style="width:'+passed/Math.max(1,T.tot)*100+'%"></i></div><p>'+esc(t('Lulus: ','Passed: '))+passed+' · '+esc(t('Belum lulus: ','Not yet passed: '))+(T.tot-passed)+'</p><a href="#v39-catalogue">'+esc(t('Lihat senarai produk','View product directory'))+' →</a></div></div></section>';
+    return '<section id="s-kpi" class="v39-dashboard"><h3>'+esc(t('Komposisi produk digital','Digital product breakdown'))+'</h3><div class="v39-dashgrid"><div class="v39-bars">'+[1,2,3,4].map(function(n){return '<div class="v39-bar"><span>'+esc(labels[n-1])+'</span><div class="v39-track"><i style="width:'+T.c[n]/Math.max(1,T.tot)*100+'%"></i></div><b>'+T.c[n]+'</b></div>';}).join('')+'<p>'+esc(t('Minimum 1 bahan setiap item: ','Minimum 1 material per item: ')+(T.min1?t('dipenuhi dalam rekod','met in the record'):t('belum lengkap','not yet complete')))+'</p></div><div class="v39-review"><small>'+esc(t('Semakan KPI PERSIST','KPI PERSIST review'))+'</small><strong>'+passed+' / '+T.tot+'</strong><div class="v39-track"><i style="width:'+passed/Math.max(1,T.tot)*100+'%"></i></div><p>'+esc(t('Diterima: ','Accepted: '))+passed+' · '+esc(t('Belum diterima: ','Not yet accepted: '))+(T.tot-passed)+'</p><a href="#v39-catalogue">'+esc(t('Lihat senarai produk','View product directory'))+' →</a></div></div></section>';
   }
 
   /* ---------- 03 six-item bento ---------- */
@@ -182,7 +182,7 @@
   /* ---------- behind the innovation ---------- */
   function behind() {
     var b = D.showcase.behind;
-    return '<section class="s-sec" id="s-behind" aria-labelledby="s-bh-h">' + head('07', t('DI SEBALIK INOVASI', 'BEHIND THE INNOVATION'), t('Bengkel dan sesi pembangunan', 'Workshops and development sessions'), t('Foto sesi sebenar di POLIPD. Foto ini ialah dokumentasi sesi, bukan bukti kehadiran atau jam.', 'Photos of real POLIPD sessions. They document the sessions; they are not proof of attendance or hours.')).replace('<h2>', '<h2 id="s-bh-h">') +
+    return '<section class="s-sec" id="s-behind" aria-labelledby="s-bh-h">' + head('07', t('DI SEBALIK INOVASI', 'BEHIND THE INNOVATION'), t('Bengkel dan sesi pembangunan', 'Workshops and development sessions'), t('Foto sesi sebenar di POLIPD.', 'Photos of real POLIPD sessions.')).replace('<h2>', '<h2 id="s-bh-h">') +
       '<div class="s-bgrid s-rv">' + b.map(function (x, i) { return '<figure><button type="button" class="s-ph" data-psrc="' + esc(x.src) + '" data-cap="' + esc(L(x.cap)) + '"><img src="' + esc(x.src) + '" alt="' + esc(L(x.cap)) + '" loading="lazy" decoding="async"></button><figcaption>' + esc(L(x.cap)) + '</figcaption></figure>'; }).join('') + '</div></section>';
   }
 
