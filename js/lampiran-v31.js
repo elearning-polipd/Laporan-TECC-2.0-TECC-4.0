@@ -59,7 +59,7 @@ function kpiRows(ids){var out=[];(K.rows||[]).forEach(function(r){if(r.kind==='P
 function critLabel(c){return String(c).replace('kpi','KPI ').replace('blx','SKT 5 · BLX').replace('skt6','SKT 6')}
 
 var PROGS=[
- {id:'archi',bm:'ARCHI-SPACE & AKRI 2026',en:'ARCHI-SPACE & AKRI 2026',tag:['Teknologi imersif','Immersive technology'],acts:['c11','c8','c6']},
+ {id:'archi',bm:'ARCHI SPACE & AKRI 2026',en:'ARCHI SPACE & AKRI 2026',tag:['Teknologi imersif','Immersive technology'],acts:['c11','c8','c6']},
  {id:'dds',bm:'Digital Discovery Series',en:'Digital Discovery Series',tag:['Platform digital','Digital platforms'],acts:['c10','p0']},
  {id:'bipd',bm:'Lawatan BIPD',en:'BIPD visit',tag:['Penilaian ruang','Space review'],acts:['c3']},
  {id:'bb',bm:'Penilaian pelajar Kolej Komuniti Bukit Beruang',en:'Bukit Beruang Community College student assessment',tag:['Kolaborasi','Collaboration'],acts:['c24']},

@@ -79,7 +79,7 @@
     'skt-kpi':{at:'#k-note',pos:'after',title:['Produk & program dalam gambar','Products and programmes in pictures'],sub:['Bahan digital, platform dan bengkel yang menyokong SKT dan KPI 14.','Digital materials, platforms and workshops behind the SKT and KPI 14.'],
       groups:{a:['Produk digital','Digital products'],b:['Program & bengkel','Programmes & workshops']},
       items:[
-      ['platform/archi-web-hero.webp','Laman ARCHI-SPACE','ARCHI-SPACE website','a'],
+      ['platform/archi-web-hero.webp','Laman ARCHI SPACE','ARCHI SPACE website','a'],
       ['skt/muet-preparatory-class-cover.webp','MUET Preparatory Class di MC@PolyCC','MUET Preparatory Class on MC@PolyCC','a'],
       ['platform/flow-sesi-makmal.webp','Powerful Video with Flow, Siri Digital Discovery 2026','Powerful Video with Flow, Digital Discovery Series 2026','b'],
       ['platform/archi-ebook.webp','E-buku interaktif ARCHI SPACE','ARCHI SPACE interactive e-book','a'],

@@ -125,7 +125,7 @@
       ['f-ev', t('Jenis eviden', 'Evidence type'), opt('all', t('Semua', 'All'), S.ev === 'all') + Object.keys(EVT).map(function (k) { return opt(k, L(EVT[k]), S.ev === k); }).join('')]
     ];
     $('#k-filters').innerHTML = f.map(function (x) { return '<label for="' + x[0] + '"><span>' + esc(x[1]) + '</span><select id="' + x[0] + '">' + x[2] + '</select>' + (x[3] ? '<small>' + esc(x[3]) + '</small>' : '') + '</label>'; }).join('') +
-      '<label for="f-q"><span>' + esc(t('Cari program', 'Search programme')) + '</span><input id="f-q" type="search" value="' + esc(S.q) + '" placeholder="ARCHI-SPACE, MUET…" autocomplete="off"></label>' +
+      '<label for="f-q"><span>' + esc(t('Cari program', 'Search programme')) + '</span><input id="f-q" type="search" value="' + esc(S.q) + '" placeholder="ARCHI SPACE, MUET…" autocomplete="off"></label>' +
       '<div class="k-views" role="group" aria-label="' + esc(t('Paparan', 'View')) + '"><button type="button" data-view="cards" aria-pressed="' + (S.view === 'cards') + '">' + esc(t('Kad', 'Cards')) + '</button><button type="button" data-view="matrix" aria-pressed="' + (S.view === 'matrix') + '">' + esc(t('Matriks', 'Matrix')) + '</button><button type="button" class="k-reset" data-reset="1">' + esc(t('Set semula', 'Reset')) + '</button></div>';
   }
 
